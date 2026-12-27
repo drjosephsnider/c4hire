@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Surveys | C4Hire</title>
+<meta name="description" content="A draft WebQuest on writing a survey in Google Forms and summarizing the answers in Excel.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body class="plain">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="index.html">Courses</a></li><li><a href="course.html">Course map</a></li><li><a href="syllabus.html">Syllabus</a></li><li><a href="outside.html">Consultant for Hire</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="lesson">
+<nav class="toc" aria-label="On this page"><ul><li><a href="#introduction">Introduction</a></li><li><a href="#task">Task</a></li><li><a href="#process">Process</a></li><li><a href="#evaluation">Evaluation</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#credits">Credits</a></li></ul></nav>
+<header><p class="label">Lesson 2: Surveys</p>
+<h1>Creating a Survey</h1>
+<p class="lead">A WebQuest for writing a short survey, collecting answers, and getting them into Microsoft Excel.</p>
+<p class="draft">Draft lesson, not yet reviewed by the instructor.</p></header>
+<div class="prose">
+<section id="introduction"><h2>Introduction</h2>
+<p>A <strong>survey</strong> asks a group of people the same questions so that their answers can be counted and compared. Businesses use surveys to measure things that are not already in a database, such as why a customer came back or how an employee feels about a new schedule.</p>
+<p>Decide what you need to know before you write any questions. Then decide what kind of data each answer should give you, because that controls which charts and statistics you can use later.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Kinds of data and question types"><table><thead><tr><th scope="col">Kind of data</th><th scope="col">What it is</th><th scope="col">Example question</th><th scope="col">Google Forms type</th></tr></thead><tbody>
+<tr><th scope="row">Nominal</th><td>Names or groups with no order</td><td>Which store do you visit most often?</td><td>Multiple choice or Dropdown</td></tr>
+<tr><th scope="row">Ordinal</th><td>Groups that have an order</td><td>How satisfied were you with your last visit?</td><td>Multiple choice or Linear scale</td></tr>
+<tr><th scope="row">Numeric</th><td>Counts or measurements</td><td>How many times did you visit in the last 30 days?</td><td>Short answer, limited to numbers</td></tr>
+<tr><th scope="row">Text</th><td>Answers in people's own words</td><td>What is one thing we should change?</td><td>Paragraph</td></tr>
+</tbody></table></div>
+<p>The wording matters as much as the type. Artino et al. (2014) recommend writing questions rather than statements, avoiding negative wording and biased language, and using answer choices that match what is being measured instead of a general agree or disagree scale. Each question should also ask about only one thing.</p></section>
+<section id="task"><h2>The Task</h2>
+<p>In this lesson, you will:</p>
+<ol><li>Choose the kind of data each question should collect</li><li>Correct survey questions that have problems</li><li>Build a short survey in Google Forms and collect answers</li><li>Open the answers in Microsoft Excel and summarize them</li></ol></section>
+<section id="process"><h2>The Process</h2>
+<div class="problem"><h3>Practice problem 1</h3>
+<p>What kind of data does each question collect: nominal, ordinal, numeric, or text?</p>
+<ol><li>What department do you work in?</li><li>How many minutes was your drive to work today?</li><li>How often do you use the company website: never, sometimes, often, or always?</li><li>What would make your job easier?</li></ol>
+<details><summary>Check your results</summary><ol><li>Nominal. Departments are names with no order.</li><li>Numeric. Minutes are a measurement.</li><li>Ordinal. The choices have an order, but the distance between them is not a number.</li><li>Text. People answer in their own words.</li></ol></details></div>
+<div class="problem"><h3>Practice problem 2</h3>
+<p>Find the problem in each question and write a better one.</p>
+<ol><li>How satisfied are you with our prices and service?</li><li>Don't you agree that our new store is a big improvement?</li><li>The checkout line was not slow. Agree or disagree?</li><li>What is your age? 18-25, 25-35, 35-45, 45 or older</li></ol>
+<details><summary>Check your results</summary><p>Your wording can be different. Check that you found the same problem.</p><ol><li>It asks about two things. Use one question for prices and another for service.</li><li>It pushes people toward one answer. Ask: How does the new store compare with the old one?</li><li>It is a negative statement. Ask: How long did you wait in the checkout line?</li><li>The groups overlap, so a person who is 25 or 35 fits in two of them, and nobody under 18 can answer. Use: under 18, 18-24, 25-34, 35-44, 45 or older.</li></ol></details></div>
+<div class="problem"><h3>Practice problem 3</h3>
+<p>Build a survey about a business you know. Use five questions, with at least one nominal, one ordinal, and one numeric question.</p>
+<ol><li>Sign in to a Google account and start a blank form at <a href="https://forms.google.com">forms.google.com</a>.</li>
+<li>Add each question and choose its type from the menu next to the question title. For the numeric question, choose Short answer and use <a href="https://support.google.com/docs/answer/3378864">response validation</a> so that only numbers are accepted.</li>
+<li>Ask two people to try the survey while you watch. Fix anything they misunderstand.</li>
+<li>Publish the form, copy the responder link, and send it to at least 10 people. Do not ask for names or other private information.</li></ol>
+<details><summary>Check your results</summary><p>Your survey has five questions, each one asks about only one thing, every group in a list is separate from the others, and at least 10 people have answered.</p></details></div>
+<div class="problem"><h3>Practice problem 4</h3>
+<p>Get your answers into Microsoft Excel and summarize them.</p>
+<ol><li>In Google Forms, click Responses, open the More menu, and choose <a href="https://support.google.com/docs/answer/139706">Download responses (.csv)</a>.</li><li>Open the file in Microsoft Excel and save it as an Excel workbook.</li><li>Count the answers in each group for the nominal and ordinal questions, and make a bar or column chart for one of them.</li><li>Find the mean and median for the numeric question.</li></ol>
+<details><summary>Check your results</summary><p>Each row is one person and each column is one question. The counts for a question should add up to the number of people who answered it. The formulas are <code>=COUNTIF(range, "answer")</code>, <code>=AVERAGE(range)</code>, and <code>=MEDIAN(range)</code>.</p></details></div>
+</section>
+<section id="evaluation"><h2>Evaluation</h2>
+<p>There is a maximum of 8 points for this lesson. Turn in the link to your survey and your Excel workbook.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Scoring rubric"><table><thead><tr><th scope="col">Objective</th><th scope="col">Beginning<br>1</th><th scope="col">Developing<br>2</th><th scope="col">Accomplished<br>3</th><th scope="col">Exemplary<br>4</th><th scope="col">Score</th></tr></thead><tbody><tr><th scope="row">Write the survey</th><td>The survey has fewer than three clear questions.</td><td>Three questions are clear and match the kind of data they collect.</td><td>Four questions are clear and match the kind of data they collect.</td><td>All five questions are clear and match the kind of data they collect.</td><td>1-4</td></tr><tr><th scope="row">Summarize the data</th><td>The answers are in Excel but are not summarized.</td><td>The counts are correct.</td><td>The counts, mean, and median are correct.</td><td>The counts, mean, and median are correct, and the chart fits the kind of data.</td><td>1-4</td></tr></tbody><tfoot><tr><th scope="row" colspan="5">Total</th><td>2-8</td></tr></tfoot></table></div></section>
+<section id="conclusion"><h2>Conclusion</h2>
+<p>To master the skill of creating a survey, a person needs to know what information is needed, ask for it in clear questions, and get the answers into a spreadsheet to summarize them. If you reached at least a score of 6 from the rubric above, you are ready to move on. If not, revise your questions and try again.</p>
+<p>The people who answer are a sample. Ten people you know can show you whether the survey works, but they do not represent all of a business's customers.</p></section>
+<section id="credits" class="refs"><h2>Credits &amp; References</h2>
+<p>Artino, A. R., Jr., La Rochelle, J. S., Dezee, K. J., &amp; Gehlbach, H. (2014). Developing questionnaires for educational research: AMEE Guide No. 87. <cite>Medical Teacher, 36</cite>(6), 463-474. <a href="https://doi.org/10.3109/0142159X.2014.889814">https://doi.org/10.3109/0142159X.2014.889814</a></p>
+<p>Google. (n.d.). <cite>Choose a type of question for your form</cite>. Google Docs Editors Help. <a href="https://support.google.com/docs/answer/7322334">https://support.google.com/docs/answer/7322334</a></p>
+<p>Kelley, K., Clark, B., Brown, V., &amp; Sitzia, J. (2003). Good practice in the conduct and reporting of survey research. <cite>International Journal for Quality in Health Care, 15</cite>(3), 261-266. <a href="https://doi.org/10.1093/intqhc/mzg031">https://doi.org/10.1093/intqhc/mzg031</a></p></section>
+</div></div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2015 C4Hire. Designed by Joseph A. Snider.</p>
+</footer>
+</body>
+</html>

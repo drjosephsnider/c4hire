@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simple Linear Regression | C4Hire</title>
+<meta name="description" content="A WebQuest on simple linear regression with an Excel video tutorial and four practice problems.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body class="plain">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="index.html">Courses</a></li><li><a href="course.html">Course map</a></li><li><a href="syllabus.html">Syllabus</a></li><li><a href="outside.html">Consultant for Hire</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="lesson">
+<nav class="toc" aria-label="On this page"><ul><li><a href="#introduction">Introduction</a></li><li><a href="#task">Task</a></li><li><a href="#process">Process</a></li><li><a href="#evaluation">Evaluation</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#credits">Credits</a></li></ul></nav>
+<header><p class="label">Lesson 14: Relationships between Variables</p>
+<h1>Simple Linear Regression</h1>
+<p class="lead">A WebQuest for exploring relationships between variables using simple linear regression.</p>
+<p class="note">Designed by Joseph A. Snider, 2009</p>
+<figure><svg class="chart" viewBox="0 0 660 466" role="img" aria-label="Scatter plot of X and Y pairs with a rising trend line, labeled y = 1.042x + 0.057 and R squared = 0.982"><path d="M60 400H620" class="g"/><text x="48" y="406" text-anchor="end">0</text><text x="60" y="426" text-anchor="middle">0</text><path d="M60 354H620" class="g"/><text x="48" y="360" text-anchor="end">1</text><text x="130" y="426" text-anchor="middle">1</text><path d="M60 308H620" class="g"/><text x="48" y="314" text-anchor="end">2</text><text x="200" y="426" text-anchor="middle">2</text><path d="M60 262H620" class="g"/><text x="48" y="268" text-anchor="end">3</text><text x="270" y="426" text-anchor="middle">3</text><path d="M60 216H620" class="g"/><text x="48" y="222" text-anchor="end">4</text><text x="340" y="426" text-anchor="middle">4</text><path d="M60 170H620" class="g"/><text x="48" y="176" text-anchor="end">5</text><text x="410" y="426" text-anchor="middle">5</text><path d="M60 124H620" class="g"/><text x="48" y="130" text-anchor="end">6</text><text x="480" y="426" text-anchor="middle">6</text><path d="M60 78H620" class="g"/><text x="48" y="84" text-anchor="end">7</text><text x="550" y="426" text-anchor="middle">7</text><path d="M60 32H620" class="g"/><text x="48" y="38" text-anchor="end">8</text><text x="620" y="426" text-anchor="middle">8</text><path d="M200 301.4L550 61.6" class="l"/><circle cx="200" cy="308" r="6"/><circle cx="270" cy="239.0" r="6"/><circle cx="340" cy="216" r="6"/><circle cx="410" cy="147.0" r="6"/><circle cx="480" cy="124" r="6"/><circle cx="550" cy="55.0" r="6"/><text x="470" y="290" class="e">y = 1.042x + 0.057</text><text x="470" y="318" class="e">R² = 0.982</text><text x="340" y="456" text-anchor="middle">X</text><text x="16" y="222" text-anchor="middle">Y</text></svg></figure></header>
+<div class="prose">
+<section id="introduction"><h2>Introduction</h2>
+<p><strong>Simple linear regression</strong> is a statistical method used to show the relationship between two variables (Weisberg, 2005). You start with pairs of values called X and Y. These can be any numerical values. The goal is to see if there is a relationship between X and Y and to determine if it is a strong relationship.</p>
+<p>Simple Linear Regression is useful in a wide set of applications and industries, and since it is simple to use, the method is a good starting point to analyze existing data and then predict Y values for any X. The only rule of thumb is to pick X values within your minimum and maximum. Using values outside of your minimum and maximum X is called extrapolation, and can yield bad results.</p>
+<p>The X value is called the <strong>independent</strong> variable and the Y value is called the <strong>dependent</strong> variable. In common language, the Y values depend on what X values you choose. While you can determine if a relationship exists with Simple Linear Regression, the relationship is not necessarily a cause and effect relationship. It takes more study to determine cause and effect relationships.</p>
+<p>The equation that best represents your data as a line on the chart is called the <strong>Simple Linear Regression Equation</strong>. It takes the form of Y = slope times X plus the y-intercept.</p>
+<p>The <strong>slope</strong> is defined as the change in Y when X changes 1 unit of whatever you are measuring. The <strong>y-intercept</strong> is the Y value when X has a value of zero. In the chart above, 1.042 is the value for the slope and .057 is the value for the y-intercept.</p>
+<p>The slope and y-intercept are the two values we need to create the linear regression equation. The nice thing about Microsoft Excel is that it can calculate the values for you while producing the chart.</p>
+<p>The <strong>R squared</strong> value is defined as the coefficient of determination. R squared shows the amount of variation in Y that can be determined from the variation in X. If the value is nearer to 1, it shows a strong relationship between X values and Y values. If the value is nearer to 0 (zero), it shows a weak relationship between X values and Y values (Bewick, Cheek, &amp; Ball, 2003).</p></section>
+<section id="task"><h2>The Task</h2>
+<p>In this lesson, you will be able to use Microsoft Excel to:</p>
+<ol><li>Enter raw data into a spreadsheet</li><li>Chart raw data as a scatter plot chart</li><li>Create a trend line showing the simple linear regression equation</li><li>Predict a Y value for a given X value</li></ol>
+<p>In order to master the skill, you can run the video and audio tutorial lesson as many times as you need to.</p></section>
+<section id="process"><h2>The Process</h2>
+<p>First you'll run the spreadsheet tutorial.</p>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/AKW0ucmCbpM" title="Simple Linear Regression using Microsoft Excel" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<p class="note"><a href="https://www.youtube.com/watch?v=AKW0ucmCbpM">Watch on YouTube</a> if the video does not play here.</p>
+<div class="problem"><h3>Practice problem 1</h3>
+<p>Now try what you learned on this set of X and Y pairs of values.</p>
+<div class="row"><table class="xy"><thead><tr><th scope="col">X</th><th scope="col">Y</th></tr></thead><tbody><tr><td>2001.5</td><td>24.6</td></tr><tr><td>2002.9</td><td>33.2</td></tr><tr><td>2003.2</td><td>44.8</td></tr><tr><td>2004.3</td><td>55.2</td></tr><tr><td>2005.6</td><td>66.4</td></tr></tbody></table>
+<ul><li>Enter the data into a blank spreadsheet</li><li>Create a scatterplot chart from them</li><li>Create a trend line showing the simple linear regression equation</li><li>Predict a Y value when X = 2004.2</li></ul></div>
+<details><summary>Check your results</summary><p>Check your results against Y = 10.636 times X - 21263.96 as the simple regression equation and the predicted Y value = 52.29 when X = 2004.2.</p><p>Keep all of the decimal places in this one. The X values are years, so they are large, and rounding the slope to 10.63 and the intercept to 21264 changes the predicted Y value to 40.646.</p>
+<p>If your results are different, it could be the number of decimal places. If way off, run the tutorial again to figure out how to run the process.</p></details></div>
+<div class="problem"><h3>Practice problem 2</h3>
+<p>Now try what you learned on this set of X and Y pairs of values.</p>
+<div class="row"><table class="xy"><thead><tr><th scope="col">X</th><th scope="col">Y</th></tr></thead><tbody><tr><td>1</td><td>6.57</td></tr><tr><td>2</td><td>5.22</td></tr><tr><td>3</td><td>4.17</td></tr><tr><td>4</td><td>3.33</td></tr><tr><td>5</td><td>2.05</td></tr></tbody></table>
+<ul><li>Enter the data into a blank spreadsheet</li><li>Create a scatterplot chart from them</li><li>Create a trend line showing the simple linear regression equation</li><li>Predict a Y value when X = 2.46</li></ul></div>
+<details><summary>Check your results</summary><p>Check your results against Y = -1.093 times X + 7.547 as the simple regression equation and the predicted Y value = 4.858 when X = 2.46.</p>
+<p>If your results are different, it could be the number of decimal places. If way off, run the tutorial again to figure out how to run the process.</p></details></div>
+<div class="problem"><h3>Practice problem 3</h3>
+<p>Now try what you learned on this set of X and Y pairs of values.</p>
+<div class="row"><table class="xy"><thead><tr><th scope="col">X</th><th scope="col">Y</th></tr></thead><tbody><tr><td>10</td><td>2</td></tr><tr><td>20</td><td>3</td></tr><tr><td>30</td><td>4</td></tr><tr><td>40</td><td>5</td></tr><tr><td>50</td><td>6</td></tr></tbody></table>
+<ul><li>Enter the data into a blank spreadsheet</li><li>Create a scatterplot chart from them</li><li>Create a trend line showing the simple linear regression equation</li><li>Predict a Y value when X = 20.4</li></ul></div>
+<details><summary>Check your results</summary><p>Check your results against Y = .1 times X + 1 as the simple regression equation and the predicted Y value = 3.04 when X = 20.4.</p>
+<p>If your results are different, it could be the number of decimal places. If way off, run the tutorial again to figure out how to run the process.</p></details></div>
+<div class="problem"><h3>Practice problem 4</h3>
+<p>Now try what you learned on this set of X and Y pairs of values.</p>
+<div class="row"><table class="xy"><thead><tr><th scope="col">X</th><th scope="col">Y</th></tr></thead><tbody><tr><td>100</td><td>-217</td></tr><tr><td>200</td><td>-304</td></tr><tr><td>300</td><td>-414</td></tr><tr><td>400</td><td>-566</td></tr><tr><td>500</td><td>-601</td></tr></tbody></table>
+<ul><li>Enter the data into a blank spreadsheet</li><li>Create a scatterplot chart from them</li><li>Create a trend line showing the simple linear regression equation</li><li>Predict a Y value when X = 294</li></ul></div>
+<details><summary>Check your results</summary><p>Check your results against Y = -1.03 times X - 111.4 as the simple regression equation and the predicted Y value = -414.22 when X = 294.</p>
+<p>If your results are different, it could be the number of decimal places. If way off, run the tutorial again to figure out how to run the process.</p></details></div>
+</section>
+<section id="evaluation"><h2>Evaluation</h2>
+<p>There is a maximum of 8 points for this lesson.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Scoring rubric"><table><thead><tr><th scope="col">Objective</th><th scope="col">Beginning<br>1</th><th scope="col">Developing<br>2</th><th scope="col">Accomplished<br>3</th><th scope="col">Exemplary<br>4</th><th scope="col">Score</th></tr></thead><tbody><tr><th scope="row">Derive the equation</th><td>For 0 or 1 of the practice problems, the student can accurately derive the Simple Linear Regression equation using Microsoft Excel.</td><td>For 2 of the practice problems, the student can accurately derive the Simple Linear Regression equation using Microsoft Excel.</td><td>For 3 of the practice problems, the student can accurately derive the Simple Linear Regression equation using Microsoft Excel.</td><td>For 4 of the practice problems, the student can accurately derive the Simple Linear Regression equation using Microsoft Excel.</td><td>1-4</td></tr><tr><th scope="row">Predict Y</th><td>For 0 or 1 of the practice problems, the student can accurately predict the correct Y value for the given X value using Microsoft Excel.</td><td>For 2 of the practice problems, the student can accurately predict the correct Y value for the given X value using Microsoft Excel.</td><td>For 3 of the practice problems, the student can accurately predict the correct Y value for the given X value using Microsoft Excel.</td><td>For 4 of the practice problems, the student can accurately predict the correct Y value for the given X value using Microsoft Excel.</td><td>1-4</td></tr></tbody><tfoot><tr><th scope="row" colspan="5">Total</th><td>2-8</td></tr></tfoot></table></div></section>
+<section id="conclusion"><h2>Conclusion</h2>
+<p>To master the skill of performing Simple Linear Regression, a person needs to be able to derive the Simple Linear Regression equation and to be able to predict a Y value for a given X value. Microsoft Excel is used in this skills training to make the calculations quick and easy. If you reached at least a score of 6 from the rubric above, you are ready to move to the next stage. If not, repeat the tutorial and try again.</p>
+<p><a class="button" href="outside.html">Go to Consultant for Hire</a></p></section>
+<section id="credits" class="refs"><h2>Credits &amp; References</h2>
+<p style="padding:0;text-indent:0">The image and data used in this WebQuest are original material. The concepts regarding Simple Linear Regression can also be found in the following references:</p>
+<p>Bewick, V., Cheek, L., &amp; Ball, J. (2003). Statistics review 7: Correlation and regression. <cite>Critical Care, 7</cite>(6), 451-459. <a href="https://doi.org/10.1186/cc2401">https://doi.org/10.1186/cc2401</a></p>
+<p>CAUSEweb. (2009). The Consortium for the Advancement of Undergraduate Statistics Education. <a href="https://www.causeweb.org">https://www.causeweb.org</a></p>
+<p>Teach Yourself Statistics. (2009). AP Statistics tutorial: Least squares linear regression. <a href="https://stattrek.com/regression/linear-regression">https://stattrek.com/regression/linear-regression</a></p>
+<p>Weisberg, S. (2005). <cite>Applied linear regression</cite> (3rd ed.). Wiley/Interscience. ISBN 0-471-66379-4</p>
+<p style="padding:0;text-indent:0">For important guidelines on how to teach statistics for college level students, see the following reference:</p>
+<p>GAISE College Report ASA Revision Committee. (2016). <cite>Guidelines for assessment and instruction in statistics education college report 2016</cite>. American Statistical Association. <a href="https://www.amstat.org/asa/files/pdfs/gaise/gaisecollege_full.pdf">https://www.amstat.org/asa/files/pdfs/gaise/gaisecollege_full.pdf</a></p></section>
+</div></div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2015 C4Hire. Designed by Joseph A. Snider.</p>
+</footer>
+</body>
+</html>
