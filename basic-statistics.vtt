@@ -1,0 +1,211 @@
+WEBVTT
+
+00:00.000 --> 00:02.582
+Basic statistics in Microsoft Excel.
+
+00:03.052 --> 00:07.416
+In this lesson, you will find five
+numbers that summarize a set of data.
+
+00:07.563 --> 00:11.674
+The mean, the median, and the mode
+describe the center of the data.
+
+00:12.172 --> 00:17.080
+The variance and the standard deviation
+describe how spread out the data is.
+
+00:17.530 --> 00:18.829
+Here is an example.
+
+00:19.353 --> 00:23.558
+Eight customers called a help desk, and
+these are the minutes each one waited.
+
+00:24.183 --> 00:25.426
+Open a blank spreadsheet.
+
+00:25.738 --> 00:28.632
+Type the label, Minutes, in cell A1.
+
+00:29.151 --> 00:33.044
+Then type the eight values
+in cells A2 through A9.
+
+00:33.266 --> 00:35.751
+On the right, each dot is one customer.
+
+00:36.134 --> 00:40.090
+Most of the waits are short, and
+one customer waited twelve minutes.
+
+00:40.540 --> 00:43.401
+Start with the mean, which is the average.
+
+00:43.762 --> 00:46.474
+Add the values, and divide
+by how many there are.
+
+00:46.888 --> 00:49.765
+The eight waits add up
+to forty-eight minutes.
+
+00:50.204 --> 00:52.478
+Forty-eight divided by eight is six.
+
+00:53.212 --> 01:01.112
+In Excel, click an empty cell
+and type =AVERAGE(A2:A9).
+
+01:01.409 --> 01:02.042
+Press Enter.
+
+01:02.611 --> 01:03.803
+Excel shows six.
+
+01:04.090 --> 01:06.020
+The mean wait is six minutes.
+
+01:06.470 --> 01:08.199
+Next is the median.
+
+01:08.389 --> 01:12.706
+It is the middle value, after the data
+is sorted from smallest to largest.
+
+01:13.196 --> 01:15.993
+With eight values, there
+are two in the middle.
+
+01:16.388 --> 01:20.386
+Both of them are five, and the
+average of five and five is five.
+
+01:20.598 --> 01:26.013
+In Excel, type =MEDIAN, then
+the same range in parentheses.
+
+01:26.209 --> 01:27.888
+You do not have to sort the data first.
+
+01:28.226 --> 01:30.390
+The median wait is five minutes.
+
+01:30.840 --> 01:33.629
+The mode is the value
+that appears most often.
+
+01:33.851 --> 01:36.166
+Here, five appears three times.
+
+01:36.303 --> 01:42.583
+In Excel, type =MODE.SNGL, then
+the same range in parentheses.
+
+01:42.708 --> 01:43.891
+The mode is five.
+
+01:43.974 --> 01:48.252
+If no value repeats, Excel
+shows an #N/A error.
+
+01:48.314 --> 01:49.920
+That means there is no mode.
+
+01:50.370 --> 01:51.675
+Now for the spread.
+
+01:51.986 --> 01:55.965
+The variance starts with how far
+each value is from the mean of six.
+
+01:56.337 --> 01:59.492
+Subtract the mean from each
+value, and square the result.
+
+01:59.633 --> 02:03.593
+Squaring keeps the negative and positive
+differences from canceling out.
+
+02:04.061 --> 02:06.662
+The squared differences add up to fifty-six.
+
+02:06.735 --> 02:11.562
+These eight calls are a sample, so divide
+by one less than the number of values.
+
+02:11.810 --> 02:15.181
+Fifty-six divided by seven is eight.
+
+02:15.254 --> 02:19.200
+In Excel, type =VAR.S, then
+the range in parentheses.
+
+02:19.512 --> 02:20.930
+The variance is eight.
+
+02:21.380 --> 02:25.003
+The variance is in squared
+minutes, which is hard to picture.
+
+02:25.395 --> 02:31.852
+The standard deviation is the square root
+of the variance, so it is back in minutes.
+
+02:32.064 --> 02:37.079
+In Excel, type =STDEV.S, then
+the range in parentheses.
+
+02:37.617 --> 02:40.686
+The standard deviation is about
+two point eight three minutes.
+
+02:41.411 --> 02:45.389
+The shaded band shows one standard
+deviation on each side of the mean.
+
+02:45.658 --> 02:47.854
+Six of the eight waits are inside it.
+
+02:48.572 --> 02:51.328
+The S at the end of these
+functions stands for sample.
+
+02:51.556 --> 02:57.420
+If you have data for the entire
+population, use VAR.P, and STDEV.P.
+
+02:57.870 --> 03:01.009
+What happens when one value is unusual?
+
+03:01.365 --> 03:05.109
+Suppose the longest wait was
+forty-four minutes, not twelve.
+
+03:05.436 --> 03:08.477
+The mean rises from six
+to ten, and the standard
+
+03:08.477 --> 03:11.392
+deviation rises to about
+thirteen point eight.
+
+03:11.873 --> 03:13.845
+But the median is still five.
+
+03:14.277 --> 03:17.660
+Seven of the eight customers
+waited eight minutes or less,
+
+03:17.660 --> 03:21.452
+so the median describes a typical
+wait better than the mean does.
+
+03:21.960 --> 03:30.578
+Those are the five functions: average,
+median, MODE.SNGL, VAR.S, and STDEV.S.
+
+03:30.826 --> 03:33.120
+Now try them yourself on
+the practice problems.
+

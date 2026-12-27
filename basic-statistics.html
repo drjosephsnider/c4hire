@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Basic Statistics | C4Hire</title>
+<meta name="description" content="A draft WebQuest on the mean, median, mode, variance and standard deviation, with an Excel video tutorial and four practice problems.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body class="plain">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="index.html">Courses</a></li><li><a href="course.html">Course map</a></li><li><a href="syllabus.html">Syllabus</a></li><li><a href="outside.html">Consultant for Hire</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="lesson">
+<nav class="toc" aria-label="On this page"><ul><li><a href="#introduction">Introduction</a></li><li><a href="#task">Task</a></li><li><a href="#process">Process</a></li><li><a href="#evaluation">Evaluation</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#credits">Credits</a></li></ul></nav>
+<header><p class="label">Lesson 7: Basic Stats</p>
+<h1>Mean, Median, Mode, Variance, and Standard Deviation</h1>
+<p class="lead">A WebQuest for summarizing a set of data with five basic statistics in Microsoft Excel.</p>
+<p class="draft">Draft lesson, not yet reviewed by the instructor.</p></header>
+<div class="prose">
+<section id="introduction"><h2>Introduction</h2>
+<p>A long list of numbers is hard to understand by looking at it. <strong>Descriptive statistics</strong> reduce the list to a few numbers that answer two questions: Where is the center of the data, and how spread out is it (Mohan &amp; Su, 2022)?</p>
+<p>Three statistics describe the center. The <strong>mean</strong> is the average, the total divided by the number of values. The <strong>median</strong> is the middle value after the data is sorted. If there are two values in the middle, the median is the average of those two. The <strong>mode</strong> is the value that appears most often.</p>
+<p>Two statistics describe the spread. The <strong>variance</strong> is based on the squared distance of each value from the mean. For a sample, add the squared distances and divide by one less than the number of values. The <strong>standard deviation</strong> is the square root of the variance, so it is in the same units as the data (Whitley &amp; Ball, 2002). A small standard deviation means the values are close to the mean.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Excel functions for the five statistics"><table class="fit"><thead><tr><th scope="col">Statistic</th><th scope="col">What it describes</th><th scope="col">Excel function</th></tr></thead><tbody>
+<tr><th scope="row">Mean</th><td>Center</td><td><code>=AVERAGE(range)</code></td></tr>
+<tr><th scope="row">Median</th><td>Center</td><td><code>=MEDIAN(range)</code></td></tr>
+<tr><th scope="row">Mode</th><td>Center</td><td><code>=MODE.SNGL(range)</code></td></tr>
+<tr><th scope="row">Variance</th><td>Spread</td><td><code>=VAR.S(range)</code></td></tr>
+<tr><th scope="row">Standard deviation</th><td>Spread</td><td><code>=STDEV.S(range)</code></td></tr>
+</tbody></table></div>
+<p>The S in <code>VAR.S</code> and <code>STDEV.S</code> stands for sample. If your data includes the entire population, use <code>VAR.P</code> and <code>STDEV.P</code>. All of the problems in this lesson use samples.</p></section>
+<section id="task"><h2>The Task</h2>
+<p>In this lesson, you will be able to use Microsoft Excel to:</p>
+<ol><li>Enter raw data into a spreadsheet</li><li>Find the mean, median, and mode</li><li>Find the variance and standard deviation</li><li>Explain which statistic best describes a set of data</li></ol>
+<p>In order to master the skill, you can run the video tutorial as many times as you need to.</p></section>
+<section id="process"><h2>The Process</h2>
+<p>First you'll run the spreadsheet tutorial. It takes about three and a half minutes.</p>
+<div class="video"><video controls preload="metadata" playsinline poster="assets/img/basic-statistics-poster.jpg" aria-label="Basic Statistics in Microsoft Excel"><source src="assets/video/basic-statistics.mp4" type="video/mp4"><track kind="captions" src="assets/video/basic-statistics.vtt" srclang="en" label="English"></video></div>
+<p class="note"><a href="assets/video/basic-statistics.mp4">Open the video file</a> if the video does not play here.</p>
+<details><summary>Read the video transcript</summary><p>Basic statistics in Microsoft Excel. In this lesson, you will find five numbers that summarize a set of data. The mean, the median, and the mode describe the center of the data. The variance and the standard deviation describe how spread out the data is.</p><p>Here is an example. Eight customers called a help desk, and these are the minutes each one waited. Open a blank spreadsheet. Type the label, Minutes, in cell A1. Then type the eight values in cells A2 through A9. On the right, each dot is one customer. Most of the waits are short, and one customer waited twelve minutes.</p><p>Start with the mean, which is the average. Add the values, and divide by how many there are. The eight waits add up to forty-eight minutes. Forty-eight divided by eight is six. In Excel, click an empty cell and type =AVERAGE(A2:A9). Press Enter. Excel shows six. The mean wait is six minutes.</p><p>Next is the median. It is the middle value, after the data is sorted from smallest to largest. With eight values, there are two in the middle. Both of them are five, and the average of five and five is five. In Excel, type =MEDIAN, then the same range in parentheses. You do not have to sort the data first. The median wait is five minutes.</p><p>The mode is the value that appears most often. Here, five appears three times. In Excel, type =MODE.SNGL, then the same range in parentheses. The mode is five. If no value repeats, Excel shows an #N/A error. That means there is no mode.</p><p>Now for the spread. The variance starts with how far each value is from the mean of six. Subtract the mean from each value, and square the result. Squaring keeps the negative and positive differences from canceling out. The squared differences add up to fifty-six. These eight calls are a sample, so divide by one less than the number of values. Fifty-six divided by seven is eight. In Excel, type =VAR.S, then the range in parentheses. The variance is eight.</p><p>The variance is in squared minutes, which is hard to picture. The standard deviation is the square root of the variance, so it is back in minutes. In Excel, type =STDEV.S, then the range in parentheses. The standard deviation is about two point eight three minutes. The shaded band shows one standard deviation on each side of the mean. Six of the eight waits are inside it. The S at the end of these functions stands for sample. If you have data for the entire population, use VAR.P, and STDEV.P.</p><p>What happens when one value is unusual? Suppose the longest wait was forty-four minutes, not twelve. The mean rises from six to ten, and the standard deviation rises to about thirteen point eight. But the median is still five. Seven of the eight customers waited eight minutes or less, so the median describes a typical wait better than the mean does.</p><p>Those are the five functions: average, median, MODE.SNGL, VAR.S, and STDEV.S. Now try them yourself on the practice problems.</p></details>
+<div class="problem"><h3>Practice problem 1</h3>
+<p>A clerk counted the orders received on each of five days.</p>
+<div class="row"><table class="xy"><thead><tr><th scope="col">Orders</th></tr></thead><tbody><tr><td>12</td></tr><tr><td>15</td></tr><tr><td>11</td></tr><tr><td>15</td></tr><tr><td>17</td></tr></tbody></table>
+<ul><li>Enter the data into a blank spreadsheet</li><li>Find the mean, median, and mode</li><li>Find the variance and standard deviation</li></ul></div>
+<details><summary>Check your results</summary><div class="scroll" tabindex="0" role="region" aria-label="Answers"><table class="fit"><thead><tr><th scope="col">Statistic</th><th scope="col">Orders</th></tr></thead><tbody><tr><th scope="row">Mean</th><td>14</td></tr><tr><th scope="row">Median</th><td>15</td></tr><tr><th scope="row">Mode</th><td>15</td></tr><tr><th scope="row">Variance</th><td>6</td></tr><tr><th scope="row">Standard deviation</th><td>2.449</td></tr></tbody></table></div><p>If your variance is 4.8, you used the population function. Use <code>VAR.S</code> for a sample.</p></details></div>
+<div class="problem"><h3>Practice problem 2</h3>
+<p>A company checked how many days six deliveries took.</p>
+<div class="row"><table class="xy"><thead><tr><th scope="col">Days</th></tr></thead><tbody><tr><td>2.5</td></tr><tr><td>3</td></tr><tr><td>4.5</td></tr><tr><td>3</td></tr><tr><td>6</td></tr><tr><td>5</td></tr></tbody></table>
+<ul><li>Enter the data into a blank spreadsheet</li><li>Find the mean, median, and mode</li><li>Find the variance and standard deviation</li><li>Explain why the median is not one of the values in the list</li></ul></div>
+<details><summary>Check your results</summary><div class="scroll" tabindex="0" role="region" aria-label="Answers"><table class="fit"><thead><tr><th scope="col">Statistic</th><th scope="col">Days</th></tr></thead><tbody><tr><th scope="row">Mean</th><td>4</td></tr><tr><th scope="row">Median</th><td>3.75</td></tr><tr><th scope="row">Mode</th><td>3</td></tr><tr><th scope="row">Variance</th><td>1.9</td></tr><tr><th scope="row">Standard deviation</th><td>1.378</td></tr></tbody></table></div><p>There are six values, so two are in the middle after sorting: 3 and 4.5. The median is their average, 3.75.</p></details></div>
+<div class="problem"><h3>Practice problem 3</h3>
+<p>These are the salaries of six people in a small office. One of them is the owner.</p>
+<div class="row"><table class="xy"><thead><tr><th scope="col">Salary ($)</th></tr></thead><tbody><tr><td>42,000</td></tr><tr><td>45,000</td></tr><tr><td>45,000</td></tr><tr><td>48,000</td></tr><tr><td>50,000</td></tr><tr><td>160,000</td></tr></tbody></table>
+<ul><li>Enter the data into a blank spreadsheet</li><li>Find the mean, median, and mode</li><li>Find the variance and standard deviation</li><li>Decide if the mean or the median better describes a typical salary</li></ul></div>
+<details><summary>Check your results</summary><div class="scroll" tabindex="0" role="region" aria-label="Answers"><table class="fit"><thead><tr><th scope="col">Statistic</th><th scope="col">Salary</th></tr></thead><tbody><tr><th scope="row">Mean</th><td>$65,000</td></tr><tr><th scope="row">Median</th><td>$46,500</td></tr><tr><th scope="row">Mode</th><td>$45,000</td></tr><tr><th scope="row">Variance</th><td>2,173,600,000</td></tr><tr><th scope="row">Standard deviation</th><td>$46,621.88</td></tr></tbody></table></div><p>The median is the better choice. The owner's salary pulls the mean up to $65,000, and five of the six people earn less than that. The variance is so large because it is in squared dollars.</p></details></div>
+<div class="problem"><h3>Practice problem 4</h3>
+<p>Two machines fill boxes that should weigh 20 ounces. Five boxes from each machine were weighed.</p>
+<div class="row"><table class="xy"><thead><tr><th scope="col">Machine A</th><th scope="col">Machine B</th></tr></thead><tbody><tr><td>19</td><td>14</td></tr><tr><td>20</td><td>18</td></tr><tr><td>20</td><td>20</td></tr><tr><td>20</td><td>22</td></tr><tr><td>21</td><td>26</td></tr></tbody></table>
+<ul><li>Enter the data into two columns of a blank spreadsheet</li><li>Find the mean, median, and mode for each machine</li><li>Find the variance and standard deviation for each machine</li><li>Decide which machine is more consistent</li></ul></div>
+<details><summary>Check your results</summary><div class="scroll" tabindex="0" role="region" aria-label="Answers"><table class="fit"><thead><tr><th scope="col">Statistic</th><th scope="col">Machine A</th><th scope="col">Machine B</th></tr></thead><tbody><tr><th scope="row">Mean</th><td>20</td><td>20</td></tr><tr><th scope="row">Median</th><td>20</td><td>20</td></tr><tr><th scope="row">Mode</th><td>20</td><td>#N/A</td></tr><tr><th scope="row">Variance</th><td>0.5</td><td>20</td></tr><tr><th scope="row">Standard deviation</th><td>0.707</td><td>4.472</td></tr></tbody></table></div><p>Machine A is more consistent because its standard deviation is much smaller. The means are the same, so the mean alone would not show the difference. Excel shows #N/A for the mode of Machine B because none of its values repeat.</p></details></div>
+<p>If your results are different, check that the range in each formula includes all of the values and does not include the label. If they are still different, run the tutorial again.</p>
+<h3>More help</h3>
+<ul><li>Stat Trek: <a href="https://stattrek.com/descriptive-statistics/mean-median">Mean and median</a> and <a href="https://stattrek.com/descriptive-statistics/variability">Variability</a></li>
+<li>OpenIntro: <a href="https://www.openintro.org/book/os/">OpenIntro Statistics</a>, a free textbook with videos. Section 2.1 covers the mean and standard deviation.</li></ul>
+</section>
+<section id="evaluation"><h2>Evaluation</h2>
+<p>There is a maximum of 8 points for this lesson.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Scoring rubric"><table><thead><tr><th scope="col">Objective</th><th scope="col">Beginning<br>1</th><th scope="col">Developing<br>2</th><th scope="col">Accomplished<br>3</th><th scope="col">Exemplary<br>4</th><th scope="col">Score</th></tr></thead><tbody><tr><th scope="row">Describe the center</th><td>For 0 or 1 of the practice problems, the student can accurately find the mean, median, and mode using Microsoft Excel.</td><td>For 2 of the practice problems, the student can accurately find the mean, median, and mode using Microsoft Excel.</td><td>For 3 of the practice problems, the student can accurately find the mean, median, and mode using Microsoft Excel.</td><td>For 4 of the practice problems, the student can accurately find the mean, median, and mode using Microsoft Excel.</td><td>1-4</td></tr><tr><th scope="row">Describe the spread</th><td>For 0 or 1 of the practice problems, the student can accurately find the variance and standard deviation using Microsoft Excel.</td><td>For 2 of the practice problems, the student can accurately find the variance and standard deviation using Microsoft Excel.</td><td>For 3 of the practice problems, the student can accurately find the variance and standard deviation using Microsoft Excel.</td><td>For 4 of the practice problems, the student can accurately find the variance and standard deviation using Microsoft Excel.</td><td>1-4</td></tr></tbody><tfoot><tr><th scope="row" colspan="5">Total</th><td>2-8</td></tr></tfoot></table></div></section>
+<section id="conclusion"><h2>Conclusion</h2>
+<p>To master the skill of summarizing data, a person needs to be able to find the center and the spread and to explain what they say about the data. Microsoft Excel makes the calculations quick and easy, but you still decide which statistic to report. If you reached at least a score of 6 from the rubric above, you are ready to move to the next lesson. If not, repeat the tutorial and try again.</p>
+<p><a class="button" href="course.html">Back to the course map</a></p></section>
+<section id="credits" class="refs"><h2>Credits &amp; References</h2>
+<p style="padding:0;text-indent:0">The video and practice problems are original material. The data was made up for this lesson. The video narration uses a computer-generated voice. The concepts can also be found in the following references:</p>
+<p>Diez, D., Çetinkaya-Rundel, M., &amp; Barr, C. D. (2019). <cite>OpenIntro statistics</cite> (4th ed.). OpenIntro. <a href="https://www.openintro.org/book/os/">https://www.openintro.org/book/os/</a></p>
+<p>Microsoft. (n.d.). <cite>STDEV.S function</cite>. Microsoft Support. <a href="https://support.microsoft.com/en-us/excel/functions/stdev-s-function">https://support.microsoft.com/en-us/excel/functions/stdev-s-function</a></p>
+<p>Mohan, S., &amp; Su, M. K. (2022). Biostatistics and epidemiology for the toxicologist: Measures of central tendency and variability—Where is the "middle?" and what is the "spread?" <cite>Journal of Medical Toxicology, 18</cite>(3), 235-238. <a href="https://doi.org/10.1007/s13181-022-00901-7">https://doi.org/10.1007/s13181-022-00901-7</a></p>
+<p>Whitley, E., &amp; Ball, J. (2002). Statistics review 1: Presenting and summarising data. <cite>Critical Care, 6</cite>(1), 66-71. <a href="https://doi.org/10.1186/cc1455">https://doi.org/10.1186/cc1455</a></p></section>
+</div></div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2015 C4Hire. Designed by Joseph A. Snider.</p>
+</footer>
+</body>
+</html>
