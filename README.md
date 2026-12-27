@@ -1,6 +1,6 @@
 # C4Hire: Business Statistics
 
-A Business Statistics course site by Joseph A. Snider. Lesson 7, Basic Statistics, and Lesson 14, Simple Linear Regression, are complete. Lesson 2, Surveys, is a draft. The other lessons are under construction.
+A Business Statistics course site by Joseph A. Snider. Lesson 7, Basic Statistics, and Lesson 14, Simple Linear Regression, are complete. Lesson 2, Surveys, and Lesson 3, Type of Data, are drafts. The other lessons are under construction.
 
 It is plain HTML, CSS and a small JavaScript file. There is nothing to install or build. Open `index.html` to view it on your own computer.
 
@@ -10,16 +10,18 @@ It is plain HTML, CSS and a small JavaScript file. There is nothing to install o
 - `course.html`: course map with the 17 lessons
 - `simple-linear-regression.html`: Lesson 14 WebQuest
 - `surveys.html`: Lesson 2 WebQuest (draft)
+- `type-of-data.html`: Lesson 3 WebQuest (draft)
 - `basic-statistics.html`: Lesson 7 WebQuest
-- `basic-statistics-transcript.html`, `simple-linear-regression-transcript.html`: video transcripts with descriptions of the screen
+- `types-of-data-transcript.html`, `basic-statistics-transcript.html`, `simple-linear-regression-transcript.html`: video transcripts with descriptions of the screen
 - `syllabus.html`: syllabus
 - `outside.html`: start of Consultant for Hire
-- `stats-guru.html`: questions and answers for Lessons 7 and 14
-- `assignments-7.html`, `assignments.html`: client assignments for Lessons 7 and 14
+- `stats-guru.html`: questions and answers for Lessons 3, 7, and 14
+- `assignments-3.html`, `assignments-7.html`, `assignments.html`: client assignments for Lessons 3, 7, and 14
+- `maria.html`, `gerald.html`: government and medical jobs for Lessons 3 and 14
 - `juan.html`, `alyis-wade.html`: Lesson 7 government and medical jobs
 - `assets/css/style.css`: all of the styling
 - `assets/js/site.js`: picture labels and phone directory sorting
-- `assets/video`: videos for Lessons 7 and 14 and their captions
+- `assets/video`: videos for Lessons 3, 7, and 14 and their captions
 - `assets/img`, `assets/data`, `assets/fonts`: pictures, spreadsheets and fonts
 
 ## Put it on GitHub Pages
@@ -38,6 +40,11 @@ The address will be `https://<username>.github.io/<repository>/`.
 
 Use lowercase file names. GitHub treats `Page.html` and `page.html` as different files.
 
+## Lesson 3 data
+
+- `assets/data/kentucky-tornado-records-2021.xlsx`: [NOAA Storm Events Database](https://www.ncei.noaa.gov/access/storm-events-database/), 2021. One row for each county a tornado touched.
+- `assets/data/health-survey-sample.xlsx`: 40 adults picked at random from [NHANES 2017-2018](https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017), Centers for Disease Control and Prevention. Practice data only.
+
 ## Lesson 7 data
 
 - `assets/data/household-water-use-by-state.xlsx`: [U.S. Geological Survey Circular 1441, Table 6](https://doi.org/10.3133/cir1441), 2015
@@ -45,4 +52,4 @@ Use lowercase file names. GitHub treats `Page.html` and `page.html` as different
 
 ## Rights
 
-The code, lesson text and videos belong to the author. The narration in both videos uses a computer-generated voice. The photos of people and most presentation slides come from [StockSnap](https://stocksnap.io/license) and are CC0. The [water treatment plant photo](https://commons.wikimedia.org/wiki/File:La_Crosse_sewer_plant.jpg) is CC0 from Wikimedia Commons. The notebook and the Rabin Consulting lobby are drawings made for this site. The fonts, Archivo and Public Sans, use the SIL Open Font License.
+The code, lesson text and videos belong to the author. The narration in the videos uses a computer-generated voice. The photos of people and most presentation slides come from [StockSnap](https://stocksnap.io/license) and are CC0. The [water treatment plant photo](https://commons.wikimedia.org/wiki/File:La_Crosse_sewer_plant.jpg) is CC0 from Wikimedia Commons. The notebooks and the Rabin Consulting lobby are drawings made for this site. The fonts, Archivo and Public Sans, use the SIL Open Font License.
