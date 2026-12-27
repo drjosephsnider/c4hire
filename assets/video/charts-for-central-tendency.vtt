@@ -1,0 +1,185 @@
+WEBVTT
+
+00:00.000 --> 00:02.862
+Charts for central tendency
+in Microsoft Excel.
+
+00:03.331 --> 00:07.081
+In this lesson, you will make two charts
+that show the center of your data.
+
+00:07.544 --> 00:10.851
+A column chart shows the mode,
+which is the most common group.
+
+00:11.372 --> 00:15.400
+A histogram shows where the mean and
+the median fall when you have amounts.
+
+00:15.850 --> 00:17.358
+Here is an example.
+
+00:17.646 --> 00:20.432
+A help desk kept a record of 15 calls.
+
+00:20.689 --> 00:22.916
+Column A has the reason for each call.
+
+00:23.183 --> 00:25.555
+Column B has the number of minutes it took.
+
+00:25.884 --> 00:28.704
+The reasons are groups, so
+they go in a column chart.
+
+00:29.094 --> 00:32.250
+The minutes are amounts,
+so they go in a histogram.
+
+00:32.700 --> 00:34.646
+Start with the reasons.
+
+00:34.619 --> 00:36.216
+Type each reason in column D,
+
+00:36.216 --> 00:39.519
+and use the COUNTIF function in
+column E to count the calls.
+
+00:39.980 --> 00:45.322
+There are 6 password calls, 4 printer
+calls, 3 email calls, and 2 network calls.
+
+00:45.890 --> 00:49.668
+List them from most to least, because
+these groups have no natural order.
+
+00:50.276 --> 00:52.005
+Select the reasons and their counts.
+
+00:52.406 --> 00:56.938
+On the Insert tab, choose the column chart
+button, and then choose Clustered Column.
+
+00:57.409 --> 00:58.935
+The tallest column is the mode.
+
+00:59.199 --> 01:00.340
+Here, it is Password.
+
+01:01.005 --> 01:04.660
+Make sure the scale on the side starts at
+zero, so the heights are fair to compare.
+
+01:05.110 --> 01:06.534
+Next, the minutes.
+
+01:06.839 --> 01:08.157
+Select column B.
+
+01:08.634 --> 01:13.225
+On the Insert tab, choose the statistic
+chart button, and then choose Histogram.
+
+01:13.619 --> 01:15.587
+Excel picks the width of the bars for you.
+
+01:15.867 --> 01:19.456
+To change it, right-click the
+numbers across the bottom,
+
+01:19.456 --> 01:22.084
+choose Format Axis, and type a bin width.
+
+01:22.613 --> 01:23.980
+Here, we will use 10.
+
+01:24.481 --> 01:26.296
+Each bar now covers 10 minutes.
+
+01:26.550 --> 01:30.869
+The first bar goes from 5 to 15
+minutes, and it has 6 calls.
+
+01:31.418 --> 01:34.830
+The bars touch, because the
+minutes run on one scale.
+
+01:35.280 --> 01:36.641
+Now find the center.
+
+01:36.946 --> 01:40.946
+Use the AVERAGE function for the mean,
+and the MEDIAN function for the median.
+
+01:41.455 --> 01:43.151
+The mean is 23 minutes.
+
+01:43.496 --> 01:45.217
+The median is 18 minutes.
+
+01:45.841 --> 01:47.387
+Look at where they fall on the chart.
+
+01:47.766 --> 01:51.348
+Both are in the second bar, but
+the mean is farther to the right.
+
+01:51.813 --> 01:54.562
+A few long calls make a
+tail on the right side.
+
+01:54.929 --> 01:56.830
+Those calls pull the mean up.
+
+01:57.332 --> 01:59.560
+The median stays closer
+to most of the calls.
+
+02:00.010 --> 02:01.815
+The shape helps you choose.
+
+02:02.001 --> 02:04.150
+When the two sides look about the same,
+
+02:04.150 --> 02:07.401
+the mean and the median are
+close, and the mean works well.
+
+02:08.043 --> 02:11.942
+When there is a long tail, the mean
+usually moves toward the tail,
+
+02:11.942 --> 02:14.423
+and the median is often the better choice.
+
+02:14.846 --> 02:18.850
+This is a guide and not a law,
+so calculate both and check.
+
+02:19.300 --> 02:21.590
+For these calls, report the median.
+
+02:21.762 --> 02:24.750
+Click the chart title, and
+type what the chart shows.
+
+02:24.969 --> 02:29.220
+For example: About half of the
+calls took 18 minutes or less.
+
+02:29.670 --> 02:32.616
+Use a column chart for
+groups, and find the mode.
+
+02:32.947 --> 02:36.666
+Use a histogram for amounts, and
+compare the mean and the median.
+
+02:37.072 --> 02:39.130
+Then choose the center that fits the shape.
+
+02:39.539 --> 02:41.670
+Now try it yourself on
+the practice problems.
+
