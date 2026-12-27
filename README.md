@@ -19,7 +19,7 @@ It is plain HTML, CSS and a small JavaScript file. There is nothing to install o
 - `juan.html`, `alyis-wade.html`: Lesson 7 government and medical jobs
 - `assets/css/style.css`: all of the styling
 - `assets/js/site.js`: picture labels and phone directory sorting
-- `assets/video`: Lesson 7 video and its captions
+- `assets/video`: videos for Lessons 7 and 14 and their captions
 - `assets/img`, `assets/data`, `assets/fonts`: pictures, spreadsheets and fonts
 
 ## Put it on GitHub Pages
@@ -45,4 +45,4 @@ Use lowercase file names. GitHub treats `Page.html` and `page.html` as different
 
 ## Rights
 
-The code, lesson text and Lesson 7 video belong to the author. The video narration uses a computer-generated voice. The photos of people and most presentation slides come from [StockSnap](https://stocksnap.io/license) and are CC0. The [water treatment plant photo](https://commons.wikimedia.org/wiki/File:La_Crosse_sewer_plant.jpg) is CC0 from Wikimedia Commons. The notebook and the Rabin Consulting lobby are drawings made for this site. The fonts, Archivo and Public Sans, use the SIL Open Font License.
+The code, lesson text and videos belong to the author. The narration in both videos uses a computer-generated voice. The photos of people and most presentation slides come from [StockSnap](https://stocksnap.io/license) and are CC0. The [water treatment plant photo](https://commons.wikimedia.org/wiki/File:La_Crosse_sewer_plant.jpg) is CC0 from Wikimedia Commons. The notebook and the Rabin Consulting lobby are drawings made for this site. The fonts, Archivo and Public Sans, use the SIL Open Font License.
