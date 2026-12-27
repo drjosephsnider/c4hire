@@ -34,4 +34,4 @@ Use lowercase file names. GitHub treats `Page.html` and `page.html` as different
 
 ## Rights
 
-The code and lesson text belong to the author. The people and presentation slides are drawings made for this site. The fonts, Archivo and Public Sans, use the SIL Open Font License.
+The code and lesson text belong to the author. The photos of people and most presentation slides come from [StockSnap](https://stocksnap.io/license) and are CC0. The [water treatment plant photo](https://commons.wikimedia.org/wiki/File:La_Crosse_sewer_plant.jpg) is CC0 from Wikimedia Commons. The notebook and the Rabin Consulting lobby are drawings made for this site. The fonts, Archivo and Public Sans, use the SIL Open Font License.
