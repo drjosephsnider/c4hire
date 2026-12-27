@@ -1,6 +1,6 @@
 # C4Hire: Business Statistics
 
-A Business Statistics course site by Joseph A. Snider. Lesson 7, Basic Statistics, and Lesson 14, Simple Linear Regression, are complete. Lesson 2, Surveys, and Lesson 3, Type of Data, are drafts. The other lessons are under construction.
+A Business Statistics course site by Joseph A. Snider. Lesson 7, Basic Statistics, and Lesson 14, Simple Linear Regression, are complete. Lesson 2, Surveys, Lesson 3, Type of Data, and Lesson 4, Chart for Central Tendency, are drafts. The other lessons are under construction.
 
 It is plain HTML, CSS and a small JavaScript file. There is nothing to install or build. Open `index.html` to view it on your own computer.
 
@@ -11,17 +11,18 @@ It is plain HTML, CSS and a small JavaScript file. There is nothing to install o
 - `simple-linear-regression.html`: Lesson 14 WebQuest
 - `surveys.html`: Lesson 2 WebQuest (draft)
 - `type-of-data.html`: Lesson 3 WebQuest (draft)
+- `chart-for-central-tendency.html`: Lesson 4 WebQuest (draft)
 - `basic-statistics.html`: Lesson 7 WebQuest
-- `types-of-data-transcript.html`, `basic-statistics-transcript.html`, `simple-linear-regression-transcript.html`: video transcripts with descriptions of the screen
+- `types-of-data-transcript.html`, `charts-for-central-tendency-transcript.html`, `basic-statistics-transcript.html`, `simple-linear-regression-transcript.html`: video transcripts with descriptions of the screen
 - `syllabus.html`: syllabus
 - `outside.html`: start of Consultant for Hire
-- `stats-guru.html`: questions and answers for Lessons 3, 7, and 14
-- `assignments-3.html`, `assignments-7.html`, `assignments.html`: client assignments for Lessons 3, 7, and 14
+- `stats-guru.html`: questions and answers for Lessons 3, 4, 7, and 14
+- `assignments-3.html`, `assignments-4.html`, `assignments-7.html`, `assignments.html`: client assignments for Lessons 3, 4, 7, and 14
 - `maria.html`, `gerald.html`: government and medical jobs for Lessons 3 and 14
-- `juan.html`, `alyis-wade.html`: Lesson 7 government and medical jobs
+- `juan.html`, `alyis-wade.html`: jobs for Lessons 4 and 7 (travel, government, and medical)
 - `assets/css/style.css`: all of the styling
 - `assets/js/site.js`: picture labels and phone directory sorting
-- `assets/video`: videos for Lessons 3, 7, and 14 and their captions
+- `assets/video`: videos for Lessons 3, 4, 7, and 14 and their captions
 - `assets/img`, `assets/data`, `assets/fonts`: pictures, spreadsheets and fonts
 
 ## Put it on GitHub Pages
@@ -44,6 +45,11 @@ Use lowercase file names. GitHub treats `Page.html` and `page.html` as different
 
 - `assets/data/kentucky-tornado-records-2021.xlsx`: [NOAA Storm Events Database](https://www.ncei.noaa.gov/access/storm-events-database/), 2021. One row for each county a tornado touched.
 - `assets/data/health-survey-sample.xlsx`: 40 adults picked at random from [NHANES 2017-2018](https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017), Centers for Disease Control and Prevention. Practice data only.
+
+## Lesson 4 data
+
+- `assets/data/late-flights-louisville.xlsx`: 80 late flights picked at random from the [Reporting Carrier On-Time Performance](https://www.transtats.bts.gov/DL_SelectFields.aspx?gnoyr_VQ=FGJ) data, July 2025, Bureau of Transportation Statistics. Practice data only.
+- `assets/data/pulse-and-cuff-size.xlsx`: 120 adults picked at random from [NHANES 2017-2018](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm), Centers for Disease Control and Prevention. Practice data only.
 
 ## Lesson 7 data
 
