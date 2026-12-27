@@ -1,0 +1,178 @@
+WEBVTT
+
+00:00.000 --> 00:03.811
+Charts for variability in Microsoft Excel.
+
+00:03.799 --> 00:07.531
+In this lesson, you will make a chart
+that shows how spread out your data is.
+
+00:07.921 --> 00:12.753
+A box and whisker chart, also called a box
+plot, shows the spread in one picture.
+
+00:13.132 --> 00:16.449
+Then you will measure the spread
+with three numbers: the range,
+
+00:16.449 --> 00:19.187
+the interquartile range,
+and the standard deviation.
+
+00:19.690 --> 00:21.147
+Here is an example.
+
+00:21.609 --> 00:25.623
+An office tested two delivery
+companies, Cedar and Maple.
+
+00:26.141 --> 00:28.124
+Each one made 7 deliveries.
+
+00:28.992 --> 00:30.788
+Column A has the company.
+
+00:31.406 --> 00:34.563
+Column B has the number of
+days each delivery took.
+
+00:35.152 --> 00:39.672
+Both companies have a mean of
+6 days and a median of 6 days.
+
+00:40.084 --> 00:42.970
+If you only look at the
+center, they are the same.
+
+00:43.420 --> 00:45.919
+To see the spread, put the company names in
+
+00:45.919 --> 00:48.418
+one column and the days in the next column.
+
+00:48.593 --> 00:50.977
+Select both columns, with the labels.
+
+00:51.455 --> 00:54.845
+On the Insert tab, choose
+the statistic chart button,
+
+00:54.845 --> 00:56.891
+and then choose Box and Whisker.
+
+00:57.107 --> 00:59.500
+Excel draws one box for each company.
+
+00:59.950 --> 01:01.610
+Here is how to read the chart.
+
+01:01.964 --> 01:04.307
+The box holds the middle half of the data.
+
+01:04.552 --> 01:08.922
+The bottom of the box is the first quartile,
+and the top is the third quartile.
+
+01:09.248 --> 01:11.289
+The line inside the box is the median.
+
+01:11.625 --> 01:12.895
+The X is the mean.
+
+01:13.250 --> 01:16.028
+The lines above and below
+the box are the whiskers.
+
+01:16.198 --> 01:19.780
+They reach to the lowest and highest
+values that are not outliers.
+
+01:19.901 --> 01:24.268
+A dot past the whiskers is an outlier,
+which is a value far from the rest.
+
+01:24.419 --> 01:27.190
+Maple had one delivery that took 12 days.
+
+01:27.640 --> 01:29.194
+Now measure the spread.
+
+01:29.481 --> 01:32.692
+The range is the largest value
+minus the smallest value.
+
+01:32.961 --> 01:34.653
+Cedar has a range of 4 days.
+
+01:34.997 --> 01:36.576
+Maple has a range of 9 days.
+
+01:37.269 --> 01:41.049
+For the interquartile range, use
+the QUARTILE.EXC function to find
+
+01:41.049 --> 01:44.542
+the third quartile and the first
+quartile, and then subtract.
+
+01:45.038 --> 01:46.194
+Cedar has 2 days.
+
+01:46.526 --> 01:47.591
+Maple has 3 days.
+
+01:47.932 --> 01:51.962
+For the standard deviation,
+use the STDEV.S function.
+
+01:52.284 --> 01:54.268
+Cedar has about 1.4 days.
+
+01:54.570 --> 01:55.760
+Maple has 3 days.
+
+01:56.210 --> 01:57.817
+Which one should you report?
+
+01:58.406 --> 02:02.712
+When the two sides look about the same,
+use the standard deviation with the mean.
+
+02:03.412 --> 02:05.699
+When there is an outlier or a long tail,
+
+02:05.699 --> 02:08.215
+use the interquartile range with the median.
+
+02:08.737 --> 02:11.373
+One extreme value changes them very little.
+
+02:11.690 --> 02:16.010
+The range is easy to explain, but
+it depends on only two values.
+
+02:16.460 --> 02:18.484
+Now say what the chart shows.
+
+02:18.780 --> 02:20.919
+Click the chart title, and type it there.
+
+02:21.372 --> 02:26.300
+For example: Both companies average
+6 days, but Cedar varies less.
+
+02:26.750 --> 02:29.488
+Make a box and whisker
+chart to see the spread.
+
+02:29.814 --> 02:33.475
+A taller box means the middle half
+of the data is more spread out.
+
+02:34.302 --> 02:36.566
+Then report the measure that fits your data.
+
+02:37.160 --> 02:39.510
+Now try it yourself on
+the practice problems.
+
