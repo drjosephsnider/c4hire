@@ -15,17 +15,17 @@ It is plain HTML, CSS and a small JavaScript file. There is nothing to install o
 - `chart-for-central-tendency.html`: Lesson 4 WebQuest
 - `chart-for-variability.html`: Lesson 5 WebQuest
 - `basic-statistics.html`: Lesson 7 WebQuest
-- `databases-transcript.html`, `types-of-data-transcript.html`, `charts-for-central-tendency-transcript.html`, `charts-for-variability-transcript.html`, `basic-statistics-transcript.html`, `simple-linear-regression-transcript.html`: video transcripts with descriptions of the screen
+- `databases-transcript.html`, `surveys-transcript.html`, `types-of-data-transcript.html`, `charts-for-central-tendency-transcript.html`, `charts-for-variability-transcript.html`, `basic-statistics-transcript.html`, `simple-linear-regression-transcript.html`: video transcripts with descriptions of the screen
 - `syllabus.html`: syllabus
 - `outside.html`: start of Consultant for Hire
-- `stats-guru.html`: questions and answers for Lessons 1, 3, 4, 5, 7, and 14
-- `assignments-1.html`, `assignments-3.html`, `assignments-4.html`, `assignments-5.html`, `assignments-7.html`, `assignments.html`: client assignments for Lessons 1, 3, 4, 5, 7, and 14
-- `maria.html`, `gerald.html`: government and medical jobs for Lessons 3 and 14. Gerald also has the medical job for Lesson 1. Maria also has the trucking job for Lesson 5
+- `stats-guru.html`: questions and answers for Lessons 1, 2, 3, 4, 5, 7, and 14
+- `assignments-1.html`, `assignments-2.html`, `assignments-3.html`, `assignments-4.html`, `assignments-5.html`, `assignments-7.html`, `assignments.html`: client assignments for Lessons 1, 2, 3, 4, 5, 7, and 14
+- `maria.html`, `gerald.html`: government and medical jobs for Lessons 3 and 14. Gerald also has the medical job for Lesson 1. Maria has the government job for Lesson 2, and Alyis has the medical job. Maria also has the trucking job for Lesson 5
 - `mr-cho.html`: medical job for Lesson 5
 - `juan.html`, `alyis-wade.html`: jobs for Lessons 4 and 7 (travel, government, and medical). Juan also has the banking job for Lesson 1
 - `assets/css/style.css`: all of the styling
 - `assets/js/site.js`: picture labels and phone directory sorting
-- `assets/video`: videos for Lessons 1, 3, 4, 5, 7, and 14 and their captions
+- `assets/video`: videos for Lessons 1, 2, 3, 4, 5, 7, and 14 and their captions
 - `assets/img`, `assets/data`, `assets/fonts`: pictures, spreadsheets and fonts
 
 ## Put it on GitHub Pages
@@ -48,6 +48,11 @@ Use lowercase file names. GitHub treats `Page.html` and `page.html` as different
 
 - `assets/data/louisville-bank-branches.xlsx`: banks and branches in Jefferson County, Kentucky, June 30, 2026, from the [Summary of Deposits](https://banks.data.fdic.gov/bankfind-suite/SOD), Federal Deposit Insurance Corporation
 - `assets/data/kentucky-hospital-surveys.xlsx`: [hospitals](https://data.cms.gov/provider-data/dataset/xubh-q36u) and [patient survey scores](https://data.cms.gov/provider-data/dataset/dgck-syfz) for Kentucky, 2025, Centers for Medicare & Medicaid Services
+
+## Lesson 2 data
+
+- `assets/data/library-survey-responses.xlsx`: library answers from the [2026 San Francisco City Survey](https://data.sf.gov/d/nufj-bfbw), City and County of San Francisco
+- `assets/data/health-survey-responses.xlsx`: 400 adults from the [2025 National Health Interview Survey](https://www.cdc.gov/nchs/nhis/documentation/index.html), Centers for Disease Control and Prevention
 
 ## Lesson 3 data
 

@@ -1,0 +1,182 @@
+WEBVTT
+
+00:00.000 --> 00:01.100
+Surveys.
+
+00:01.809 --> 00:04.820
+In this lesson, you will
+write good survey questions,
+
+00:04.820 --> 00:08.173
+collect the answers, and summarize
+them in Microsoft Excel.
+
+00:08.246 --> 00:11.035
+A survey asks a group of
+people the same questions,
+
+00:11.035 --> 00:13.385
+so the answers can be counted and compared.
+
+00:13.890 --> 00:16.101
+Start with what you need to know.
+
+00:16.532 --> 00:17.838
+Here is an example.
+
+00:17.914 --> 00:21.571
+The owner of a coffee shop wants
+to know what customers buy,
+
+00:21.571 --> 00:24.679
+how satisfied they are, and
+how often they come in.
+
+00:25.144 --> 00:26.810
+That is three questions.
+
+00:27.260 --> 00:29.596
+Each question gives you a kind of data.
+
+00:29.927 --> 00:31.385
+What do you buy most often?
+
+00:31.603 --> 00:34.315
+The answers are names,
+so this is nominal data.
+
+00:34.973 --> 00:36.151
+How satisfied are you?
+
+00:36.436 --> 00:40.135
+The answers have an order, from
+not satisfied to very satisfied.
+
+00:40.453 --> 00:41.678
+This is ordinal data.
+
+00:42.368 --> 00:44.823
+How many times did you
+visit in the last 30 days?
+
+00:45.180 --> 00:47.580
+The answer is a number, so
+you can find the average.
+
+00:48.030 --> 00:49.441
+Now check the wording.
+
+00:49.613 --> 00:51.304
+Ask about one thing at a time.
+
+00:51.567 --> 00:54.082
+If you ask about prices
+and service together,
+
+00:54.082 --> 00:56.990
+you will not know which one
+the person is answering.
+
+00:57.485 --> 00:59.403
+Do not push people toward an answer.
+
+00:59.865 --> 01:02.611
+Ask how the new menu
+compares with the old one,
+
+01:02.611 --> 01:04.948
+and not if they agree that it is better.
+
+01:05.742 --> 01:07.983
+Make sure the choices do not overlap.
+
+01:08.074 --> 01:10.741
+If the choices are 1 to 5 and 5 to 10,
+
+01:10.741 --> 01:14.600
+a person with 5 visits does
+not know which one to pick.
+
+01:15.120 --> 01:18.131
+You can build the survey
+for free in Google Forms.
+
+01:18.220 --> 01:20.930
+Add each question, and choose its type.
+
+01:20.949 --> 01:25.263
+Then ask two people to try it, and
+fix anything that confuses them.
+
+01:25.700 --> 01:28.967
+When it is ready, publish the
+form and send people the link.
+
+01:29.424 --> 01:32.840
+Later, download the answers
+and open them in Excel.
+
+01:33.290 --> 01:35.820
+Here are the answers from 10 customers.
+
+01:36.211 --> 01:39.914
+Each row is one person, and
+each column is one question.
+
+01:40.513 --> 01:43.727
+To count an answer, use
+the COUNTIF function.
+
+01:43.727 --> 01:46.512
+5 people said they were very satisfied.
+
+01:47.351 --> 01:50.984
+To get the percent, divide
+by the number of people who
+
+01:50.984 --> 01:54.618
+answered that question. 5
+divided by 10 is 50 percent.
+
+01:54.722 --> 01:57.696
+For the visits, find the
+mean and the median.
+
+01:58.114 --> 02:00.834
+The mean is 8 and the median is 6.
+
+02:01.266 --> 02:02.966
+One person skipped this question.
+
+02:03.268 --> 02:07.250
+Excel leaves out the empty cell,
+so do not type a zero there.
+
+02:07.700 --> 02:10.038
+Last, look at who answered.
+
+02:10.613 --> 02:14.723
+The owner sent the survey to
+40 customers, and 10 answered.
+
+02:15.016 --> 02:17.253
+The response rate is 25 percent.
+
+02:17.769 --> 02:22.380
+The other 30 may feel different, so tell
+the reader how many people answered.
+
+02:22.830 --> 02:24.603
+Decide what you need to know.
+
+02:25.027 --> 02:26.296
+Write clear questions.
+
+02:26.559 --> 02:29.700
+Count the answers, and tell
+the reader who answered.
+
+02:30.114 --> 02:32.270
+Now try it yourself on
+the practice problems.
+
