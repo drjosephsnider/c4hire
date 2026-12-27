@@ -1,6 +1,6 @@
 # C4Hire: Business Statistics
 
-A Business Statistics course site by Joseph A. Snider. Lesson 14, Simple Linear Regression, is complete. Lesson 2, Surveys, and Lesson 7, Basic Statistics, are drafts. The other lessons are under construction.
+A Business Statistics course site by Joseph A. Snider. Lesson 7, Basic Statistics, and Lesson 14, Simple Linear Regression, are complete. Lesson 2, Surveys, is a draft. The other lessons are under construction.
 
 It is plain HTML, CSS and a small JavaScript file. There is nothing to install or build. Open `index.html` to view it on your own computer.
 
@@ -10,10 +10,13 @@ It is plain HTML, CSS and a small JavaScript file. There is nothing to install o
 - `course.html`: course map with the 17 lessons
 - `simple-linear-regression.html`: Lesson 14 WebQuest
 - `surveys.html`: Lesson 2 WebQuest (draft)
-- `basic-statistics.html`: Lesson 7 WebQuest (draft)
+- `basic-statistics.html`: Lesson 7 WebQuest
 - `basic-statistics-transcript.html`, `simple-linear-regression-transcript.html`: video transcripts with descriptions of the screen
 - `syllabus.html`: syllabus
 - `outside.html`: start of Consultant for Hire
+- `stats-guru.html`: questions and answers for Lessons 7 and 14
+- `assignments-7.html`, `assignments.html`: client assignments for Lessons 7 and 14
+- `juan.html`, `alyis-wade.html`: Lesson 7 government and medical jobs
 - `assets/css/style.css`: all of the styling
 - `assets/js/site.js`: picture labels and phone directory sorting
 - `assets/video`: Lesson 7 video and its captions
@@ -34,6 +37,11 @@ The address will be `https://<username>.github.io/<repository>/`.
 2. In `course.html`, find the lesson in the list and link it the same way Lesson 14 is linked.
 
 Use lowercase file names. GitHub treats `Page.html` and `page.html` as different files.
+
+## Lesson 7 data
+
+- `assets/data/household-water-use-by-state.xlsx`: [U.S. Geological Survey Circular 1441, Table 6](https://doi.org/10.3133/cir1441), 2015
+- `assets/data/blood-pressure-sample.xlsx`: 40 adults picked at random from [NHANES 2017-2018](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm), Centers for Disease Control and Prevention. Practice data only.
 
 ## Rights
 
