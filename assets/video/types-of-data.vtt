@@ -1,0 +1,188 @@
+WEBVTT
+
+00:00.000 --> 00:02.450
+Types of data in Microsoft Excel.
+
+00:03.049 --> 00:06.602
+In this lesson, you will learn to
+tell what type of data you have,
+
+00:06.602 --> 00:09.240
+and why the type decides
+what you can do with it.
+
+00:09.903 --> 00:13.613
+Categorical data puts each
+person or thing into a group.
+
+00:14.004 --> 00:17.231
+It comes in two types: nominal and ordinal.
+
+00:17.760 --> 00:20.430
+Numerical data is a count or a measurement.
+
+00:20.796 --> 00:24.720
+It also comes in two types:
+discrete and continuous.
+
+00:25.170 --> 00:26.693
+Here is an example.
+
+00:27.140 --> 00:32.051
+An oil change shop recorded four
+things about each of eight customers.
+
+00:32.235 --> 00:34.319
+Each row is one customer.
+
+00:34.319 --> 00:38.499
+Each column is one variable: how they
+paid, how they rated the service,
+
+00:38.499 --> 00:42.621
+how many visits they made this year,
+and how many minutes they waited.
+
+00:42.888 --> 00:49.135
+To find the type, look at one column and
+ask: is each value a group, or an amount?
+
+00:49.250 --> 00:51.716
+For groups, ask if they have an order.
+
+00:51.963 --> 00:55.090
+For amounts, ask if they
+were counted or measured.
+
+00:55.540 --> 00:56.874
+Start with payment.
+
+00:57.279 --> 01:01.088
+Cash, card, and app are groups,
+and they have no natural order.
+
+01:01.323 --> 01:02.748
+That is nominal data.
+
+01:03.131 --> 01:05.196
+You can count nominal data.
+
+01:05.183 --> 01:10.144
+Click an empty cell, and type
+=COUNTIF, then the range, a comma,
+
+01:10.144 --> 01:14.563
+and the word Card in quotation
+marks, all in parentheses.
+
+01:15.314 --> 01:17.380
+Four of the eight customers paid by card.
+
+01:17.872 --> 01:20.980
+Card is the most common
+group, so it is the mode.
+
+01:21.430 --> 01:22.877
+Next is the rating.
+
+01:23.134 --> 01:27.655
+Poor, fair, good, and excellent are
+groups too, but they have an order.
+
+01:27.914 --> 01:29.414
+That is ordinal data.
+
+01:29.839 --> 01:33.782
+Count these the same way, but list
+the groups from low to high yourself.
+
+01:34.123 --> 01:36.383
+If you sort the words, Excel puts them in
+
+01:36.383 --> 01:38.918
+alphabetical order, and
+Excellent comes first.
+
+01:39.403 --> 01:43.860
+Because there is an order, you can also
+find the middle rating, the median.
+
+01:44.086 --> 01:45.255
+Here, it is Good.
+
+01:45.816 --> 01:50.270
+Be careful with averages, because the
+steps between ratings may not be equal.
+
+01:50.720 --> 01:52.397
+Visits are counted.
+
+01:52.622 --> 01:56.650
+A customer can make two visits or
+three visits, but not two and a half.
+
+01:56.708 --> 01:58.325
+That is discrete data.
+
+01:58.833 --> 02:01.277
+Now an average makes sense.
+
+02:01.503 --> 02:05.187
+Type =AVERAGE, then the
+range in parentheses.
+
+02:05.574 --> 02:07.040
+The mean is three visits.
+
+02:07.490 --> 02:08.861
+Minutes are measured.
+
+02:08.982 --> 02:13.226
+A wait can be 18 minutes, 18 and a
+half minutes, or anything in between.
+
+02:13.465 --> 02:15.060
+That is continuous data.
+
+02:15.327 --> 02:16.760
+The average works here too.
+
+02:16.959 --> 02:19.250
+The mean wait is 22 minutes.
+
+02:19.700 --> 02:22.245
+Watch out for numbers
+that are really labels.
+
+02:22.559 --> 02:25.276
+Suppose the shop also
+recorded each ZIP code.
+
+02:25.663 --> 02:28.525
+Excel will average the ZIP
+codes without a warning.
+
+02:29.026 --> 02:32.146
+The answer looks exact,
+but it means nothing.
+
+02:32.134 --> 02:35.796
+A ZIP code is a group with no
+natural order, so it is nominal.
+
+02:36.313 --> 02:39.820
+If an average would make no
+sense, count the groups instead.
+
+02:40.270 --> 02:45.642
+Those are the four types: nominal,
+ordinal, discrete, and continuous.
+
+02:46.121 --> 02:49.362
+Find the type first, and
+then choose the statistic.
+
+02:49.680 --> 02:51.870
+Now try it yourself on
+the practice problems.
+
