@@ -11,6 +11,7 @@ It is plain HTML, CSS and a small JavaScript file. There is nothing to install o
 - `simple-linear-regression.html`: Lesson 14 WebQuest
 - `surveys.html`: Lesson 2 WebQuest (draft)
 - `basic-statistics.html`: Lesson 7 WebQuest (draft)
+- `basic-statistics-transcript.html`, `simple-linear-regression-transcript.html`: video transcripts with descriptions of the screen
 - `syllabus.html`: syllabus
 - `outside.html`: start of Consultant for Hire
 - `assets/css/style.css`: all of the styling
