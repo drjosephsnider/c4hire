@@ -1,0 +1,166 @@
+WEBVTT
+
+00:00.000 --> 00:03.577
+Databases in Microsoft Excel.
+
+00:03.591 --> 00:06.587
+In this lesson, you will
+keep data in tables,
+
+00:06.587 --> 00:10.182
+connect two tables, and use
+them to answer a question.
+
+00:10.919 --> 00:13.812
+A database is an organized
+collection of data.
+
+00:14.184 --> 00:17.037
+Most databases keep the data in tables.
+
+00:17.311 --> 00:20.565
+Excel is a spreadsheet
+and not a full database,
+
+00:20.565 --> 00:23.611
+but you can use it to learn how tables work.
+
+00:24.130 --> 00:25.469
+Here is an example.
+
+00:25.970 --> 00:29.354
+An office supply company keeps
+a table of its customers.
+
+00:29.567 --> 00:31.155
+Each row is a record.
+
+00:31.255 --> 00:32.858
+One record is one customer.
+
+00:33.264 --> 00:34.894
+Each column is a field.
+
+00:35.066 --> 00:39.395
+This table has three fields:
+customer number, name, and city.
+
+00:39.524 --> 00:42.850
+Every value in a field is
+the same kind of fact.
+
+00:43.300 --> 00:45.826
+The customer number is the primary key.
+
+00:45.957 --> 00:49.116
+It is different for every
+record, and it is never blank.
+
+00:49.679 --> 00:53.648
+Names do not make good keys, because
+two customers can have the same name.
+
+00:54.332 --> 00:57.972
+To check a key, count how many
+times each number appears.
+
+00:58.275 --> 00:59.765
+Use the COUNTIF function.
+
+01:00.105 --> 01:03.100
+If every answer is 1, there are no repeats.
+
+01:03.550 --> 01:06.502
+The company keeps its
+orders in a second table.
+
+01:06.746 --> 01:08.358
+One record is one order.
+
+01:08.746 --> 01:10.645
+The order number is the primary key.
+
+01:11.127 --> 01:13.681
+The orders table also
+has the customer number.
+
+01:14.111 --> 01:18.420
+This is called a foreign key, because it
+matches the primary key in another table.
+
+01:19.033 --> 01:22.060
+It can repeat, because one
+customer can have many orders.
+
+01:22.485 --> 01:25.047
+The name and city are not
+typed on every order.
+
+01:25.056 --> 01:26.291
+They are kept in one place.
+
+01:26.623 --> 01:29.270
+If a customer moves, you
+only change one cell.
+
+01:29.720 --> 01:31.480
+Now connect the tables.
+
+01:31.440 --> 01:35.490
+To put the city next to each
+order, use the XLOOKUP function.
+
+01:35.685 --> 01:40.073
+Give it the customer number, the column to
+search, and the column with the answer.
+
+01:40.296 --> 01:44.202
+The dollar signs keep the ranges from
+moving when you copy the formula down.
+
+01:44.616 --> 01:46.075
+Now every order has a city.
+
+01:46.637 --> 01:51.146
+If you see an #N/A error, that customer
+number is not in the customers table.
+
+01:51.424 --> 01:53.480
+Find out why before you go on.
+
+01:53.930 --> 01:55.654
+Now you can ask a question.
+
+01:55.995 --> 01:58.454
+How much did customers in Louisville order?
+
+01:58.850 --> 02:01.023
+Turn on the filter, and choose Louisville.
+
+02:01.456 --> 02:02.985
+There are 5 orders.
+
+02:03.300 --> 02:06.477
+To get the total, use the SUMIFS function.
+
+02:06.688 --> 02:09.786
+It adds the amounts for the rows
+where the city is Louisville.
+
+02:10.272 --> 02:13.050
+The total is 330 dollars.
+
+02:13.500 --> 02:15.676
+Keep one kind of thing in each table.
+
+02:16.007 --> 02:17.574
+Give every record a key.
+
+02:17.734 --> 02:21.627
+Use the key to connect the tables,
+and then ask your question.
+
+02:22.138 --> 02:24.260
+Now try it yourself on
+the practice problems.
+

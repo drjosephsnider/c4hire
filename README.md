@@ -1,6 +1,6 @@
 # C4Hire: Business Statistics
 
-A Business Statistics course site by Joseph A. Snider. Lesson 7, Basic Statistics, and Lesson 14, Simple Linear Regression, are complete. Lesson 2, Surveys, Lesson 3, Type of Data, Lesson 4, Chart for Central Tendency, and Lesson 5, Chart for Variability, are drafts. The other lessons are under construction.
+A Business Statistics course site by Joseph A. Snider. Lesson 3, Type of Data, Lesson 4, Chart for Central Tendency, Lesson 5, Chart for Variability, Lesson 7, Basic Statistics, and Lesson 14, Simple Linear Regression, are complete. Lesson 1, Databases, and Lesson 2, Surveys, are drafts. The other lessons are under construction.
 
 It is plain HTML, CSS and a small JavaScript file. There is nothing to install or build. Open `index.html` to view it on your own computer.
 
@@ -9,22 +9,23 @@ It is plain HTML, CSS and a small JavaScript file. There is nothing to install o
 - `index.html`: course list
 - `course.html`: course map with the 17 lessons
 - `simple-linear-regression.html`: Lesson 14 WebQuest
+- `databases.html`: Lesson 1 WebQuest (draft)
 - `surveys.html`: Lesson 2 WebQuest (draft)
-- `type-of-data.html`: Lesson 3 WebQuest (draft)
-- `chart-for-central-tendency.html`: Lesson 4 WebQuest (draft)
-- `chart-for-variability.html`: Lesson 5 WebQuest (draft)
+- `type-of-data.html`: Lesson 3 WebQuest
+- `chart-for-central-tendency.html`: Lesson 4 WebQuest
+- `chart-for-variability.html`: Lesson 5 WebQuest
 - `basic-statistics.html`: Lesson 7 WebQuest
-- `types-of-data-transcript.html`, `charts-for-central-tendency-transcript.html`, `charts-for-variability-transcript.html`, `basic-statistics-transcript.html`, `simple-linear-regression-transcript.html`: video transcripts with descriptions of the screen
+- `databases-transcript.html`, `types-of-data-transcript.html`, `charts-for-central-tendency-transcript.html`, `charts-for-variability-transcript.html`, `basic-statistics-transcript.html`, `simple-linear-regression-transcript.html`: video transcripts with descriptions of the screen
 - `syllabus.html`: syllabus
 - `outside.html`: start of Consultant for Hire
-- `stats-guru.html`: questions and answers for Lessons 3, 4, 5, 7, and 14
-- `assignments-3.html`, `assignments-4.html`, `assignments-5.html`, `assignments-7.html`, `assignments.html`: client assignments for Lessons 3, 4, 5, 7, and 14
-- `maria.html`, `gerald.html`: government and medical jobs for Lessons 3 and 14. Maria also has the trucking job for Lesson 5
+- `stats-guru.html`: questions and answers for Lessons 1, 3, 4, 5, 7, and 14
+- `assignments-1.html`, `assignments-3.html`, `assignments-4.html`, `assignments-5.html`, `assignments-7.html`, `assignments.html`: client assignments for Lessons 1, 3, 4, 5, 7, and 14
+- `maria.html`, `gerald.html`: government and medical jobs for Lessons 3 and 14. Gerald also has the medical job for Lesson 1. Maria also has the trucking job for Lesson 5
 - `mr-cho.html`: medical job for Lesson 5
-- `juan.html`, `alyis-wade.html`: jobs for Lessons 4 and 7 (travel, government, and medical)
+- `juan.html`, `alyis-wade.html`: jobs for Lessons 4 and 7 (travel, government, and medical). Juan also has the banking job for Lesson 1
 - `assets/css/style.css`: all of the styling
 - `assets/js/site.js`: picture labels and phone directory sorting
-- `assets/video`: videos for Lessons 3, 4, 5, 7, and 14 and their captions
+- `assets/video`: videos for Lessons 1, 3, 4, 5, 7, and 14 and their captions
 - `assets/img`, `assets/data`, `assets/fonts`: pictures, spreadsheets and fonts
 
 ## Put it on GitHub Pages
@@ -42,6 +43,11 @@ The address will be `https://<username>.github.io/<repository>/`.
 2. In `course.html`, find the lesson in the list and link it the same way Lesson 14 is linked.
 
 Use lowercase file names. GitHub treats `Page.html` and `page.html` as different files.
+
+## Lesson 1 data
+
+- `assets/data/louisville-bank-branches.xlsx`: banks and branches in Jefferson County, Kentucky, June 30, 2026, from the [Summary of Deposits](https://banks.data.fdic.gov/bankfind-suite/SOD), Federal Deposit Insurance Corporation
+- `assets/data/kentucky-hospital-surveys.xlsx`: [hospitals](https://data.cms.gov/provider-data/dataset/xubh-q36u) and [patient survey scores](https://data.cms.gov/provider-data/dataset/dgck-syfz) for Kentucky, 2025, Centers for Medicare & Medicaid Services
 
 ## Lesson 3 data
 

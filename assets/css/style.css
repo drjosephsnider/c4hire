@@ -168,3 +168,6 @@ a.spot::after{content:"";position:absolute;left:50%;top:50%;width:16px;height:16
 .video:has(video){border:1px solid var(--line)}
 @media (max-width:480px){.scroll table.fit th,.scroll table.fit td{padding-left:.35rem;padding-right:.35rem;font-size:.875rem}}
 @media print{.site-header,.toc,.video,.places{display:none}}
+
+/* Long Excel formulas wrap on small screens */
+p,li{overflow-wrap:anywhere}

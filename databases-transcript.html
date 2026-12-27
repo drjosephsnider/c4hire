@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Databases Video Transcript | C4Hire</title>
+<meta name="description" content="Databases Video Transcript: the narration and a description of what is shown on screen.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body class="plain">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="index.html">Courses</a></li><li><a href="course.html">Course map</a></li><li><a href="syllabus.html">Syllabus</a></li><li><a href="outside.html">Consultant for Hire</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="reading">
+<p class="label">Lesson 1: Databases</p>
+<h1>Databases Video Transcript</h1>
+<p class="lead">This transcript has the full narration and describes what is shown on screen. The video is 2 minutes and 26 seconds long.</p>
+<p><a href="databases.html#process">Back to the lesson</a></p>
+<section><h2>Introduction</h2><p><strong>On screen:</strong> The title, &quot;Lesson 1: Databases in Excel.&quot;</p><p><strong>Narrator:</strong> Databases in Microsoft Excel. In this lesson, you will keep data in tables, connect two tables, and use them to answer a question.</p><p><strong>On screen:</strong> A box appears: Database. An organized collection of data, kept in tables.</p><p><strong>Narrator:</strong> A database is an organized collection of data. Most databases keep the data in tables.</p><p><strong>On screen:</strong> A second box appears: Excel. A spreadsheet you can use to learn how tables work.</p><p><strong>Narrator:</strong> Excel is a spreadsheet and not a full database, but you can use it to learn how tables work.</p></section>
+<section><h2>Example: a table of customers</h2><p><strong>On screen:</strong> A sheet named Customers has the labels Customer ID, Name, and City in row 1. The records are 101, Main Bakery, Louisville; 102, Hill Dental, Lexington; 103, Park School, Louisville; 104, Reed Auto, Frankfort. Row 3, Hill Dental, is highlighted as one record.</p><p><strong>Narrator:</strong> Here is an example. An office supply company keeps a table of its customers. Each row is a record. One record is one customer.</p><p><strong>On screen:</strong> The City column is highlighted as one field.</p><p><strong>Narrator:</strong> Each column is a field. This table has three fields: customer number, name, and city. Every value in a field is the same kind of fact.</p></section>
+<section><h2>The primary key</h2><p><strong>On screen:</strong> The Customer ID column is highlighted as the primary key. Notes say that it is different for every record and never blank, and to use an ID number and not a name.</p><p><strong>Narrator:</strong> The customer number is the primary key. It is different for every record, and it is never blank. Names do not make good keys, because two customers can have the same name.</p><p><strong>On screen:</strong> A Count column is added in column D. The formula in D2 is =COUNTIF($A$2:$A$5,A2). It is copied down, and all four answers are 1.</p><p><strong>Narrator:</strong> To check a key, count how many times each number appears. Use the COUNTIF function. If every answer is 1, there are no repeats.</p></section>
+<section><h2>A second table</h2><p><strong>On screen:</strong> A sheet named Orders has the labels Order ID, Customer ID, and Amount. The records are order 1, customer 102, $80; order 2, customer 101, $45; order 3, customer 103, $120; order 4, customer 101, $60; order 5, customer 103, $75; order 6, customer 102, $40; order 7, customer 101, $30. The Order ID column is highlighted as the primary key.</p><p><strong>Narrator:</strong> The company keeps its orders in a second table. One record is one order. The order number is the primary key.</p><p><strong>On screen:</strong> The Orders and Customers sheets are side by side. Customer ID is highlighted in both. In Orders it is the foreign key.</p><p><strong>Narrator:</strong> The orders table also has the customer number. This is called a foreign key, because it matches the primary key in another table. It can repeat, because one customer can have many orders.</p><p><strong>On screen:</strong> The three orders for customer 101 are highlighted. In the Customers sheet, Main Bakery, Louisville, is highlighted one time.</p><p><strong>Narrator:</strong> The name and city are not typed on every order. They are kept in one place. If a customer moves, you only change one cell.</p></section>
+<section><h2>Connect the tables</h2><p><strong>On screen:</strong> A City column is added to Orders in column D. The formula in D2 is =XLOOKUP(B2,Customers!$A$2:$A$5,Customers!$C$2:$C$5). B2 is the customer number to find. A2 through A5 is the column to search. C2 through C5 is the column with the answer. The answer in D2 is Lexington.</p><p><strong>Narrator:</strong> Now connect the tables. To put the city next to each order, use the XLOOKUP function. Give it the customer number, the column to search, and the column with the answer.</p><p><strong>On screen:</strong> The formula is copied down. The cities for orders 1 through 7 are Lexington, Louisville, Louisville, Louisville, Louisville, Lexington, and Louisville.</p><p><strong>Narrator:</strong> The dollar signs keep the ranges from moving when you copy the formula down. Now every order has a city.</p><p><strong>On screen:</strong> The error is shown as #N/A. Notes say it may be a typing mistake or a missing customer. For Excel 2019 and older, the formula is =VLOOKUP(B2,Customers!$A$2:$C$5,3,FALSE).</p><p><strong>Narrator:</strong> If you see an #N/A error, that customer number is not in the customers table. Find out why before you go on.</p></section>
+<section><h2>Ask a question</h2><p><strong>On screen:</strong> On the Data tab, choose Filter, and then use the arrow next to City. Only orders 2, 3, 4, 5, and 7 are showing. A note says the other rows are hidden and not deleted.</p><p><strong>Narrator:</strong> Now you can ask a question. How much did customers in Louisville order? Turn on the filter, and choose Louisville. There are 5 orders.</p><p><strong>On screen:</strong> The formula is =SUMIFS(C2:C8,D2:D8,&quot;Louisville&quot;). The Louisville amounts are highlighted: 45 plus 120 plus 60 plus 75 plus 30 is 330.</p><p><strong>Narrator:</strong> To get the total, use the SUMIFS function. It adds the amounts for the rows where the city is Louisville. The total is 330 dollars.</p></section>
+<section><h2>Summary</h2><p><strong>On screen:</strong> Four steps. 1. Keep one kind of thing in each table. 2. Give every record a primary key. 3. Use the key to connect the tables. 4. Filter and summarize to answer the question.</p><p><strong>Narrator:</strong> Keep one kind of thing in each table. Give every record a key. Use the key to connect the tables, and then ask your question.</p><p><strong>On screen:</strong> The same four steps, with the title &quot;Your turn: practice problems 1 to 4.&quot;</p><p><strong>Narrator:</strong> Now try it yourself on the practice problems.</p></section>
+<p><a class="button" href="databases.html#process">Back to the lesson</a></p>
+</div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2015 C4Hire. Designed by Joseph A. Snider.</p>
+</footer>
+</body>
+</html>
