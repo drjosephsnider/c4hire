@@ -1,0 +1,140 @@
+WEBVTT
+
+00:00.000 --> 00:01.129
+Probability.
+
+00:01.451 --> 00:05.488
+In this lesson, you will find how
+likely something is to happen,
+
+00:05.488 --> 00:07.948
+and use Microsoft Excel to do the math.
+
+00:08.444 --> 00:11.370
+A probability is a number from 0 to 1.
+
+00:11.561 --> 00:13.503
+Zero means it cannot happen.
+
+00:13.745 --> 00:15.838
+One means it is certain to happen.
+
+00:16.148 --> 00:18.280
+Most people write it as a%.
+
+00:18.730 --> 00:20.632
+Here is an example.
+
+00:20.706 --> 00:24.529
+A coffee shop looked at
+its last 200 orders. 120
+
+00:24.529 --> 00:28.034
+were coffee, 50 were tea, and 30 were juice.
+
+00:28.566 --> 00:31.430
+To find the probability
+that an order is coffee,
+
+00:31.430 --> 00:34.175
+divide the coffee orders
+by all of the orders.
+
+00:34.550 --> 00:41.991
+In Excel, type =B2/B5. 120
+divided by 200 is 60%.
+
+00:42.115 --> 00:44.201
+Do the same for tea and juice.
+
+00:44.406 --> 00:47.160
+Tea is 25%, and juice is 15%.
+
+00:47.279 --> 00:50.040
+The three together add up to 100%.
+
+00:50.316 --> 00:52.450
+If yours do not, check your counts.
+
+00:52.900 --> 00:56.349
+What is the probability that
+an order is not coffee?
+
+00:56.865 --> 00:58.351
+You do not have to count again.
+
+00:58.711 --> 01:03.541
+Subtract from 1. 1 - 60% is 40%.
+
+01:03.830 --> 01:06.020
+This is called the complement.
+
+01:06.470 --> 01:08.531
+What about tea or juice?
+
+01:08.657 --> 01:15.055
+An order cannot be both, so
+add them. 25% plus 15% is 40%.
+
+01:15.392 --> 01:19.805
+Be careful when both can
+happen. 60% of the orders
+
+01:19.805 --> 01:23.953
+had coffee, 30% had a
+muffin, and 20% had both.
+
+01:24.452 --> 01:28.981
+If you add 60 and 30, you count
+the orders with both two times.
+
+01:29.195 --> 01:31.600
+So subtract the 20% one time.
+
+01:31.954 --> 01:35.710
+The probability of coffee
+or a muffin is 70%.
+
+01:36.160 --> 01:38.181
+Now think about two customers.
+
+01:38.460 --> 01:41.445
+What is the probability that
+both of them order coffee?
+
+01:41.722 --> 01:47.036
+If one order does not affect the
+other, they are independent,
+
+01:47.036 --> 01:50.433
+and you multiply. 60% times 60% is 36%.
+
+01:50.480 --> 01:55.715
+What is the probability that at least one
+of the next three customers orders coffee?
+
+01:56.114 --> 02:02.571
+Start with none. 40% times
+40% times 40% is 6.4%.
+
+02:02.819 --> 02:07.200
+Subtract that from 1,
+and the answer is 93.6%.
+
+02:07.650 --> 02:10.439
+To review, divide the count by the total.
+
+02:10.814 --> 02:12.746
+Subtract from 1 for not.
+
+02:13.427 --> 02:15.885
+Add for or, and take out the overlap.
+
+02:16.543 --> 02:19.376
+Multiply for and, when the
+events are independent.
+
+02:19.972 --> 02:22.290
+Now try it yourself on
+the practice problems.
+

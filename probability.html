@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Probability of Events Occurring | C4Hire</title>
+<meta name="description" content="A WebQuest on finding the probability of events in Excel, with a video tutorial and four practice problems.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body class="plain">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="index.html">Courses</a></li><li><a href="course.html">Course map</a></li><li><a href="syllabus.html">Syllabus</a></li><li><a href="outside.html">Consultant for Hire</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="lesson">
+<nav class="toc" aria-label="On this page"><ul><li><a href="#introduction">Introduction</a></li><li><a href="#task">Task</a></li><li><a href="#process">Process</a></li><li><a href="#evaluation">Evaluation</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#credits">Credits</a></li></ul></nav>
+<header><p class="label">Lesson 8: Probability of Events Occurring</p>
+<h1>How Likely Is It?</h1>
+<p class="lead">A WebQuest for finding how likely something is to happen, using Microsoft Excel.</p>
+<p class="draft">Draft lesson, not yet reviewed by the instructor.</p></header>
+<div class="prose">
+<section id="introduction"><h2>Introduction</h2>
+<p>Businesses make plans for things that may or may not happen. Will a delivery be late? Will a customer buy two items? A probability puts a number on it.</p><p>A probability is a number from 0 to 1. Zero means that it cannot happen, and 1 means that it is certain to happen. Most people write it as a percent. To find it, count how many times something happened, and divide by how many times it could have happened.</p><div class="scroll" tabindex="0" role="region" aria-label="Which rule to use"><table><thead><tr><th scope="col">The question</th><th scope="col">What to do</th><th scope="col">Example</th><th scope="col">Answer</th></tr></thead><tbody><tr><th scope="row">Not</th><td>Subtract from 1</td><td>60% of orders are coffee. What is the probability of not coffee?</td><td>1 &minus; 60% = 40%</td></tr><tr><th scope="row">Or</th><td>Add. If both can happen, subtract the overlap.</td><td>60% have coffee, 30% have a muffin, and 20% have both. What is the probability of coffee or a muffin?</td><td>60% + 30% &minus; 20% = 70%</td></tr><tr><th scope="row">And</th><td>Multiply, if one does not affect the other</td><td>What is the probability that the next two orders are both coffee?</td><td>60% &times; 60% = 36%</td></tr><tr><th scope="row">At least one</th><td>Find the probability of none, and subtract from 1</td><td>What is the probability of at least one coffee in the next three orders?</td><td>1 &minus; 40% &times; 40% &times; 40% = 93.6%</td></tr></tbody></table></div><p>Say what the percent is about. Gigerenzer et al. (2005) asked people what a 30% chance of rain tomorrow means, and people gave different answers. Some thought it meant 30% of the area or 30% of the time. "It rains on 3 of every 10 days like this one" is easier to understand.</p></section>
+<section id="task"><h2>The Task</h2>
+<p>In this lesson, you will:</p>
+<ol><li>Find a probability from counts</li><li>Decide when to add, subtract, or multiply</li><li>Decide if two events are independent</li><li>Find the probability of at least one</li></ol>
+<p>In order to master the skill, you can run the video tutorial as many times as you need to.</p></section>
+<section id="process"><h2>The Process</h2>
+<p>First you'll run the probability tutorial. It takes about two and a half minutes.</p>
+<div class="video"><video controls preload="metadata" playsinline poster="assets/img/probability-poster.jpg" aria-label="Probability in Microsoft Excel"><source src="assets/video/probability.mp4" type="video/mp4"><track kind="captions" src="assets/video/probability.vtt" srclang="en" label="English"></video></div>
+<p class="note"><a href="assets/video/probability.mp4">Open the video file</a> if the video does not play here.</p>
+<p><a href="probability-transcript.html">Read the transcript</a>, which also describes what is shown on screen.</p>
+<div class="problem"><h3>Practice problem 1</h3>
+<p>What would you do to answer each one: subtract from 1, add, add and subtract the overlap, or multiply? Then find the answer.</p>
+<ol><li>22% of employees are in training today. What is the probability that an employee is not?</li><li>A customer pays one way. 25% pay with cash and 60% pay with a credit card. What is the probability of cash or a credit card?</li><li>40% of customers buy shoes, 30% buy socks, and 15% buy both. What is the probability that a customer buys shoes or socks?</li><li>Two machines are in different buildings. Each one has a 10% probability of breaking down this year. What is the probability that both do?</li></ol><details><summary>Check your results</summary><ol><li>Subtract from 1. 100% &minus; 22% = 78%.</li><li>Add. A customer pays only one way, so there is no overlap. 25% + 60% = 85%.</li><li>Add and subtract the overlap. 40% + 30% &minus; 15% = 55%.</li><li>Multiply. The machines are in different buildings, so treat them as independent. 10% &times; 10% = 1%.</li></ol></details></div>
+<div class="problem"><h3>Practice problem 2</h3>
+<p>A help desk had 200 calls last week. Each call is counted one time.</p>
+<div class="row"><table class="xy"><thead><tr><th scope="col">Problem</th><th scope="col">Calls</th></tr></thead><tbody><tr><td>Password</td><td>90</td></tr><tr><td>Printer</td><td>60</td></tr><tr><td>Email</td><td>30</td></tr><tr><td>Other</td><td>20</td></tr></tbody></table>
+<ul><li>Find the probability of each kind of call, and check that they add up to 100%</li><li>What is the probability that a call is not about a password?</li><li>What is the probability that a call is about a printer or email?</li><li>What is the probability that the next three calls are all about passwords? What do you have to assume?</li></ul></div>
+<details><summary>Check your results</summary><p>Put the total in B6. In C2, type <strong>=B2/B$6</strong> and fill down.</p><div class="scroll" tabindex="0" role="region" aria-label="Answers"><table class="xy fit"><thead><tr><th scope="col">Problem</th><th scope="col">Calls</th><th scope="col">Probability</th></tr></thead><tbody><tr><th scope="row">Password</th><td>90</td><td>45%</td></tr><tr><th scope="row">Printer</th><td>60</td><td>30%</td></tr><tr><th scope="row">Email</th><td>30</td><td>15%</td></tr><tr><th scope="row">Other</th><td>20</td><td>10%</td></tr><tr><th scope="row">Total</th><td>200</td><td>100%</td></tr></tbody></table></div><p>Not a password is 1 &minus; 45% = 55%.</p><p>Printer or email is 30% + 15% = 45%.</p><p>All three about passwords is 45% &times; 45% &times; 45%, or <strong>=0.45^3</strong>. That is 9.1%. You have to assume that the calls are independent. If the password system goes down, they are not.</p></details></div><div class="problem"><h3>Practice problem 3</h3>
+<p>A company has 150 employees. 90 have a parking pass, 60 belong to the gym, and 40 have both.</p>
+<ol><li>What is the probability that an employee has a parking pass or belongs to the gym?</li><li>What is the probability that an employee has neither one?</li><li>What answer do you get if you forget the overlap? How do you know that it is wrong?</li></ol><details><summary>Check your results</summary><ol><li>90 + 60 &minus; 40 is 110 people. 110 &divide; 150 = 73.3%.</li><li>1 &minus; 73.3% = 26.7%. That is 40 people.</li><li>90 + 60 is 150 people, or 100%. That would mean that everyone has one or the other. The 40 people with both were counted two times.</li></ol></details></div>
+<div class="problem"><h3>Practice problem 4</h3>
+<p>A company makes 90% of its deliveries on time. Treat the deliveries as independent.</p>
+<div class="row"><table class="xy"><thead><tr><th scope="col">Deliveries</th></tr></thead><tbody><tr><td>1</td></tr><tr><td>2</td></tr><tr><td>3</td></tr><tr><td>4</td></tr><tr><td>5</td></tr><tr><td>6</td></tr><tr><td>7</td></tr><tr><td>8</td></tr></tbody></table>
+<ul><li>Put the numbers in column A, starting in A2. In B2, find the probability that all of the deliveries are on time, and fill down</li><li>In C2, find the probability that at least one is late, and fill down</li><li>Make a column chart of column C</li><li>What is the probability of at least one late delivery in 4?</li><li>How many deliveries does it take before a late one is more likely than not?</li></ul></div>
+<details><summary>Check your results</summary><p>In B2, type <strong>=0.9^A2</strong>. In C2, type <strong>=1-B2</strong>.</p><div class="scroll" tabindex="0" role="region" aria-label="Answers"><table class="xy fit"><thead><tr><th scope="col">Deliveries</th><th scope="col">All on time</th><th scope="col">At least one late</th></tr></thead><tbody><tr><th scope="row">1</th><td>90.0%</td><td>10.0%</td></tr><tr><th scope="row">2</th><td>81.0%</td><td>19.0%</td></tr><tr><th scope="row">3</th><td>72.9%</td><td>27.1%</td></tr><tr><th scope="row">4</th><td>65.6%</td><td>34.4%</td></tr><tr><th scope="row">5</th><td>59.0%</td><td>41.0%</td></tr><tr><th scope="row">6</th><td>53.1%</td><td>46.9%</td></tr><tr><th scope="row">7</th><td>47.8%</td><td>52.2%</td></tr><tr><th scope="row">8</th><td>43.0%</td><td>57.0%</td></tr></tbody></table></div><p>For 4 deliveries, it is 34.4%.</p><p>It takes 7 deliveries. The probability of at least one late delivery is 46.9% for 6 deliveries and 52.2% for 7. The company is on time 90% of the time, but over a few days a late delivery is likely.</p></details></div>
+<p>If your answer is more than 100%, you probably added when both can happen. If all of your answers do not add up to 100%, check your counts.</p>
+<h3>More help</h3>
+<ul><li>OpenIntro: <a href="https://www.openintro.org/book/os/">OpenIntro Statistics</a>, a free textbook with videos. Section 3.1, Defining probability.</li><li>Stat Trek: <a href="https://stattrek.com/probability/probability-rules">Rules of probability</a></li></ul></section>
+<section id="evaluation"><h2>Evaluation</h2>
+<p>There is a maximum of 8 points for this lesson. Turn in your Excel workbook with your answers to the four practice problems.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Scoring rubric"><table><thead><tr><th scope="col">Objective</th><th scope="col">Beginning<br>1</th><th scope="col">Developing<br>2</th><th scope="col">Accomplished<br>3</th><th scope="col">Exemplary<br>4</th><th scope="col">Score</th></tr></thead><tbody><tr><th scope="row">Choose the rule</th><td>For 1 of the practice problems, the student can accurately decide when to add, subtract, or multiply.</td><td>For 2 of the practice problems, the student can accurately decide when to add, subtract, or multiply.</td><td>For 3 of the practice problems, the student can accurately decide when to add, subtract, or multiply.</td><td>For all 4 practice problems, the student can accurately decide when to add, subtract, or multiply.</td><td>1-4</td></tr><tr><th scope="row">Find the probability in Excel</th><td>The counts are in Excel but the probabilities are not correct.</td><td>The probabilities from counts are correct.</td><td>The probabilities from counts and for "not" and "or" are correct.</td><td>All of the answers are correct, the chart is correct, and the student explains what independent means.</td><td>1-4</td></tr></tbody><tfoot><tr><th scope="row" colspan="5">Total</th><td>2-8</td></tr></tfoot></table></div></section>
+<section id="conclusion"><h2>Conclusion</h2>
+<p>To master the skill of finding a probability, a person needs to know what to count and what to divide by. After that, the words "not," "or," and "and" tell you what to do. If you reached at least a score of 6 from the rubric above, you are ready to move on. If not, run the tutorial again and work the practice problems with your own numbers.</p><p>In the next lesson, you will find a probability when you already know something else.</p>
+<p><a class="button" href="outside.html">Go to Consultant for Hire</a></p></section>
+<section id="credits" class="refs"><h2>Credits &amp; References</h2>
+<p style="padding:0;text-indent:0">The video and practice problems are original material. The data was made up for this lesson. The video narration uses a computer-generated voice. The concepts can also be found in the following references:</p>
+<p>Diez, D., Çetinkaya-Rundel, M., &amp; Barr, C. D. (2019). <cite>OpenIntro statistics</cite> (4th ed.). OpenIntro. <a href="https://www.openintro.org/book/os/">https://www.openintro.org/book/os/</a></p><p>Garfield, J., &amp; Ahlgren, A. (1988). Difficulties in learning basic concepts in probability and statistics: Implications for research. <cite>Journal for Research in Mathematics Education, 19</cite>(1), 44-63. <a href="https://doi.org/10.5951/jresematheduc.19.1.0044">https://doi.org/10.5951/jresematheduc.19.1.0044</a></p><p>Gigerenzer, G., Hertwig, R., van den Broek, E., Fasolo, B., &amp; Katsikopoulos, K. V. (2005). "A 30% chance of rain tomorrow": How does the public understand probabilistic weather forecasts? <cite>Risk Analysis, 25</cite>(3), 623-629. <a href="https://doi.org/10.1111/j.1539-6924.2005.00608.x">https://doi.org/10.1111/j.1539-6924.2005.00608.x</a></p></section>
+</div></div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2015 C4Hire. Designed by Joseph A. Snider.</p>
+</footer>
+</body>
+</html>

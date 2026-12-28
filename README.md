@@ -1,6 +1,6 @@
 # C4Hire: Business Statistics
 
-A Business Statistics course site by Joseph A. Snider. Lessons 1, 2, 3, 4, 5, 7, and 14 are complete. Lesson 6, Combinations / Permutations, is a draft. The other lessons are under construction.
+A Business Statistics course site by Joseph A. Snider. Lessons 1 through 7 and 14 are complete. Lessons 8, 9, and 10 are drafts. The other lessons are under construction.
 
 It is plain HTML, CSS and a small JavaScript file. There is nothing to install or build. Open `index.html` to view it on your own computer.
 
@@ -14,19 +14,23 @@ It is plain HTML, CSS and a small JavaScript file. There is nothing to install o
 - `type-of-data.html`: Lesson 3 WebQuest
 - `chart-for-central-tendency.html`: Lesson 4 WebQuest
 - `chart-for-variability.html`: Lesson 5 WebQuest
-- `combinations-and-permutations.html`: Lesson 6 WebQuest (draft)
+- `combinations-and-permutations.html`: Lesson 6 WebQuest
 - `basic-statistics.html`: Lesson 7 WebQuest
-- `databases-transcript.html`, `surveys-transcript.html`, `types-of-data-transcript.html`, `charts-for-central-tendency-transcript.html`, `charts-for-variability-transcript.html`, `combinations-and-permutations-transcript.html`, `basic-statistics-transcript.html`, `simple-linear-regression-transcript.html`: video transcripts with descriptions of the screen
+- `probability.html`: Lesson 8 WebQuest (draft)
+- `conditional-probability.html`: Lesson 9 WebQuest (draft)
+- `area-under-a-curve.html`: Lesson 10 WebQuest (draft)
+- `databases-transcript.html`, `surveys-transcript.html`, `types-of-data-transcript.html`, `charts-for-central-tendency-transcript.html`, `charts-for-variability-transcript.html`, `combinations-and-permutations-transcript.html`, `basic-statistics-transcript.html`, `probability-transcript.html`, `conditional-probability-transcript.html`, `area-under-a-curve-transcript.html`, `simple-linear-regression-transcript.html`: video transcripts with descriptions of the screen
 - `syllabus.html`: syllabus
 - `outside.html`: start of Consultant for Hire
-- `stats-guru.html`: questions and answers for Lessons 1, 2, 3, 4, 5, 6, 7, and 14
-- `assignments-1.html`, `assignments-2.html`, `assignments-3.html`, `assignments-4.html`, `assignments-5.html`, `assignments-6.html`, `assignments-7.html`, `assignments.html`: client assignments for Lessons 1, 2, 3, 4, 5, 6, 7, and 14
+- `stats-guru.html`: questions and answers for Lessons 1 through 10 and 14
+- `assignments-1.html`, `assignments-2.html`, `assignments-3.html`, `assignments-4.html`, `assignments-5.html`, `assignments-6.html`, `assignments-7.html`, `assignments-8.html`, `assignments-9.html`, `assignments-10.html`, `assignments.html`: client assignments for Lessons 1 through 10 and 14
 - `maria.html`, `gerald.html`: government and medical jobs for Lessons 3 and 14. Gerald also has the medical job for Lesson 1. Maria has the government job for Lesson 2, and Alyis has the medical job. Maria also has the trucking job for Lesson 5
 - `mr-cho.html`: medical jobs for Lessons 5 and 6
 - `juan.html`, `alyis-wade.html`: jobs for Lessons 4 and 7 (travel, government, and medical). Juan also has the banking job for Lesson 1 and the government job for Lesson 6
+- Lesson 8 jobs: `maria.html` (construction) and `alyis-wade.html` (medical). Lesson 9 jobs: `juan.html` (lending) and `gerald.html` (medical). Lesson 10 jobs: `maria.html` (manufacturing) and `mr-cho.html` (medical)
 - `assets/css/style.css`: all of the styling
 - `assets/js/site.js`: picture labels and phone directory sorting
-- `assets/video`: videos for Lessons 1, 2, 3, 4, 5, 6, 7, and 14 and their captions
+- `assets/video`: videos for Lessons 1 through 10 and 14 and their captions
 - `assets/img`, `assets/data`, `assets/fonts`: pictures, spreadsheets and fonts
 
 ## Put it on GitHub Pages
@@ -79,6 +83,21 @@ Use lowercase file names. GitHub treats `Page.html` and `page.html` as different
 
 - `assets/data/household-water-use-by-state.xlsx`: [U.S. Geological Survey Circular 1441, Table 6](https://doi.org/10.3133/cir1441), 2015
 - `assets/data/blood-pressure-sample.xlsx`: 40 adults picked at random from [NHANES 2017-2018](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm), Centers for Disease Control and Prevention. Practice data only.
+
+## Lesson 8 data
+
+- `assets/data/louisville-daily-weather.xlsx`: Louisville airport, 2016 to 2025, from [Daily Summaries](https://www.ncei.noaa.gov/cdo-web/datasets/GHCND/stations/GHCND:USW00093821/detail), National Oceanic and Atmospheric Administration
+- `assets/data/emergency-arrivals.xlsx`: 1,000 visits picked at random from the [2022 National Hospital Ambulatory Medical Care Survey](https://ftp.cdc.gov/pub/Health_Statistics/NCHS/dataset_documentation/nhamcs/), Centers for Disease Control and Prevention. Practice data only.
+
+## Lesson 9 data
+
+- `assets/data/louisville-home-loans.xlsx`: 8,669 home purchase applications in Jefferson County, Kentucky, from the [2024 Home Mortgage Disclosure Act data](https://ffiec.cfpb.gov/data-browser/), Federal Financial Institutions Examination Council
+- `assets/data/diabetes-tests.xlsx`: 4,855 adults from [NHANES 2017-2018](https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017), Centers for Disease Control and Prevention. Practice data only.
+
+## Lesson 10 data
+
+- `assets/data/heat-flow-calibration.xlsx`: 195 calibration factors from the [e-Handbook of Statistical Methods](https://www.itl.nist.gov/div898/handbook/eda/section4/eda4281.htm), National Institute of Standards and Technology
+- `assets/data/mens-heights.xlsx`: 2,500 men from [NHANES 2017-2018](https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017), Centers for Disease Control and Prevention. Practice data only.
 
 ## Rights
 

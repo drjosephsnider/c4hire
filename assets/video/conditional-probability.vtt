@@ -1,0 +1,146 @@
+WEBVTT
+
+00:00.000 --> 00:02.165
+Conditional probability.
+
+00:02.383 --> 00:06.464
+In this lesson, you will find how
+likely something is when you already
+
+00:06.464 --> 00:10.194
+know something else, and use
+Microsoft Excel to do the counting.
+
+00:10.692 --> 00:14.254
+A conditional probability only
+looks at part of the data.
+
+00:14.520 --> 00:16.920
+The part you look at is
+called the condition.
+
+00:17.370 --> 00:18.715
+Here is an example.
+
+00:19.143 --> 00:24.275
+An online store shipped 500 orders.
+400 went by standard shipping,
+
+00:24.275 --> 00:28.319
+and 100 went by express. 65
+of the orders were late.
+
+00:28.874 --> 00:34.698
+The probability that any order is
+late is 65 divided by 500, or 13%.
+
+00:34.929 --> 00:36.770
+That uses all of the orders.
+
+00:37.220 --> 00:40.200
+What if you know the order
+went by standard shipping?
+
+00:40.488 --> 00:44.627
+Now look only at the standard row. 60 of the
+
+00:44.627 --> 00:49.049
+400 orders were late. 60
+divided by 400 is 15%.
+
+00:49.299 --> 00:52.548
+For express, look only at the express row.
+
+00:52.548 --> 00:55.874
+5 of the 100 orders were late, so it is 5%.
+
+00:56.264 --> 00:58.721
+The kind of shipping makes a difference.
+
+00:58.783 --> 01:01.933
+If the original data is a list,
+use the COUNTIFS function
+
+01:01.933 --> 01:05.028
+to count the late orders that
+went by standard shipping.
+
+01:05.155 --> 01:08.860
+Then divide by a COUNTIF for
+all of the standard orders.
+
+01:09.310 --> 01:11.120
+Now turn the question around.
+
+01:11.410 --> 01:15.875
+If an order was late, what is the probability
+that it went by standard shipping?
+
+01:16.256 --> 01:21.684
+Look only at the late column. 60 of
+the 65 late orders were standard.
+
+01:21.986 --> 01:23.215
+That is 92%.
+
+01:23.741 --> 01:27.802
+15% and 92% use the same 60 orders.
+
+01:27.896 --> 01:30.896
+The answers are different because
+the condition is different.
+
+01:31.325 --> 01:33.950
+Mixing these up is the most common mistake.
+
+01:34.400 --> 01:36.144
+Here is where it matters.
+
+01:36.404 --> 01:40.311
+A scanner checks 1,000 packages
+for damage. 20 of the packages
+
+01:40.311 --> 01:43.652
+are really damaged, and the
+scanner finds 18 of them.
+
+01:44.119 --> 01:47.364
+It also flags 49 good packages by mistake.
+
+01:47.701 --> 01:52.801
+If a package is flagged, what is
+the probability that it is really
+
+01:52.801 --> 01:58.520
+damaged? 18 plus 49 is 67 packages
+flagged. 18 divided by 67 is about 27%.
+
+01:58.824 --> 02:01.115
+Most of the flagged packages are fine.
+
+02:01.420 --> 02:05.085
+The scanner finds 90% of the damaged
+packages, but damage is rare.
+
+02:05.325 --> 02:08.760
+There are so many good packages
+that a few mistakes add up.
+
+02:09.210 --> 02:11.892
+To review, find the condition first.
+
+02:12.090 --> 02:14.207
+Use only that row or column.
+
+02:14.650 --> 02:17.219
+Divide the count by the
+total for the condition.
+
+02:17.683 --> 02:20.920
+Then say the answer in words, to be
+sure you did not turn it around.
+
+02:21.321 --> 02:23.690
+Now try it yourself on
+the practice problems.
+

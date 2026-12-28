@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conditional Probability Video Transcript | C4Hire</title>
+<meta name="description" content="Conditional Probability Video Transcript: the narration and a description of what is shown on screen.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body class="plain">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="index.html">Courses</a></li><li><a href="course.html">Course map</a></li><li><a href="syllabus.html">Syllabus</a></li><li><a href="outside.html">Consultant for Hire</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="reading">
+<p class="label">Lesson 9: Conditional Probability</p>
+<h1>Conditional Probability Video Transcript</h1>
+<p class="lead">This transcript has the full narration and describes what is shown on screen. The video is 2 minutes and 25 seconds long.</p>
+<p><a href="conditional-probability.html#process">Back to the lesson</a></p>
+<section><h2>Introduction</h2><p><strong>On screen:</strong> The title, &quot;Lesson 9: Conditional Probability in Excel.&quot;</p><p><strong>Narrator:</strong> Conditional probability. In this lesson, you will find how likely something is when you already know something else, and use Microsoft Excel to do the counting.</p><p><strong>On screen:</strong> Two boxes appear. Condition: what you already know. Use only that part: one row, or one column.</p><p><strong>Narrator:</strong> A conditional probability only looks at part of the data. The part you look at is called the condition.</p></section>
+<section><h2>Example: 500 orders</h2><p><strong>On screen:</strong> The title is &quot;Example: 500 orders from an online store.&quot; A spreadsheet has the shipping in the rows, and late, on time, and total in the columns. Standard: 60, 340, 400. Express: 5, 95, 100. Total: 65, 435, 500.</p><p><strong>Narrator:</strong> Here is an example. An online store shipped 500 orders. 400 went by standard shipping, and 100 went by express. 65 of the orders were late.</p><p><strong>On screen:</strong> The formula is =B4/D4. 65 ÷ 500 is 13%.</p><p><strong>Narrator:</strong> The probability that any order is late is 65 divided by 500, or 13%. That uses all of the orders.</p></section>
+<section><h2>Use only one row</h2><p><strong>On screen:</strong> The standard row is highlighted. The formula is =B2/D2. 60 ÷ 400 is 15%.</p><p><strong>Narrator:</strong> What if you know the order went by standard shipping? Now look only at the standard row. 60 of the 400 orders were late. 60 divided by 400 is 15%.</p><p><strong>On screen:</strong> The express row is highlighted. The formula is =B3/D3. 5 ÷ 100 is 5%.</p><p><strong>Narrator:</strong> For express, look only at the express row. 5 of the 100 orders were late, so it is 5%. The kind of shipping makes a difference.</p><p><strong>On screen:</strong> The title is &quot;If the data is a list.&quot; A spreadsheet has one row for each order, with the shipping in column B and Yes or No for late in column C. Late and standard: =COUNTIFS(B2:B501,&quot;Standard&quot;,C2:C501,&quot;Yes&quot;). All standard: =COUNTIF(B2:B501,&quot;Standard&quot;). Divide the first by the second.</p><p><strong>Narrator:</strong> If the original data is a list, use the COUNTIFS function to count the late orders that went by standard shipping. Then divide by a COUNTIF for all of the standard orders.</p></section>
+<section><h2>Turn the question around</h2><p><strong>On screen:</strong> The late column is highlighted. The formula is =B2/B4. 60 ÷ 65 is 92%.</p><p><strong>Narrator:</strong> Now turn the question around. If an order was late, what is the probability that it went by standard shipping? Look only at the late column. 60 of the 65 late orders were standard. That is 92%.</p><p><strong>On screen:</strong> The title is &quot;The same 60 orders.&quot; If standard, is it late? 60 ÷ 400 = 15%. If late, was it standard? 60 ÷ 65 = 92%.</p><p><strong>Narrator:</strong> 15% and 92% use the same 60 orders. The answers are different because the condition is different. Mixing these up is the most common mistake.</p></section>
+<section><h2>When something is rare</h2><p><strong>On screen:</strong> The title is &quot;A scanner checks 1,000 packages.&quot; The columns are flagged, not flagged, and total. Damaged: 18, 2, 20. Good: 49, 931, 980. Total: 67, 933, 1,000.</p><p><strong>Narrator:</strong> Here is where it matters. A scanner checks 1,000 packages for damage. 20 of the packages are really damaged, and the scanner finds 18 of them. It also flags 49 good packages by mistake.</p><p><strong>On screen:</strong> The flagged column is highlighted. The formula is =B2/B4. 18 ÷ 67 is 27%.</p><p><strong>Narrator:</strong> If a package is flagged, what is the probability that it is really damaged? 18 plus 49 is 67 packages flagged. 18 divided by 67 is about 27%. Most of the flagged packages are fine.</p><p><strong>On screen:</strong> The title is &quot;Damage is rare.&quot; The scanner finds 18 of the 20 damaged packages, or 90%. It is wrong on 49 of the 980 good packages, or only 5%. But 49 is more than 18.</p><p><strong>Narrator:</strong> The scanner finds 90% of the damaged packages, but damage is rare. There are so many good packages that a few mistakes add up.</p></section>
+<section><h2>Summary</h2><p><strong>On screen:</strong> Four steps. 1. Find the condition. 2. Use only that row or column. 3. Divide the count by the total for the condition. 4. Say the answer in words.</p><p><strong>Narrator:</strong> To review, find the condition first. Use only that row or column. Divide the count by the total for the condition. Then say the answer in words, to be sure you did not turn it around.</p><p><strong>On screen:</strong> The same four steps, with the title &quot;Your turn: practice problems 1 to 4.&quot;</p><p><strong>Narrator:</strong> Now try it yourself on the practice problems.</p></section>
+<p><a class="button" href="conditional-probability.html#process">Back to the lesson</a></p>
+</div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2015 C4Hire. Designed by Joseph A. Snider.</p>
+</footer>
+</body>
+</html>

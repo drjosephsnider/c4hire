@@ -1,0 +1,148 @@
+WEBVTT
+
+00:00.000 --> 00:03.149
+Probability as an area under a curve.
+
+00:03.517 --> 00:07.175
+In this lesson, you will use a
+picture to find a probability,
+
+00:07.175 --> 00:09.813
+and use Microsoft Excel to measure the area.
+
+00:10.611 --> 00:12.909
+Counts work well for things like orders.
+
+00:13.134 --> 00:17.712
+Time, weight, and height are measured,
+and they can be any number in between.
+
+00:17.966 --> 00:20.640
+For those, probability is an area.
+
+00:21.090 --> 00:22.385
+Here is an example.
+
+00:22.715 --> 00:26.839
+A delivery truck comes any
+time between 1:00 and 1:20.
+
+00:27.145 --> 00:29.459
+Every minute is just as
+likely as the next one.
+
+00:29.942 --> 00:32.571
+The picture is a rectangle
+that is 20 minutes wide.
+
+00:32.821 --> 00:36.616
+The area of the whole picture
+has to be 1, or 100%.
+
+00:36.599 --> 00:40.965
+So the height is 1 divided
+by 20, which is 0.05.
+
+00:41.582 --> 00:45.232
+What is the probability that you
+wait between 5 and 10 minutes?
+
+00:45.642 --> 00:52.218
+That part is 5 minutes wide and
+0.05 high. 5 times 0.05 is 25%.
+
+00:52.828 --> 00:55.741
+What is the probability that
+you wait exactly 5 minutes?
+
+00:55.996 --> 00:58.659
+A line has no width, so it has no area.
+
+00:58.799 --> 00:59.899
+The answer is zero.
+
+01:00.244 --> 01:03.210
+With measured data,
+always ask about a range.
+
+01:03.660 --> 01:07.614
+Many measurements pile up in the
+middle and thin out on both sides.
+
+01:07.780 --> 01:09.431
+This is the normal curve.
+
+01:09.626 --> 01:11.772
+The whole area is still 100%.
+
+01:12.703 --> 01:14.510
+A company fills coffee bags.
+
+01:14.728 --> 01:19.418
+The mean is 16 ounces, and the
+standard deviation is 0.2 ounces.
+
+01:19.621 --> 01:22.460
+The high part of the curve is
+where most of the bags are.
+
+01:22.910 --> 01:27.312
+What is the probability that a
+bag is less than 15.8 ounces?
+
+01:27.473 --> 01:29.513
+Use the NORM.DIST function.
+
+01:29.511 --> 01:33.797
+Type the value, the mean, the standard
+deviation, and the word TRUE.
+
+01:34.086 --> 01:37.320
+The area to the left is about 16%.
+
+01:37.428 --> 01:40.916
+For more than 16.4 ounces, you
+need the area to the right.
+
+01:41.284 --> 01:45.092
+Excel always gives you the area to
+the left, so subtract it from 1.
+
+01:45.429 --> 01:47.864
+The answer is about 2%.
+
+01:47.824 --> 01:52.463
+For between 15.8 and 16.4, find
+the area to the left of each one,
+
+01:52.463 --> 01:55.389
+and subtract the smaller from the larger.
+
+01:55.744 --> 01:57.910
+The answer is about 82%.
+
+01:58.360 --> 02:04.142
+Add the three areas. 16
+plus 82 plus 2 is 100%.
+
+02:04.252 --> 02:06.200
+That is a good way to check your work.
+
+02:06.650 --> 02:09.914
+To review, draw the curve
+and shade the part you want.
+
+02:10.168 --> 02:12.801
+For less than, use the area to the left.
+
+02:12.957 --> 02:14.992
+For more than, subtract from 1.
+
+02:15.403 --> 02:18.373
+For between, subtract
+one area from the other.
+
+02:18.785 --> 02:21.290
+Now try it yourself on
+the practice problems.
+

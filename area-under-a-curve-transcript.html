@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Area under a Curve Video Transcript | C4Hire</title>
+<meta name="description" content="Area under a Curve Video Transcript: the narration and a description of what is shown on screen.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body class="plain">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="index.html">Courses</a></li><li><a href="course.html">Course map</a></li><li><a href="syllabus.html">Syllabus</a></li><li><a href="outside.html">Consultant for Hire</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="reading">
+<p class="label">Lesson 10: Probability as an Area under a Curve</p>
+<h1>Area under a Curve Video Transcript</h1>
+<p class="lead">This transcript has the full narration and describes what is shown on screen. The video is 2 minutes and 23 seconds long.</p>
+<p><a href="area-under-a-curve.html#process">Back to the lesson</a></p>
+<section><h2>Introduction</h2><p><strong>On screen:</strong> The title, &quot;Lesson 10: Probability as an Area under a Curve.&quot;</p><p><strong>Narrator:</strong> Probability as an area under a curve. In this lesson, you will use a picture to find a probability, and use Microsoft Excel to measure the area.</p><p><strong>On screen:</strong> Two boxes appear. Counted: orders, visits, people. Measured: time, weight, height.</p><p><strong>Narrator:</strong> Counts work well for things like orders. Time, weight, and height are measured, and they can be any number in between. For those, probability is an area.</p></section>
+<section><h2>A rectangle</h2><p><strong>On screen:</strong> The title is &quot;A truck comes between 1:00 and 1:20.&quot; A rectangle goes from 0 to 20 minutes after 1:00.</p><p><strong>Narrator:</strong> Here is an example. A delivery truck comes any time between 1:00 and 1:20. Every minute is just as likely as the next one. The picture is a rectangle that is 20 minutes wide.</p><p><strong>On screen:</strong> The height of the rectangle is marked 0.05. Notes say 20 wide, 1 ÷ 20 = 0.05 high, and 20 × 0.05 = 1.</p><p><strong>Narrator:</strong> The area of the whole picture has to be 1, or 100%. So the height is 1 divided by 20, which is 0.05.</p><p><strong>On screen:</strong> The part of the rectangle from 5 to 10 is shaded and marked 25%. 5 × 0.05 is 25%.</p><p><strong>Narrator:</strong> What is the probability that you wait between 5 and 10 minutes? That part is 5 minutes wide and 0.05 high. 5 times 0.05 is 25%.</p><p><strong>On screen:</strong> A thin line is at 5 minutes. 0 × 0.05 is 0%. A note says to ask about a range.</p><p><strong>Narrator:</strong> What is the probability that you wait exactly 5 minutes? A line has no width, so it has no area. The answer is zero. With measured data, always ask about a range.</p></section>
+<section><h2>The normal curve</h2><p><strong>On screen:</strong> The title is &quot;The normal curve.&quot; The curve is shaped like a bell. The area under it is shaded and marked 100%.</p><p><strong>Narrator:</strong> Many measurements pile up in the middle and thin out on both sides. This is the normal curve. The whole area is still 100%.</p><p><strong>On screen:</strong> The same curve, with ounces along the bottom from 15.4 to 16.6. The middle is at 16. Mean = 16. Standard deviation = 0.2.</p><p><strong>Narrator:</strong> A company fills coffee bags. The mean is 16 ounces, and the standard deviation is 0.2 ounces. The high part of the curve is where most of the bags are.</p></section>
+<section><h2>Find the area in Excel</h2><p><strong>On screen:</strong> The area to the left of 15.8 is shaded. The formula is =NORM.DIST(15.8,16,0.2,TRUE), and the answer is 16%.</p><p><strong>Narrator:</strong> What is the probability that a bag is less than 15.8 ounces? Use the NORM.DIST function. Type the value, the mean, the standard deviation, and the word TRUE. The area to the left is about 16%.</p><p><strong>On screen:</strong> The area to the right of 16.4 is shaded. The formula is =1-NORM.DIST(16.4,16,0.2,TRUE), and the answer is 2%.</p><p><strong>Narrator:</strong> For more than 16.4 ounces, you need the area to the right. Excel always gives you the area to the left, so subtract it from 1. The answer is about 2%.</p><p><strong>On screen:</strong> The area between 15.8 and 16.4 is shaded. The formula is =NORM.DIST(16.4,16,0.2,TRUE)-NORM.DIST(15.8,16,0.2,TRUE), and the answer is 82%.</p><p><strong>Narrator:</strong> For between 15.8 and 16.4, find the area to the left of each one, and subtract the smaller from the larger. The answer is about 82%.</p></section>
+<section><h2>Check your work</h2><p><strong>On screen:</strong> The curve has three colors, marked 16%, 82%, and 2%. They add up to 100%.</p><p><strong>Narrator:</strong> Add the three areas. 16 plus 82 plus 2 is 100%. That is a good way to check your work.</p></section>
+<section><h2>Summary</h2><p><strong>On screen:</strong> Four steps. 1. Draw the curve, and shade the part you want. 2. Less than: use the area to the left. 3. More than: subtract the area from 1. 4. Between: subtract one area from the other.</p><p><strong>Narrator:</strong> To review, draw the curve and shade the part you want. For less than, use the area to the left. For more than, subtract from 1. For between, subtract one area from the other.</p><p><strong>On screen:</strong> The same four steps, with the title &quot;Your turn: practice problems 1 to 4.&quot;</p><p><strong>Narrator:</strong> Now try it yourself on the practice problems.</p></section>
+<p><a class="button" href="area-under-a-curve.html#process">Back to the lesson</a></p>
+</div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2015 C4Hire. Designed by Joseph A. Snider.</p>
+</footer>
+</body>
+</html>
