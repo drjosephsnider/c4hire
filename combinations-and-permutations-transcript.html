@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Combinations and Permutations Video Transcript | C4Hire</title>
+<meta name="description" content="Combinations and Permutations Video Transcript: the narration and a description of what is shown on screen.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body class="plain">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="index.html">Courses</a></li><li><a href="course.html">Course map</a></li><li><a href="syllabus.html">Syllabus</a></li><li><a href="outside.html">Consultant for Hire</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="reading">
+<p class="label">Lesson 6: Combinations / Permutations</p>
+<h1>Combinations and Permutations Video Transcript</h1>
+<p class="lead">This transcript has the full narration and describes what is shown on screen. The video is 2 minutes and 38 seconds long.</p>
+<p><a href="combinations-and-permutations.html#process">Back to the lesson</a></p>
+<section><h2>Introduction</h2><p><strong>On screen:</strong> The title, &quot;Lesson 6: Combinations and Permutations in Excel.&quot;</p><p><strong>Narrator:</strong> Combinations and permutations. In this lesson, you will count how many ways something can be done, and use Microsoft Excel to do the math.</p><p><strong>On screen:</strong> Two boxes appear. Combination: a group. The order does not matter. Permutation: an arrangement. The order matters.</p><p><strong>Narrator:</strong> A combination is a group, and the order does not matter. A permutation is an arrangement, and the order does matter.</p></section>
+<section><h2>Example: a store with 5 employees</h2><p><strong>On screen:</strong> The title is &quot;Example: a store with 5 employees.&quot; The names are Ana, Ben, Cara, Dev, and Eli. Decision 1: send 2 people to a training class. Decision 2: choose a manager and an assistant.</p><p><strong>Narrator:</strong> Here is an example. A store has 5 employees: Ana, Ben, Cara, Dev, and Eli. The owner has two decisions to make.</p></section>
+<section><h2>Combinations</h2><p><strong>On screen:</strong> The names Ana and Ben are highlighted. One box says Ana and Ben. The other says Ben and Ana. A note says these are the same group.</p><p><strong>Narrator:</strong> First, the owner will send 2 people to a training class. Ana and Ben is the same group as Ben and Ana. The order does not matter, so this is a combination.</p><p><strong>On screen:</strong> A list of the 10 groups. With Ana, 4: Ana and Ben, Ana and Cara, Ana and Dev, Ana and Eli. With Ben, 3: Ben and Cara, Ben and Dev, Ben and Eli. With Cara, 2: Cara and Dev, Cara and Eli. With Dev, 1: Dev and Eli. 4 + 3 + 2 + 1 = 10 groups.</p><p><strong>Narrator:</strong> List them. There are 4 pairs with Ana, 3 more with Ben, 2 more with Cara, and 1 more with Dev. That is 10 groups.</p><p><strong>On screen:</strong> The formula is =COMBIN(5,2). The answer is 10. Notes say that 5 is the number of people and 2 is the number you are choosing.</p><p><strong>Narrator:</strong> In Excel, use the COMBIN function. Type the number of people, a comma, and the number you are choosing. The answer is 10.</p></section>
+<section><h2>Permutations</h2><p><strong>On screen:</strong> The names Ana and Ben are highlighted. One box has Ana as manager and Ben as assistant. The other has Ben as manager and Ana as assistant. A note says these are different.</p><p><strong>Narrator:</strong> Next, the owner needs a manager and an assistant. Ana as manager and Ben as assistant is not the same as Ben as manager and Ana as assistant. The order matters, so this is a permutation.</p><p><strong>On screen:</strong> 5 choices for manager × 4 choices for assistant = 20.</p><p><strong>Narrator:</strong> There are 5 choices for manager. After that, there are 4 people left for assistant. 5 times 4 is 20.</p><p><strong>On screen:</strong> The formula is =PERMUT(5,2). The answer is 20. A note says there are 10 groups, and each group can be put in order 2 ways. 10 × 2 = 20.</p><p><strong>Narrator:</strong> In Excel, use the PERMUT function. The answer is 20. It is twice as many, because each pair can be put in order 2 ways.</p></section>
+<section><h2>Put everyone in order</h2><p><strong>On screen:</strong> The title is &quot;Put all 5 people in order.&quot; 5 × 4 × 3 × 2 × 1 = 120. A note says this is called a factorial, and it is written 5!</p><p><strong>Narrator:</strong> Sometimes you put everyone in order. All 5 employees will give a short talk. There are 5 choices for the first talk, then 4, then 3, then 2, then 1. This is called a factorial.</p><p><strong>On screen:</strong> The formula =FACT(5) gives 120 orders for 5 people. The formula =FACT(10) gives 3,628,800 orders for 10 people.</p><p><strong>Narrator:</strong> In Excel, use the FACT function. There are 120 orders for only 5 people. With 10 people, there are more than 3 million.</p></section>
+<section><h2>When something can repeat</h2><p><strong>On screen:</strong> The title is &quot;A 4-digit door code.&quot; 10 × 10 × 10 × 10 = 10,000. A digit can repeat, such as 7 7 2 0. The formula is =10^4.</p><p><strong>Narrator:</strong> Check if something can be used more than once. A door code has 4 digits. If a digit can repeat, there are 10 choices every time. That is 10 times 10 times 10 times 10, or 10,000 codes.</p><p><strong>On screen:</strong> 10 × 9 × 8 × 7 = 5,040. A digit cannot repeat. The formula is =PERMUT(10,4).</p><p><strong>Narrator:</strong> If a digit cannot repeat, it is a permutation of 10 digits, 4 at a time. That is 5,040 codes.</p></section>
+<section><h2>Which one should you use?</h2><p><strong>On screen:</strong> The title is &quot;Ask two questions.&quot; 1. Can something be used more than once? Yes: multiply the choices. No: go to question 2. 2. Does the order matter? Yes: permutation, =PERMUT(number, number chosen). No: combination, =COMBIN(number, number chosen).</p><p><strong>Narrator:</strong> So ask two questions. Can something be used more than once? If it can, multiply the choices. If it cannot, ask if the order matters. If it does, use a permutation. If it does not, use a combination.</p></section>
+<section><h2>Summary</h2><p><strong>On screen:</strong> Four steps. 1. Ask if something can be used more than once. 2. Ask if the order matters. 3. Try a small example, and list the answers. 4. Use Excel for the larger numbers.</p><p><strong>Narrator:</strong> Try a small example first, and list the answers. Then use Excel for the larger numbers.</p><p><strong>On screen:</strong> The same four steps, with the title &quot;Your turn: practice problems 1 to 4.&quot;</p><p><strong>Narrator:</strong> Now try it yourself on the practice problems.</p></section>
+<p><a class="button" href="combinations-and-permutations.html#process">Back to the lesson</a></p>
+</div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2015 C4Hire. Designed by Joseph A. Snider.</p>
+</footer>
+</body>
+</html>

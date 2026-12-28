@@ -1,0 +1,168 @@
+WEBVTT
+
+00:00.000 --> 00:02.000
+Combinations and permutations.
+
+00:01.960 --> 00:05.477
+In this lesson, you will
+count how many ways something
+
+00:05.477 --> 00:08.863
+can be done, and use Microsoft
+Excel to do the math.
+
+00:09.256 --> 00:12.450
+A combination is a group, and
+the order does not matter.
+
+00:13.016 --> 00:16.760
+A permutation is an arrangement,
+and the order does matter.
+
+00:17.210 --> 00:18.702
+Here is an example.
+
+00:18.897 --> 00:24.847
+A store has 5 employees: Ana,
+Ben, Cara, Dev, and Eli.
+
+00:25.065 --> 00:27.250
+The owner has two decisions to make.
+
+00:27.700 --> 00:31.741
+First, the owner will send 2
+people to a training class.
+
+00:31.995 --> 00:35.184
+Ana and Ben is the same
+group as Ben and Ana.
+
+00:35.392 --> 00:38.217
+The order does not matter,
+so this is a combination.
+
+00:38.574 --> 00:39.126
+List them.
+
+00:39.536 --> 00:45.111
+There are 4 pairs with Ana, 3 more with
+Ben, 2 more with Cara, and 1 more with Dev.
+
+00:45.243 --> 00:46.450
+That is 10 groups.
+
+00:46.893 --> 00:49.298
+In Excel, use the COMBIN function.
+
+00:49.675 --> 00:53.224
+Type the number of people, a comma,
+and the number you are choosing.
+
+00:53.572 --> 00:54.460
+The answer is 10.
+
+00:54.910 --> 00:58.157
+Next, the owner needs a
+manager and an assistant.
+
+00:58.639 --> 01:01.815
+Ana as manager and Ben
+as assistant is not the
+
+01:01.815 --> 01:04.853
+same as Ben as manager and Ana as assistant.
+
+01:05.497 --> 01:09.102
+The order matters, so this is a permutation.
+
+01:09.107 --> 01:10.761
+There are 5 choices for manager.
+
+01:11.220 --> 01:16.311
+After that, there are 4 people left
+for assistant. 5 times 4 is 20.
+
+01:16.772 --> 01:19.540
+In Excel, use the PERMUT function.
+
+01:19.984 --> 01:20.790
+The answer is 20.
+
+01:20.750 --> 01:25.470
+It is twice as many, because each
+pair can be put in order 2 ways.
+
+01:25.920 --> 01:28.551
+Sometimes you put everyone in order.
+
+01:28.849 --> 01:31.270
+All 5 employees will give a short talk.
+
+01:31.469 --> 01:37.766
+There are 5 choices for the first
+talk, then 4, then 3, then 2, then 1.
+
+01:38.282 --> 01:40.222
+This is called a factorial.
+
+01:40.611 --> 01:43.010
+In Excel, use the FACT function.
+
+01:43.537 --> 01:46.857
+There are 120 orders for only 5 people.
+
+01:46.882 --> 01:50.320
+With 10 people, there
+are more than 3 million.
+
+01:50.770 --> 01:53.331
+Check if something can
+be used more than once.
+
+01:53.619 --> 01:55.420
+A door code has 4 digits.
+
+01:55.534 --> 01:58.809
+If a digit can repeat, there
+are 10 choices every time.
+
+01:59.110 --> 02:03.715
+That is 10 times 10 times 10
+times 10, or 10,000 codes.
+
+02:03.966 --> 02:08.601
+If a digit cannot repeat, it is a
+permutation of 10 digits, 4 at a time.
+
+02:08.774 --> 02:10.890
+That is 5,040 codes.
+
+02:11.340 --> 02:13.448
+So ask two questions.
+
+02:13.612 --> 02:15.935
+Can something be used more than once?
+
+02:16.305 --> 02:18.778
+If it can, multiply the choices.
+
+02:19.150 --> 02:21.782
+If it cannot, ask if the order matters.
+
+02:22.085 --> 02:24.141
+If it does, use a permutation.
+
+02:24.462 --> 02:26.660
+If it does not, use a combination.
+
+02:27.110 --> 02:30.478
+Try a small example first,
+and list the answers.
+
+02:30.931 --> 02:33.005
+Then use Excel for the larger numbers.
+
+02:33.619 --> 02:36.030
+Now try it yourself on
+the practice problems.
+

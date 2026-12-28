@@ -1,6 +1,6 @@
 # C4Hire: Business Statistics
 
-A Business Statistics course site by Joseph A. Snider. Lesson 3, Type of Data, Lesson 4, Chart for Central Tendency, Lesson 5, Chart for Variability, Lesson 7, Basic Statistics, and Lesson 14, Simple Linear Regression, are complete. Lesson 1, Databases, and Lesson 2, Surveys, are drafts. The other lessons are under construction.
+A Business Statistics course site by Joseph A. Snider. Lessons 1, 2, 3, 4, 5, 7, and 14 are complete. Lesson 6, Combinations / Permutations, is a draft. The other lessons are under construction.
 
 It is plain HTML, CSS and a small JavaScript file. There is nothing to install or build. Open `index.html` to view it on your own computer.
 
@@ -9,23 +9,24 @@ It is plain HTML, CSS and a small JavaScript file. There is nothing to install o
 - `index.html`: course list
 - `course.html`: course map with the 17 lessons
 - `simple-linear-regression.html`: Lesson 14 WebQuest
-- `databases.html`: Lesson 1 WebQuest (draft)
-- `surveys.html`: Lesson 2 WebQuest (draft)
+- `databases.html`: Lesson 1 WebQuest
+- `surveys.html`: Lesson 2 WebQuest
 - `type-of-data.html`: Lesson 3 WebQuest
 - `chart-for-central-tendency.html`: Lesson 4 WebQuest
 - `chart-for-variability.html`: Lesson 5 WebQuest
+- `combinations-and-permutations.html`: Lesson 6 WebQuest (draft)
 - `basic-statistics.html`: Lesson 7 WebQuest
-- `databases-transcript.html`, `surveys-transcript.html`, `types-of-data-transcript.html`, `charts-for-central-tendency-transcript.html`, `charts-for-variability-transcript.html`, `basic-statistics-transcript.html`, `simple-linear-regression-transcript.html`: video transcripts with descriptions of the screen
+- `databases-transcript.html`, `surveys-transcript.html`, `types-of-data-transcript.html`, `charts-for-central-tendency-transcript.html`, `charts-for-variability-transcript.html`, `combinations-and-permutations-transcript.html`, `basic-statistics-transcript.html`, `simple-linear-regression-transcript.html`: video transcripts with descriptions of the screen
 - `syllabus.html`: syllabus
 - `outside.html`: start of Consultant for Hire
-- `stats-guru.html`: questions and answers for Lessons 1, 2, 3, 4, 5, 7, and 14
-- `assignments-1.html`, `assignments-2.html`, `assignments-3.html`, `assignments-4.html`, `assignments-5.html`, `assignments-7.html`, `assignments.html`: client assignments for Lessons 1, 2, 3, 4, 5, 7, and 14
+- `stats-guru.html`: questions and answers for Lessons 1, 2, 3, 4, 5, 6, 7, and 14
+- `assignments-1.html`, `assignments-2.html`, `assignments-3.html`, `assignments-4.html`, `assignments-5.html`, `assignments-6.html`, `assignments-7.html`, `assignments.html`: client assignments for Lessons 1, 2, 3, 4, 5, 6, 7, and 14
 - `maria.html`, `gerald.html`: government and medical jobs for Lessons 3 and 14. Gerald also has the medical job for Lesson 1. Maria has the government job for Lesson 2, and Alyis has the medical job. Maria also has the trucking job for Lesson 5
-- `mr-cho.html`: medical job for Lesson 5
-- `juan.html`, `alyis-wade.html`: jobs for Lessons 4 and 7 (travel, government, and medical). Juan also has the banking job for Lesson 1
+- `mr-cho.html`: medical jobs for Lessons 5 and 6
+- `juan.html`, `alyis-wade.html`: jobs for Lessons 4 and 7 (travel, government, and medical). Juan also has the banking job for Lesson 1 and the government job for Lesson 6
 - `assets/css/style.css`: all of the styling
 - `assets/js/site.js`: picture labels and phone directory sorting
-- `assets/video`: videos for Lessons 1, 2, 3, 4, 5, 7, and 14 and their captions
+- `assets/video`: videos for Lessons 1, 2, 3, 4, 5, 6, 7, and 14 and their captions
 - `assets/img`, `assets/data`, `assets/fonts`: pictures, spreadsheets and fonts
 
 ## Put it on GitHub Pages
@@ -68,6 +69,11 @@ Use lowercase file names. GitHub treats `Page.html` and `page.html` as different
 
 - `assets/data/weekly-diesel-prices-2025.xlsx`: weekly retail diesel prices for 2025 from the U.S. Energy Information Administration, through FRED: [East Coast](https://fred.stlouisfed.org/series/GASDESECW) and [Midwest](https://fred.stlouisfed.org/series/GASDESMWW)
 - `assets/data/emergency-department-times.xlsx`: median emergency department visit times (OP-18b) for hospitals in Kentucky and West Virginia, 2025, from [Timely and Effective Care](https://data.cms.gov/provider-data/dataset/yv7e-xc69), Centers for Medicare & Medicaid Services
+
+## Lesson 6 data
+
+- `assets/data/jefferson-county-bridges.xlsx`: 677 bridges from the [National Bridge Inventory](https://geodata.bts.gov/datasets/national-bridge-inventory/about) as of June 20, 2025, Federal Highway Administration
+- `assets/data/prescriptions-older-adults.xlsx`: 300 adults from the [2017-2018 National Health and Nutrition Examination Survey](https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017), Centers for Disease Control and Prevention
 
 ## Lesson 7 data
 

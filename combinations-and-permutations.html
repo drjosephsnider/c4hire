@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Combinations and Permutations | C4Hire</title>
+<meta name="description" content="A WebQuest on counting combinations and permutations in Excel, with a video tutorial and four practice problems.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body class="plain">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="index.html">Courses</a></li><li><a href="course.html">Course map</a></li><li><a href="syllabus.html">Syllabus</a></li><li><a href="outside.html">Consultant for Hire</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="lesson">
+<nav class="toc" aria-label="On this page"><ul><li><a href="#introduction">Introduction</a></li><li><a href="#task">Task</a></li><li><a href="#process">Process</a></li><li><a href="#evaluation">Evaluation</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#credits">Credits</a></li></ul></nav>
+<header><p class="label">Lesson 6: Combinations / Permutations</p>
+<h1>Counting the Choices</h1>
+<p class="lead">A WebQuest for finding how many ways something can be done, using Microsoft Excel.</p>
+<p class="draft">Draft lesson, not yet reviewed by the instructor.</p></header>
+<div class="prose">
+<section id="introduction"><h2>Introduction</h2>
+<p>Businesses often need to know how many choices they have. How many ways can a manager pick 3 people for a Saturday shift? How many ID numbers can a company make before it runs out?</p>
+<p>A <strong>combination</strong> is a group, and the order does not matter. A <strong>permutation</strong> is an arrangement, and the order does matter. The answers can be very different, so decide which one you have before you open Excel.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Which Excel function to use"><table><thead><tr><th scope="col">What you are doing</th><th scope="col">Does the order matter?</th><th scope="col">Excel formula</th><th scope="col">Answer</th></tr></thead><tbody>
+<tr><th scope="row">Choose 2 of 5 people for a class</th><td>No</td><td>=COMBIN(5,2)</td><td>10</td></tr>
+<tr><th scope="row">Choose a manager and an assistant from 5 people</th><td>Yes</td><td>=PERMUT(5,2)</td><td>20</td></tr>
+<tr><th scope="row">Put all 5 people in order</th><td>Yes</td><td>=FACT(5)</td><td>120</td></tr>
+<tr><th scope="row">Make a 4-digit code when a digit can repeat</th><td>Yes</td><td>=10^4</td><td>10,000</td></tr>
+</tbody></table></div>
+<p>It helps to make a list. Lockwood and Gibson (2016) studied how undergraduate students solve counting problems. Students were more likely to get the right answer when they listed what they were counting, even if they only made part of the list.</p></section>
+<section id="task"><h2>The Task</h2>
+<p>In this lesson, you will:</p>
+<ol><li>Decide if the order matters</li><li>Decide if something can be used more than once</li><li>List the answers to a small problem</li><li>Use COMBIN, PERMUT, and FACT in Microsoft Excel</li></ol>
+<p>In order to master the skill, you can run the video tutorial as many times as you need to.</p></section>
+<section id="process"><h2>The Process</h2>
+<p>First you'll run the combinations and permutations tutorial. It takes a little more than two and a half minutes.</p>
+<div class="video"><video controls preload="metadata" playsinline poster="assets/img/combinations-and-permutations-poster.jpg" aria-label="Combinations and Permutations in Microsoft Excel"><source src="assets/video/combinations-and-permutations.mp4" type="video/mp4"><track kind="captions" src="assets/video/combinations-and-permutations.vtt" srclang="en" label="English"></video></div>
+<p class="note"><a href="assets/video/combinations-and-permutations.mp4">Open the video file</a> if the video does not play here.</p>
+<p><a href="combinations-and-permutations-transcript.html">Read the transcript</a>, which also describes what is shown on screen.</p>
+<div class="problem"><h3>Practice problem 1</h3>
+<p>Is each one a combination, a permutation, or something that can be used more than once?</p>
+<ol><li>A restaurant lets you choose 3 different vegetables from a list of 8.</li><li>A company gives out first, second, and third prize to its 20 salespeople. Nobody can win twice.</li><li>A store makes product codes with 3 letters. AAB is allowed.</li><li>A manager puts 6 employees in order for their yearly reviews.</li></ol>
+<details><summary>Check your results</summary><ol><li>Combination. The plate is the same no matter which vegetable you name first.</li><li>Permutation. First prize is not the same as third prize.</li><li>A letter can be used more than once, so multiply the choices.</li><li>Permutation of all 6 people. This is a factorial.</li></ol></details></div>
+<div class="problem"><h3>Practice problem 2</h3>
+<p>A gift shop has 4 new products: a mug, a candle, a scarf, and a book. Do this one on paper first.</p>
+<ol><li>List every way to choose 2 products to put on sale.</li><li>List every way to put one product in the left window and a different one in the right window.</li><li>Check both answers in Excel.</li></ol>
+<details><summary>Check your results</summary><p>There are 6 ways to choose 2 products to put on sale:</p><p>mug and candle, mug and scarf, mug and book, candle and scarf, candle and book, scarf and book</p><p>There are 12 ways to fill the windows. Each of the 6 pairs can be placed 2 ways. A mug on the left and a candle on the right is not the same as a candle on the left and a mug on the right.</p><p>In Excel, <strong>=COMBIN(4,2)</strong> is 6 and <strong>=PERMUT(4,2)</strong> is 12.</p></details></div>
+<div class="problem"><h3>Practice problem 3</h3>
+<p>A bank branch has 12 tellers. Use Excel to find each answer.</p>
+<ol><li>How many ways can the manager choose 3 tellers to work on Saturday?</li><li>How many ways can the manager choose a head teller, a backup, and a trainer? Each one is a different person.</li><li>How many ways can all 12 tellers be put in order for their reviews?</li><li>Each teller needs a login that is 3 letters long, and a letter can repeat. How many logins are there?</li></ol>
+<details><summary>Check your results</summary><div class="scroll" tabindex="0" role="region" aria-label="Answers"><table class="xy fit"><thead><tr><th scope="col">Question</th><th scope="col">Formula</th><th scope="col">Answer</th></tr></thead><tbody><tr><th scope="row">1</th><td>=COMBIN(12,3)</td><td>220</td></tr><tr><th scope="row">2</th><td>=PERMUT(12,3)</td><td>1,320</td></tr><tr><th scope="row">3</th><td>=FACT(12)</td><td>479,001,600</td></tr><tr><th scope="row">4</th><td>=26^3</td><td>17,576</td></tr></tbody></table></div><p>The answer to question 2 is 6 times the answer to question 1, because each group of 3 people can be given the 3 jobs in 6 ways.</p></details></div>
+<div class="problem"><h3>Practice problem 4</h3>
+<p>A small company has 8 employees. The owner wants to know how many different teams there could be for each team size.</p>
+<div class="row"><table class="xy"><thead><tr><th scope="col">Team size</th></tr></thead><tbody><tr><td>1</td></tr><tr><td>2</td></tr><tr><td>3</td></tr><tr><td>4</td></tr><tr><td>5</td></tr><tr><td>6</td></tr><tr><td>7</td></tr><tr><td>8</td></tr></tbody></table>
+<ul><li>Put the team sizes in column A, starting in A2. In B2, find the number of teams of that size, and fill the formula down</li><li>Make a column chart</li><li>Which team size has the most possible teams?</li><li>Why is the answer for 3 people the same as the answer for 5 people?</li><li>Ben has to be on the team. How many teams of 3 are there now?</li><li>A team of 3 needs a leader. How many ways can the owner choose the team and the leader?</li></ul></div>
+<details><summary>Check your results</summary><p>In B2, type <strong>=COMBIN(8,A2)</strong> and fill down to B9.</p><div class="scroll" tabindex="0" role="region" aria-label="Answers"><table class="xy fit"><thead><tr><th scope="col">Team size</th><th scope="col">Teams</th></tr></thead><tbody><tr><th scope="row">1</th><td>8</td></tr><tr><th scope="row">2</th><td>28</td></tr><tr><th scope="row">3</th><td>56</td></tr><tr><th scope="row">4</th><td>70</td></tr><tr><th scope="row">5</th><td>56</td></tr><tr><th scope="row">6</th><td>28</td></tr><tr><th scope="row">7</th><td>8</td></tr><tr><th scope="row">8</th><td>1</td></tr></tbody></table></div><p>The chart goes up to 70 teams for 4 people, and then comes back down. A team size of 4 has the most.</p><p>When you choose 3 people for the team, you also choose the 5 people who are left out. There is one group of 5 for every group of 3, so the answers are the same.</p><p>If Ben has to be on the team, choose the other 2 people from the 7 who are left. <strong>=COMBIN(7,2)</strong> is 21.</p><p>For a team with a leader, there are 56 teams, and any of the 3 people can be the leader. 56 times 3 is 168.</p></details></div>
+<p>If your answer is too large, check that you did not use PERMUT for a group. If Excel shows #NUM!, check that the first number in the formula is the larger one.</p>
+<h3>More help</h3>
+<ul><li>OpenIntro: <a href="https://www.openintro.org/book/os/">OpenIntro Statistics</a>, a free textbook with videos. Section 4.3, Binomial distribution, shows the formula for combinations. The book calls it "n choose k."</li>
+<li>Stat Trek: <a href="https://stattrek.com/probability/combinations-permutations">Combinations and permutations</a></li>
+<li>Microsoft: <a href="https://support.microsoft.com/en-gb/excel/functions/combin-function">COMBIN function</a> and <a href="https://support.microsoft.com/en/excel/permut-function">PERMUT function</a></li></ul>
+</section>
+<section id="evaluation"><h2>Evaluation</h2>
+<p>There is a maximum of 8 points for this lesson. Turn in your lists from practice problem 2 and your Excel workbook with your answers.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Scoring rubric"><table><thead><tr><th scope="col">Objective</th><th scope="col">Beginning<br>1</th><th scope="col">Developing<br>2</th><th scope="col">Accomplished<br>3</th><th scope="col">Exemplary<br>4</th><th scope="col">Score</th></tr></thead><tbody><tr><th scope="row">Choose the method</th><td>For none of practice problems 1 to 3, the student can accurately decide if the order matters and if something can repeat.</td><td>For 1 of practice problems 1 to 3, the student can accurately decide if the order matters and if something can repeat.</td><td>For 2 of practice problems 1 to 3, the student can accurately decide if the order matters and if something can repeat.</td><td>For all of practice problems 1 to 3, the student can accurately decide if the order matters and if something can repeat.</td><td>1-4</td></tr><tr><th scope="row">Count in Excel</th><td>The formulas are in Excel but the answers are not correct.</td><td>The answers for COMBIN are correct.</td><td>The answers for COMBIN, PERMUT, and FACT are correct.</td><td>All of the answers are correct, the chart is correct, and the student explains what the answers mean.</td><td>1-4</td></tr></tbody><tfoot><tr><th scope="row" colspan="5">Total</th><td>2-8</td></tr></tfoot></table></div></section>
+<section id="conclusion"><h2>Conclusion</h2>
+<p>To master the skill of counting choices, a person needs to know if the order matters and if something can be used more than once. After that, Excel does the math. If you reached at least a score of 6 from the rubric above, you are ready to move on. If not, make a smaller problem, list the answers, and try again.</p>
+<p>You will use these counts again in the lessons on probability.</p>
+<p><a class="button" href="outside.html">Go to Consultant for Hire</a></p></section>
+<section id="credits" class="refs"><h2>Credits &amp; References</h2>
+<p style="padding:0;text-indent:0">The video and practice problems are original material. The data was made up for this lesson. The video narration uses a computer-generated voice. The concepts can also be found in the following references:</p>
+<p>Diez, D., Çetinkaya-Rundel, M., &amp; Barr, C. D. (2019). <cite>OpenIntro statistics</cite> (4th ed.). OpenIntro. <a href="https://www.openintro.org/book/os/">https://www.openintro.org/book/os/</a></p>
+<p>Lockwood, E. (2013). A model of students' combinatorial thinking. <cite>The Journal of Mathematical Behavior, 32</cite>(2), 251-265. <a href="https://doi.org/10.1016/j.jmathb.2013.02.008">https://doi.org/10.1016/j.jmathb.2013.02.008</a></p>
+<p>Lockwood, E., &amp; Gibson, B. R. (2016). Combinatorial tasks and outcome listing: Examining productive listing among undergraduate students. <cite>Educational Studies in Mathematics, 91</cite>(2), 247-270. <a href="https://doi.org/10.1007/s10649-015-9664-5">https://doi.org/10.1007/s10649-015-9664-5</a></p>
+<p>Microsoft. (n.d.). <cite>COMBIN function</cite>. Microsoft Support. <a href="https://support.microsoft.com/en-gb/excel/functions/combin-function">https://support.microsoft.com/en-gb/excel/functions/combin-function</a></p>
+<p>Microsoft. (n.d.). <cite>PERMUT function</cite>. Microsoft Support. <a href="https://support.microsoft.com/en/excel/permut-function">https://support.microsoft.com/en/excel/permut-function</a></p></section>
+</div></div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2015 C4Hire. Designed by Joseph A. Snider.</p>
+</footer>
+</body>
+</html>
