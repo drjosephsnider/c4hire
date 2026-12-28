@@ -70,6 +70,7 @@ a:hover{color:var(--blue-dark);text-decoration-thickness:2px}
 .stage li.ready{color:var(--text)}
 .measure{grid-area:measure;--c:var(--measure)}.describe{grid-area:describe;--c:var(--describe);justify-self:center}
 .analyze{grid-area:analyze;--c:var(--analyze)}.predict{grid-area:predict;--c:var(--predict)}.judge{grid-area:judge;--c:var(--judge)}
+@media (min-width:62.01rem){.measure,.judge{justify-self:end;width:9.25rem}}
 .excel{border-top:1px solid var(--line);padding-top:2rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem 2rem}
 .excel h3{margin:0 0 .4rem;font-size:1.1rem}.excel ul{list-style:none;padding:0;margin:0;color:var(--muted)}
 
