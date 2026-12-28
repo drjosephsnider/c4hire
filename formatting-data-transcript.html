@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entering and Formatting Data Video Transcript | C4Hire</title>
+<meta name="description" content="Entering and Formatting Data Video Transcript: the narration and a description of what is shown on screen.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body class="plain">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="index.html">Courses</a></li><li><a href="course.html">Course map</a></li><li><a href="syllabus.html">Syllabus</a></li><li><a href="outside.html">Consultant for Hire</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="reading">
+<p class="label">Excel tutorial: Entering and Formatting Data</p>
+<h1>Entering and Formatting Data Video Transcript</h1>
+<p class="lead">This transcript has the full narration and describes what is shown on screen. The video is 2 minutes and 3 seconds long.</p>
+<p><a href="formatting-data.html#video">Back to the tutorial</a></p>
+<section><h2>Introduction</h2><p><strong>On screen:</strong> The title, &quot;Entering and Formatting Data.&quot;</p><p><strong>Narrator:</strong> Entering and formatting data. In this tutorial, you will change the type of your data, and use a mask to change how a value looks.</p><p><strong>On screen:</strong> Two boxes appear. Data type: a number, a date, or text. Mask: how a value looks in the cell.</p><p><strong>Narrator:</strong> Excel looks at everything that you type and decides what it is. It could be a number, a date, or text. Sometimes it is wrong.</p></section>
+<section><h2>Enter the data</h2><p><strong>On screen:</strong> The title is &quot;A list of customers.&quot; A spreadsheet has four columns: Customer, ZIP, Amount, and Date. Reed, 2139, 12.60, 3/5/2026. Lee, 40202, 45.00, 3/9/2026. Cole, 46953, 108.25, 3/12/2026. Hill, 47374, 30.15, 3/20/2026.</p><p><strong>Narrator:</strong> Start with one row for each record, and one kind of thing in each column. Here is a list of customers. Three things are wrong with it.</p><p><strong>On screen:</strong> The title is &quot;Three problems.&quot; The ZIP code 2139, the amounts, and the dates are marked. The amounts and dates are on the left side of their cells.</p><p><strong>Narrator:</strong> The first zip code should start with a zero, but Excel took it out. The amounts are on the left side of the cell, because they are text. So are the dates.</p></section>
+<section><h2>Change text to numbers</h2><p><strong>On screen:</strong> The title is &quot;Text does not add up.&quot; The formula is =SUM(C2:C5), and the answer is 0. A note says that Excel skips the text.</p><p><strong>Narrator:</strong> Why does it matter? If you add up the amounts, you get zero. Excel cannot do math with text.</p><p><strong>On screen:</strong> The title is &quot;Convert to Number.&quot; Three steps: select the amounts, click the warning sign, and choose Convert to Number. The amounts move to the right side, and the total is 196.</p><p><strong>Narrator:</strong> To fix it, select the amounts. Click the warning sign next to them, and choose Convert to Number. Now they move to the right side, and the total works.</p></section>
+<section><h2>Change text to dates</h2><p><strong>On screen:</strong> The title is &quot;Change text to dates.&quot; Data, Text to Columns, Next, Next, Date, Finish. The dates move to the right side. The formula =D5-D2 gives 15 days.</p><p><strong>Narrator:</strong> For the dates, select the column. On the Data tab, click Text to Columns. Click Next two times, choose Date, and then click Finish. Now you can sort by date, or find the days between two dates.</p></section>
+<section><h2>Use a mask</h2><p><strong>On screen:</strong> The title is &quot;Make a mask.&quot; Ctrl + 1, Number, Custom. The Format Cells window has Category: Custom, Sample: 02139, and Type: 00000.</p><p><strong>Narrator:</strong> A mask tells Excel how to show a value. Press Ctrl and 1 to open Format Cells. Choose Custom, and type the mask in the box.</p><p><strong>On screen:</strong> The title is &quot;0 and #.&quot; A table shows the value, the mask, and what you see. 2139 with 00000 shows 02139. 2139 with #,##0 shows 2,139. 0.5 with 0.00 shows 0.50. 0.5 with #.## shows .5.</p><p><strong>Narrator:</strong> A zero in the mask always shows a digit. So five zeros gives you a zip code with the zero in front. A number sign only shows a digit when there is one.</p><p><strong>On screen:</strong> The title is &quot;More masks.&quot; 5025550147 with (000) 000-0000 shows (502) 555-0147. 1234.5 with $#,##0.00 shows $1,234.50. 0.085 with 0.0% shows 8.5%. 3/5/2026 with mm/dd/yyyy shows 03/05/2026.</p><p><strong>Narrator:</strong> You can also put in dollar signs, commas, dashes, and parentheses. This mask turns ten digits into a phone number.</p></section>
+<section><h2>The value does not change</h2><p><strong>On screen:</strong> The title is &quot;The value does not change.&quot; 12.6 with the mask $#,##0 shows $13. The formula =C2*2 gives $25.20. A note says that Excel used 12.60 and not 13.</p><p><strong>Narrator:</strong> A mask only changes what you see. This cell shows $13, but the value is still $12.60. Excel uses the real value when it does the math.</p></section>
+<section><h2>Summary</h2><p><strong>On screen:</strong> Four steps. 1. Check the type of every column. 2. Change text to numbers and dates. 3. Use a mask to make the values easy to read. 4. Remember that the value does not change.</p><p><strong>Narrator:</strong> To review, check the type of every column before you use it. Change text to numbers and dates. Then use a mask to make the values easy to read.</p><p><strong>On screen:</strong> The same four steps, with the title &quot;Your turn: practice problems 1 to 4.&quot;</p><p><strong>Narrator:</strong> Now try it yourself on the practice problems.</p></section>
+<p><a class="button" href="formatting-data.html#video">Back to the tutorial</a></p>
+</div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2015 C4Hire. Designed by Joseph A. Snider.</p>
+</footer>
+</body>
+</html>

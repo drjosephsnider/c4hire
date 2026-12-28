@@ -1,0 +1,131 @@
+WEBVTT
+
+00:00.000 --> 00:02.338
+Entering and formatting data.
+
+00:02.501 --> 00:06.008
+In this tutorial, you will
+change the type of your data,
+
+00:06.008 --> 00:08.701
+and use a mask to change how a value looks.
+
+00:09.911 --> 00:13.138
+Excel looks at everything that
+you type and decides what it is.
+
+00:13.357 --> 00:15.788
+It could be a number, a date, or text.
+
+00:16.086 --> 00:17.560
+Sometimes it is wrong.
+
+00:18.010 --> 00:23.484
+Start with one row for each record,
+and one kind of thing in each column.
+
+00:23.913 --> 00:25.445
+Here is a list of customers.
+
+00:25.702 --> 00:27.145
+Three things are wrong with it.
+
+00:27.623 --> 00:31.147
+The first zip code should start
+with a zero, but Excel took it out.
+
+00:31.625 --> 00:35.403
+The amounts are on the left side of
+the cell, because they are text.
+
+00:35.680 --> 00:37.050
+So are the dates.
+
+00:37.500 --> 00:38.661
+Why does it matter?
+
+00:39.073 --> 00:41.754
+If you add up the amounts, you get zero.
+
+00:42.057 --> 00:44.632
+Excel cannot do math with text.
+
+00:44.924 --> 00:46.925
+To fix it, select the amounts.
+
+00:47.293 --> 00:50.905
+Click the warning sign next to
+them, and choose Convert to Number.
+
+00:51.415 --> 00:54.300
+Now they move to the right
+side, and the total works.
+
+00:54.750 --> 00:57.218
+For the dates, select the column.
+
+00:57.506 --> 01:00.584
+On the Data tab, click Text to Columns.
+
+01:00.900 --> 01:05.120
+Click Next two times, choose
+Date, and then click Finish.
+
+01:05.634 --> 01:09.230
+Now you can sort by date, or
+find the days between two dates.
+
+01:09.680 --> 01:12.601
+A mask tells Excel how to show a value.
+
+01:13.057 --> 01:16.104
+Press Ctrl and 1 to open Format Cells.
+
+01:16.614 --> 01:19.724
+Choose Custom, and type the mask in the box.
+
+01:20.351 --> 01:22.842
+A zero in the mask always shows a digit.
+
+01:23.128 --> 01:26.402
+So five zeros gives you a zip
+code with the zero in front.
+
+01:27.092 --> 01:29.765
+A number sign only shows a
+digit when there is one.
+
+01:30.366 --> 01:34.334
+You can also put in dollar signs,
+commas, dashes, and parentheses.
+
+01:35.040 --> 01:37.880
+This mask turns ten digits
+into a phone number.
+
+01:38.330 --> 01:40.634
+A mask only changes what you see.
+
+01:40.923 --> 01:45.954
+This cell shows $13, but
+the value is still $12.60.
+
+01:46.216 --> 01:48.930
+Excel uses the real value
+when it does the math.
+
+01:49.380 --> 01:53.265
+To review, check the type of
+every column before you use it.
+
+01:53.672 --> 01:55.952
+Change text to numbers and dates.
+
+01:56.067 --> 01:58.604
+Then use a mask to make
+the values easy to read.
+
+01:59.099 --> 02:01.460
+Now try it yourself on
+the practice problems.
+

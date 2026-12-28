@@ -1,0 +1,151 @@
+WEBVTT
+
+00:00.000 --> 00:01.373
+Creating charts.
+
+00:01.684 --> 00:05.227
+In this tutorial, you will
+learn what the basic charts
+
+00:05.227 --> 00:08.836
+are good for, and how to
+compare groups with box plots.
+
+00:09.588 --> 00:12.202
+A chart answers a question about your data.
+
+00:12.475 --> 00:15.360
+So start with the question,
+and then choose the chart.
+
+00:15.810 --> 00:17.480
+Do you want to compare groups?
+
+00:17.801 --> 00:18.797
+Use a column chart.
+
+00:19.073 --> 00:21.116
+The taller the column,
+the bigger the number.
+
+00:21.648 --> 00:23.434
+Do you want to see a change over time?
+
+00:23.708 --> 00:24.509
+Use a line chart.
+
+00:24.906 --> 00:26.537
+Put the time across the bottom.
+
+00:27.309 --> 00:29.094
+Do you want to see the parts of a whole?
+
+00:29.438 --> 00:33.810
+A pie chart works if there are only a
+few parts, and they add up to 100%.
+
+00:34.260 --> 00:36.530
+Do you want to see the shape of your data?
+
+00:36.891 --> 00:38.272
+Use a histogram.
+
+00:38.383 --> 00:42.776
+It shows where most of the values are, and
+if there are any far away from the rest.
+
+00:43.327 --> 00:45.521
+Do you want to know if
+two numbers go together?
+
+00:45.932 --> 00:47.097
+Use a scatter plot.
+
+00:47.386 --> 00:48.948
+Each dot is one record.
+
+00:49.310 --> 00:51.980
+Here, the dots go up from left to right.
+
+00:52.430 --> 00:54.355
+Now compare three restaurants.
+
+00:54.578 --> 00:56.845
+Each one made 11 deliveries.
+
+00:56.891 --> 00:59.300
+Put the name of the restaurant
+in the first column,
+
+00:59.300 --> 01:01.047
+and the minutes in the second column.
+
+01:01.523 --> 01:02.793
+Select both columns.
+
+01:03.023 --> 01:08.599
+On the Insert tab, click Insert Statistic
+Chart, and then Box and Whisker.
+
+01:08.567 --> 01:12.270
+Excel draws one box for each
+restaurant, on the same graph.
+
+01:12.720 --> 01:15.694
+The box holds the middle
+half of the deliveries.
+
+01:15.767 --> 01:19.339
+The line in the box is the
+median, and the X is the mean.
+
+01:19.608 --> 01:21.582
+A dot by itself is an outlier.
+
+01:22.206 --> 01:23.863
+First, compare the medians.
+
+01:24.112 --> 01:26.212
+North and Main are both 25 minutes.
+
+01:26.348 --> 01:28.257
+South is slower, at 34.
+
+01:29.120 --> 01:31.332
+Next, compare the size of the boxes.
+
+01:31.523 --> 01:32.865
+Main has a tall box.
+
+01:32.927 --> 01:35.137
+Some orders come fast, and some come late.
+
+01:35.547 --> 01:38.651
+North has a short box, so
+you know what to expect.
+
+01:39.409 --> 01:41.024
+Last, look for outliers.
+
+01:41.298 --> 01:44.273
+South had one delivery that took 62 minutes.
+
+01:44.490 --> 01:45.680
+Find out what happened.
+
+01:46.130 --> 01:50.017
+To review, start with the question,
+and choose the chart that answers it.
+
+01:50.375 --> 01:53.252
+To compare groups, put the
+box plots on one graph.
+
+01:53.576 --> 01:56.398
+Look at the medians, the
+boxes, and the outliers.
+
+01:56.748 --> 01:58.970
+Now try it yourself on
+the practice problems.
+

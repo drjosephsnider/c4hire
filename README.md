@@ -1,6 +1,6 @@
 # C4Hire: Business Statistics
 
-A Business Statistics course site by Joseph A. Snider. All 17 lessons are complete. Three of the Excel tutorials are drafts, and the other three are under construction.
+A Business Statistics course site by Joseph A. Snider. All 17 lessons and all 6 Excel tutorials are complete.
 
 It is plain HTML, CSS and a small JavaScript file. There is nothing to install or build. Open `index.html` to view it on your own computer.
 
@@ -12,9 +12,12 @@ It is plain HTML, CSS and a small JavaScript file. There is nothing to install o
 - `control-charting.html`: Lesson 15 WebQuest
 - `interpretation.html`: Lesson 16 WebQuest
 - `reporting.html`: Lesson 17 WebQuest
-- `goal-seek.html`: Modeling Spreadsheets tutorial (draft)
-- `statistical-functions.html`: Working with Formulas tutorial (draft)
-- `vba.html`: Visual Basic for Applications (VBA) tutorial (draft)
+- `formatting-data.html`: Entering and Formatting Data tutorial
+- `creating-charts.html`: Creating Charts tutorial
+- `pivot-tables.html`: Summarizing Data tutorial
+- `goal-seek.html`: Modeling Spreadsheets tutorial
+- `statistical-functions.html`: Working with Formulas tutorial
+- `vba.html`: Visual Basic for Applications (VBA) tutorial
 - `databases.html`: Lesson 1 WebQuest
 - `surveys.html`: Lesson 2 WebQuest
 - `type-of-data.html`: Lesson 3 WebQuest
@@ -28,7 +31,7 @@ It is plain HTML, CSS and a small JavaScript file. There is nothing to install o
 - `normal-distribution.html`: Lesson 11 WebQuest
 - `sampling-techniques.html`: Lesson 12 WebQuest
 - `testing-a-hypothesis.html`: Lesson 13 WebQuest
-- `databases-transcript.html`, `surveys-transcript.html`, `types-of-data-transcript.html`, `charts-for-central-tendency-transcript.html`, `charts-for-variability-transcript.html`, `combinations-and-permutations-transcript.html`, `basic-statistics-transcript.html`, `probability-transcript.html`, `conditional-probability-transcript.html`, `area-under-a-curve-transcript.html`, `normal-distribution-transcript.html`, `sampling-techniques-transcript.html`, `testing-a-hypothesis-transcript.html`, `control-charting-transcript.html`, `interpretation-transcript.html`, `reporting-transcript.html`, `simple-linear-regression-transcript.html`: video transcripts with descriptions of the screen
+- `databases-transcript.html`, `surveys-transcript.html`, `types-of-data-transcript.html`, `charts-for-central-tendency-transcript.html`, `charts-for-variability-transcript.html`, `combinations-and-permutations-transcript.html`, `basic-statistics-transcript.html`, `probability-transcript.html`, `conditional-probability-transcript.html`, `area-under-a-curve-transcript.html`, `normal-distribution-transcript.html`, `sampling-techniques-transcript.html`, `testing-a-hypothesis-transcript.html`, `control-charting-transcript.html`, `interpretation-transcript.html`, `reporting-transcript.html`, `simple-linear-regression-transcript.html`, `formatting-data-transcript.html`, `statistical-functions-transcript.html`, `creating-charts-transcript.html`, `pivot-tables-transcript.html`, `goal-seek-transcript.html`, `vba-transcript.html`: video transcripts with descriptions of the screen
 - `syllabus.html`: syllabus
 - `outside.html`: start of Consultant for Hire
 - `stats-guru.html`: questions and answers for Lessons 1 through 17

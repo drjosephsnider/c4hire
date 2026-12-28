@@ -25,14 +25,14 @@
 <div class="prose">
 <section id="introduction"><h2>Introduction</h2>
 <p>Businesses often need to know how many choices they have. How many ways can a manager pick 3 people for a Saturday shift? How many ID numbers can a company make before it runs out?</p>
-<p>A <strong>combination</strong> is a group, and the order does not matter. A <strong>permutation</strong> is an arrangement, and the order does matter. The answers can be very different, so decide which one you have before you open Excel.</p>
+<p>A <strong>combination</strong> is a group, and the order does not matter (Microsoft, n.d.-a). A <strong>permutation</strong> is an arrangement, and the order does matter (Microsoft, n.d.-b). The answers can be very different, so decide which one you have before you open Excel.</p>
 <div class="scroll" tabindex="0" role="region" aria-label="Which Excel function to use"><table><thead><tr><th scope="col">What you are doing</th><th scope="col">Does the order matter?</th><th scope="col">Excel formula</th><th scope="col">Answer</th></tr></thead><tbody>
 <tr><th scope="row">Choose 2 of 5 people for a class</th><td>No</td><td>=COMBIN(5,2)</td><td>10</td></tr>
 <tr><th scope="row">Choose a manager and an assistant from 5 people</th><td>Yes</td><td>=PERMUT(5,2)</td><td>20</td></tr>
 <tr><th scope="row">Put all 5 people in order</th><td>Yes</td><td>=FACT(5)</td><td>120</td></tr>
 <tr><th scope="row">Make a 4-digit code when a digit can repeat</th><td>Yes</td><td>=10^4</td><td>10,000</td></tr>
 </tbody></table></div>
-<p>It helps to make a list. Lockwood and Gibson (2016) studied how undergraduate students solve counting problems. Students were more likely to get the right answer when they listed what they were counting, even if they only made part of the list.</p></section>
+<p>It helps to make a list. Lockwood and Gibson (2016) studied how undergraduate students solve counting problems. Students were more likely to get the right answer when they listed what they were counting, even if they only made part of the list. Lockwood (2013) explains how a formula connects to the list of things that it counts.</p></section>
 <section id="task"><h2>The Task</h2>
 <p>In this lesson, you will:</p>
 <ol><li>Decide if the order matters</li><li>Decide if something can be used more than once</li><li>List the answers to a small problem</li><li>Use COMBIN, PERMUT, and FACT in Microsoft Excel</li></ol>
@@ -45,7 +45,7 @@
 <div class="problem"><h3>Practice problem 1</h3>
 <p>Is each one a combination, a permutation, or something that can be used more than once?</p>
 <ol><li>A restaurant lets you choose 3 different vegetables from a list of 8.</li><li>A company gives out first, second, and third prize to its 20 salespeople. Nobody can win twice.</li><li>A store makes product codes with 3 letters. AAB is allowed.</li><li>A manager puts 6 employees in order for their yearly reviews.</li></ol>
-<details><summary>Check your results</summary><ol><li>Combination. The plate is the same no matter which vegetable you name first.</li><li>Permutation. First prize is not the same as third prize.</li><li>A letter can be used more than once, so multiply the choices.</li><li>Permutation of all 6 people. This is a factorial.</li></ol></details></div>
+<details><summary>Check your results</summary><ol><li>Combination. The plate is the same no matter which vegetable you name first.</li><li>Permutation. First prize is not the same as third prize.</li><li>A letter can be used more than once, so multiply the choices.</li><li>Permutation of all 6 people. This is a factorial (Diez et al., 2019).</li></ol></details></div>
 <div class="problem"><h3>Practice problem 2</h3>
 <p>A gift shop has 4 new products: a mug, a candle, a scarf, and a book. Do this one on paper first.</p>
 <ol><li>List every way to choose 2 products to put on sale.</li><li>List every way to put one product in the left window and a different one in the right window.</li><li>Check both answers in Excel.</li></ol>
@@ -77,8 +77,8 @@
 <p>Diez, D., Çetinkaya-Rundel, M., &amp; Barr, C. D. (2019). <cite>OpenIntro statistics</cite> (4th ed.). OpenIntro. <a href="https://www.openintro.org/book/os/">https://www.openintro.org/book/os/</a></p>
 <p>Lockwood, E. (2013). A model of students' combinatorial thinking. <cite>The Journal of Mathematical Behavior, 32</cite>(2), 251-265. <a href="https://doi.org/10.1016/j.jmathb.2013.02.008">https://doi.org/10.1016/j.jmathb.2013.02.008</a></p>
 <p>Lockwood, E., &amp; Gibson, B. R. (2016). Combinatorial tasks and outcome listing: Examining productive listing among undergraduate students. <cite>Educational Studies in Mathematics, 91</cite>(2), 247-270. <a href="https://doi.org/10.1007/s10649-015-9664-5">https://doi.org/10.1007/s10649-015-9664-5</a></p>
-<p>Microsoft. (n.d.). <cite>COMBIN function</cite>. Microsoft Support. <a href="https://support.microsoft.com/en-gb/excel/functions/combin-function">https://support.microsoft.com/en-gb/excel/functions/combin-function</a></p>
-<p>Microsoft. (n.d.). <cite>PERMUT function</cite>. Microsoft Support. <a href="https://support.microsoft.com/en/excel/permut-function">https://support.microsoft.com/en/excel/permut-function</a></p></section>
+<p>Microsoft. (n.d.-a). <cite>COMBIN function</cite>. Microsoft Support. <a href="https://support.microsoft.com/en-gb/excel/functions/combin-function">https://support.microsoft.com/en-gb/excel/functions/combin-function</a></p>
+<p>Microsoft. (n.d.-b). <cite>PERMUT function</cite>. Microsoft Support. <a href="https://support.microsoft.com/en/excel/permut-function">https://support.microsoft.com/en/excel/permut-function</a></p></section>
 </div></div>
 </main>
 <footer class="site-footer">

@@ -1,0 +1,117 @@
+WEBVTT
+
+00:00.000 --> 00:03.147
+Summarizing data with a PivotTable.
+
+00:03.123 --> 00:05.869
+In this tutorial, you will turn a long list
+
+00:05.869 --> 00:08.615
+into a small table that answers a question.
+
+00:08.833 --> 00:11.509
+A PivotTable puts your records into groups.
+
+00:11.680 --> 00:14.956
+Then it adds them up, counts
+them, or finds the mean.
+
+00:15.095 --> 00:17.480
+You do not have to type any formulas.
+
+00:17.930 --> 00:21.456
+Here is a list of 12 orders
+from a furniture store.
+
+00:21.834 --> 00:26.150
+Each row is one order, with the
+region, the product, and the amount.
+
+00:26.801 --> 00:28.666
+Every column needs a label at the top.
+
+00:29.033 --> 00:32.250
+The question is, which region sells more?
+
+00:32.700 --> 00:34.308
+Click anywhere in the list.
+
+00:34.696 --> 00:38.680
+On the Insert tab, click
+PivotTable, and then click OK.
+
+00:39.362 --> 00:42.538
+Excel opens a new sheet with
+a list of your columns.
+
+00:42.845 --> 00:44.534
+There are four boxes at the bottom.
+
+00:44.988 --> 00:49.233
+Drag Region to Rows, and
+drag Amount to Values.
+
+00:49.785 --> 00:51.643
+Now you have the total for each region.
+
+00:52.028 --> 00:55.540
+West sold more, with $1,580.
+
+00:55.990 --> 00:58.753
+Next, drag Product to Columns.
+
+00:59.095 --> 01:01.637
+Now you can see each product in each region.
+
+01:02.095 --> 01:04.510
+Most of the difference comes from desks.
+
+01:04.960 --> 01:06.572
+You can change the math.
+
+01:06.782 --> 01:11.785
+Right-click on a number, choose Summarize
+Values By, and then choose Average.
+
+01:12.178 --> 01:18.227
+The mean order is about $187 in
+the East, and $263 in the West.
+
+01:18.698 --> 01:21.422
+To see percents, right-click on a total,
+
+01:21.422 --> 01:25.237
+choose Show Values As, and
+then choose % of Grand Total.
+
+01:25.710 --> 01:28.480
+The West has 58.5% of the sales.
+
+01:28.930 --> 01:29.890
+Be careful.
+
+01:29.850 --> 01:33.513
+If you change the list, the
+PivotTable may not change with it.
+
+01:33.804 --> 01:35.970
+Right-click on it, and choose Refresh.
+
+01:36.420 --> 01:39.654
+To review, start with a
+list that has labels.
+
+01:40.230 --> 01:42.720
+Drag what you want to group by to Rows.
+
+01:43.353 --> 01:45.648
+Drag what you want to measure to Values.
+
+01:46.094 --> 01:49.253
+Then choose the sum, the
+count, or the average.
+
+01:50.028 --> 01:52.420
+Now try it yourself on
+the practice problems.
+
