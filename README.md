@@ -1,6 +1,6 @@
 # C4Hire: Business Statistics
 
-A Business Statistics course site by Joseph A. Snider. Lessons 1 through 7 and 14 are complete. Lessons 8, 9, and 10 are drafts. The other lessons are under construction.
+A Business Statistics course site by Joseph A. Snider. Lessons 1 through 7 and 14 are complete. Lessons 8 through 13 are drafts. The other lessons are under construction.
 
 It is plain HTML, CSS and a small JavaScript file. There is nothing to install or build. Open `index.html` to view it on your own computer.
 
@@ -19,18 +19,22 @@ It is plain HTML, CSS and a small JavaScript file. There is nothing to install o
 - `probability.html`: Lesson 8 WebQuest (draft)
 - `conditional-probability.html`: Lesson 9 WebQuest (draft)
 - `area-under-a-curve.html`: Lesson 10 WebQuest (draft)
-- `databases-transcript.html`, `surveys-transcript.html`, `types-of-data-transcript.html`, `charts-for-central-tendency-transcript.html`, `charts-for-variability-transcript.html`, `combinations-and-permutations-transcript.html`, `basic-statistics-transcript.html`, `probability-transcript.html`, `conditional-probability-transcript.html`, `area-under-a-curve-transcript.html`, `simple-linear-regression-transcript.html`: video transcripts with descriptions of the screen
+- `normal-distribution.html`: Lesson 11 WebQuest (draft)
+- `sampling-techniques.html`: Lesson 12 WebQuest (draft)
+- `testing-a-hypothesis.html`: Lesson 13 WebQuest (draft)
+- `databases-transcript.html`, `surveys-transcript.html`, `types-of-data-transcript.html`, `charts-for-central-tendency-transcript.html`, `charts-for-variability-transcript.html`, `combinations-and-permutations-transcript.html`, `basic-statistics-transcript.html`, `probability-transcript.html`, `conditional-probability-transcript.html`, `area-under-a-curve-transcript.html`, `normal-distribution-transcript.html`, `sampling-techniques-transcript.html`, `testing-a-hypothesis-transcript.html`, `simple-linear-regression-transcript.html`: video transcripts with descriptions of the screen
 - `syllabus.html`: syllabus
 - `outside.html`: start of Consultant for Hire
-- `stats-guru.html`: questions and answers for Lessons 1 through 10 and 14
-- `assignments-1.html`, `assignments-2.html`, `assignments-3.html`, `assignments-4.html`, `assignments-5.html`, `assignments-6.html`, `assignments-7.html`, `assignments-8.html`, `assignments-9.html`, `assignments-10.html`, `assignments.html`: client assignments for Lessons 1 through 10 and 14
+- `stats-guru.html`: questions and answers for Lessons 1 through 14
+- `assignments-1.html`, `assignments-2.html`, `assignments-3.html`, `assignments-4.html`, `assignments-5.html`, `assignments-6.html`, `assignments-7.html`, `assignments-8.html`, `assignments-9.html`, `assignments-10.html`, `assignments-11.html`, `assignments-12.html`, `assignments-13.html`, `assignments.html`: client assignments for Lessons 1 through 14
 - `maria.html`, `gerald.html`: government and medical jobs for Lessons 3 and 14. Gerald also has the medical job for Lesson 1. Maria has the government job for Lesson 2, and Alyis has the medical job. Maria also has the trucking job for Lesson 5
 - `mr-cho.html`: medical jobs for Lessons 5 and 6
 - `juan.html`, `alyis-wade.html`: jobs for Lessons 4 and 7 (travel, government, and medical). Juan also has the banking job for Lesson 1 and the government job for Lesson 6
 - Lesson 8 jobs: `maria.html` (construction) and `alyis-wade.html` (medical). Lesson 9 jobs: `juan.html` (lending) and `gerald.html` (medical). Lesson 10 jobs: `maria.html` (manufacturing) and `mr-cho.html` (medical)
+- Lesson 11 jobs: `juan.html` (retail) and `alyis-wade.html` (medical). Lesson 12 jobs: `maria.html` (accounting) and `mr-cho.html` (medical). Lesson 13 jobs: `juan.html` (energy) and `gerald.html` (medical)
 - `assets/css/style.css`: all of the styling
 - `assets/js/site.js`: picture labels and phone directory sorting
-- `assets/video`: videos for Lessons 1 through 10 and 14 and their captions
+- `assets/video`: videos for Lessons 1 through 14 and their captions
 - `assets/img`, `assets/data`, `assets/fonts`: pictures, spreadsheets and fonts
 
 ## Put it on GitHub Pages
@@ -98,6 +102,21 @@ Use lowercase file names. GitHub treats `Page.html` and `page.html` as different
 
 - `assets/data/heat-flow-calibration.xlsx`: 195 calibration factors from the [e-Handbook of Statistical Methods](https://www.itl.nist.gov/div898/handbook/eda/section4/eda4281.htm), National Institute of Standards and Technology
 - `assets/data/mens-heights.xlsx`: 2,500 men from [NHANES 2017-2018](https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017), Centers for Disease Control and Prevention. Practice data only.
+
+## Lesson 11 data
+
+- `assets/data/womens-heights.xlsx`: 2,500 women from [NHANES 2017-2018](https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017), Centers for Disease Control and Prevention. Practice data only.
+- `assets/data/blood-test-results.xlsx`: 2,000 adults from [NHANES 2017-2018](https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017), Centers for Disease Control and Prevention. Practice data only.
+
+## Lesson 12 data
+
+- `assets/data/credit-card-payments.xlsx`: 1,619 payments from October 2025, from [Purchase Card Transactions](https://opendata.dc.gov/datasets/purchase-card-transactions), City of Washington, DC, CC BY 4.0. Refunds were taken out, and a size group was added.
+- `assets/data/nursing-home-staff-turnover.xlsx`: 1,916 nursing homes in four states, from [Provider Information](https://data.cms.gov/provider-data/dataset/4pq5-n9py), Centers for Medicare & Medicaid Services, November 2026
+
+## Lesson 13 data
+
+- `assets/data/kentucky-home-electricity.xlsx`: 304 houses from the [2020 Residential Energy Consumption Survey](https://www.eia.gov/consumption/residential/data/2020/index.php?view=microdata), U.S. Energy Information Administration. Practice data only.
+- `assets/data/repeat-blood-pressure.xlsx`: 400 adults from [NHANES 2017-2018](https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017), Centers for Disease Control and Prevention. Practice data only.
 
 ## Rights
 

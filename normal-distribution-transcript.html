@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Normal Distribution Workshop Video Transcript | C4Hire</title>
+<meta name="description" content="Normal Distribution Workshop Video Transcript: the narration and a description of what is shown on screen.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body class="plain">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="index.html">Courses</a></li><li><a href="course.html">Course map</a></li><li><a href="syllabus.html">Syllabus</a></li><li><a href="outside.html">Consultant for Hire</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="reading">
+<p class="label">Lesson 11: Normal Distribution Workshop</p>
+<h1>Normal Distribution Workshop Video Transcript</h1>
+<p class="lead">This transcript has the full narration and describes what is shown on screen. The video is 2 minutes and 17 seconds long.</p>
+<p><a href="normal-distribution.html#process">Back to the lesson</a></p>
+<section><h2>Introduction</h2><p><strong>On screen:</strong> The title, &quot;Lesson 11: Normal Distribution Workshop.&quot;</p><p><strong>Narrator:</strong> Normal distribution workshop. In this lesson, you will use the normal curve to decide what is usual, what is unusual, and where to set a limit. You will do it in Microsoft Excel.</p><p><strong>On screen:</strong> Two boxes appear. Mean: the middle. Standard deviation: how far most values are from it.</p><p><strong>Narrator:</strong> You only need two numbers, the mean and the standard deviation. The mean is the middle, and the standard deviation tells you how far most of the values are from it.</p></section>
+<section><h2>68%, 95%, and 99.7%</h2><p><strong>On screen:</strong> The title is &quot;Hours that a laptop battery lasts.&quot; A bell curve has hours along the bottom, from 8.5 to 11.5. The middle is at 10. Mean = 10. Standard deviation = 0.5.</p><p><strong>Narrator:</strong> Here is an example. A company tests its laptop batteries. The mean is 10 hours, and the standard deviation is half an hour.</p><p><strong>On screen:</strong> The same curve. The area from 9.5 to 10.5 is shaded and marked 68%.</p><p><strong>Narrator:</strong> About 68% of the batteries are within 1 standard deviation of the mean. That is from 9.5 to 10.5 hours.</p><p><strong>On screen:</strong> The same curve. The area from 9 to 11 is shaded and marked 95%.</p><p><strong>Narrator:</strong> About 95% are within 2 standard deviations, from 9 to 11 hours.</p><p><strong>On screen:</strong> The same curve. The area from 8.5 to 11.5 is shaded and marked 99.7%.</p><p><strong>Narrator:</strong> Almost all of them, 99.7%, are within 3 standard deviations, from 8.5 to 11.5 hours.</p></section>
+<section><h2>Is it unusual?</h2><p><strong>On screen:</strong> The title is &quot;Is 11.25 hours unusual?&quot; An arrow points to 11.25, far out on the right side of the curve. 11.25 − 10 = 1.25. 1.25 ÷ 0.5 = 2.5, so z = 2.5.</p><p><strong>Narrator:</strong> One battery lasted 11.25 hours. Is that unusual? Find the z-score. Subtract the mean, and divide by the standard deviation. 1.25 divided by 0.5 is 2.5.</p><p><strong>On screen:</strong> The formula is =STANDARDIZE(11.25,10,0.5), and the answer is 2.5. A note says that past 2, or past −2, is unusual.</p><p><strong>Narrator:</strong> In Excel, use the STANDARDIZE function. Type the value, the mean, and the standard deviation. This battery is 2.5 standard deviations above the mean. Anything past 2 is unusual, so take a closer look at it.</p></section>
+<section><h2>Find a value from a percent</h2><p><strong>On screen:</strong> The title is &quot;What will 95% of the batteries reach?&quot; A small area on the left side of the curve is marked 5%. The rest is marked 95%. Notes say that you know the percent, and you need the hours.</p><p><strong>Narrator:</strong> Sometimes you know the percent, and you need the value. The company wants to promise a number of hours that 95% of the batteries will reach. That leaves 5% on the left side.</p><p><strong>On screen:</strong> The formula is =NORM.INV(0.05,10,0.5), and the answer is 9.2 hours. A note says to use the percent on the left.</p><p><strong>Narrator:</strong> Use the NORM.INV function. Type 0.05, the mean, and the standard deviation. The answer is about 9.2 hours, so 95% of the batteries last longer than that.</p></section>
+<section><h2>Check the data first</h2><p><strong>On screen:</strong> The title is &quot;Check the data first.&quot; A histogram is high in the middle and low on both sides. Three questions: Is it high in the middle? Are both sides about the same? Are about 68% within 1 standard deviation?</p><p><strong>Narrator:</strong> Before you use any of this, check the data. Make a histogram. Then count how many values are within 1 standard deviation of the mean. If it is not close to 68%, or if the picture leans to one side, do not use the normal curve.</p></section>
+<section><h2>Summary</h2><p><strong>On screen:</strong> Four steps. 1. Make a histogram first. 2. Find the mean and the standard deviation. 3. Use a z-score to see how unusual a value is. 4. Use NORM.INV to find a value from a percent.</p><p><strong>Narrator:</strong> To review, make a histogram first. Find the mean and the standard deviation. Use a z-score to see how unusual a value is. Use the NORM.INV function to find a value from a percent.</p><p><strong>On screen:</strong> The same four steps, with the title &quot;Your turn: practice problems 1 to 4.&quot;</p><p><strong>Narrator:</strong> Now try it yourself on the practice problems.</p></section>
+<p><a class="button" href="normal-distribution.html#process">Back to the lesson</a></p>
+</div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2015 C4Hire. Designed by Joseph A. Snider.</p>
+</footer>
+</body>
+</html>

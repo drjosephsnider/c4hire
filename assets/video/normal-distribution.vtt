@@ -1,0 +1,137 @@
+WEBVTT
+
+00:00.000 --> 00:01.909
+Normal distribution workshop.
+
+00:02.216 --> 00:05.635
+In this lesson, you will use
+the normal curve to decide
+
+00:05.635 --> 00:09.179
+what is usual, what is unusual,
+and where to set a limit.
+
+00:09.342 --> 00:11.439
+You will do it in Microsoft Excel.
+
+00:11.561 --> 00:15.346
+You only need two numbers, the
+mean and the standard deviation.
+
+00:15.580 --> 00:18.230
+The mean is the middle,
+and the standard deviation
+
+00:18.230 --> 00:20.827
+tells you how far most of
+the values are from it.
+
+00:21.330 --> 00:22.717
+Here is an example.
+
+00:22.827 --> 00:25.214
+A company tests its laptop batteries.
+
+00:25.363 --> 00:29.464
+The mean is 10 hours, and the
+standard deviation is half an hour.
+
+00:29.645 --> 00:34.442
+About 68% of the batteries are within
+1 standard deviation of the mean.
+
+00:34.799 --> 00:37.796
+That is from 9.5 to 10.5 hours.
+
+00:38.453 --> 00:43.571
+About 95% are within 2 standard
+deviations, from 9 to 11 hours.
+
+00:44.041 --> 00:52.410
+Almost all of them, 99.7%, are within 3
+standard deviations, from 8.5 to 11.5 hours.
+
+00:52.860 --> 00:56.403
+One battery lasted 11.25 hours.
+
+00:56.554 --> 00:57.607
+Is that unusual?
+
+00:57.965 --> 00:59.053
+Find the z-score.
+
+00:59.359 --> 01:06.782
+Subtract the mean, and divide by the standard
+deviation. 1.25 divided by 0.5 is 2.5.
+
+01:07.344 --> 01:09.693
+In Excel, use the STANDARDIZE function.
+
+01:09.904 --> 01:13.314
+Type the value, the mean,
+and the standard deviation.
+
+01:13.524 --> 01:17.345
+This battery is 2.5 standard
+deviations above the mean.
+
+01:17.496 --> 01:21.140
+Anything past 2 is unusual,
+so take a closer look at it.
+
+01:21.590 --> 01:25.159
+Sometimes you know the%,
+and you need the value.
+
+01:25.202 --> 01:29.825
+The company wants to promise a number of
+hours that 95% of the batteries will reach.
+
+01:30.067 --> 01:32.391
+That leaves 5% on the left side.
+
+01:32.677 --> 01:34.781
+Use the NORM.INV function.
+
+01:34.923 --> 01:38.696
+Type 0.05, the mean, and
+the standard deviation.
+
+01:38.984 --> 01:44.910
+The answer is about 9.2 hours, so 95%
+of the batteries last longer than that.
+
+01:45.360 --> 01:48.459
+Before you use any of this, check the data.
+
+01:48.734 --> 01:50.081
+Make a histogram.
+
+01:50.076 --> 01:53.332
+Then count how many values are within
+1 standard deviation of the mean.
+
+01:53.594 --> 01:56.581
+If it is not close to 68%, or if the picture
+
+01:56.581 --> 01:59.772
+leans to one side, do not
+use the normal curve.
+
+02:00.290 --> 02:02.709
+To review, make a histogram first.
+
+02:03.062 --> 02:05.678
+Find the mean and the standard deviation.
+
+02:05.839 --> 02:08.981
+Use a z-score to see how unusual a value is.
+
+02:09.538 --> 02:12.684
+Use the NORM.INV function
+to find a value from a%.
+
+02:13.285 --> 02:15.410
+Now try it yourself on
+the practice problems.
+

@@ -1,0 +1,143 @@
+WEBVTT
+
+00:00.000 --> 00:01.684
+Testing a hypothesis.
+
+00:02.092 --> 00:04.508
+In this lesson, you will
+decide if a difference
+
+00:04.508 --> 00:06.667
+is more than you would expect from chance.
+
+00:07.027 --> 00:09.342
+You will use Microsoft Excel to do the test.
+
+00:09.714 --> 00:13.477
+A hypothesis is a statement
+that you can test with data.
+
+00:13.837 --> 00:15.982
+You always start with two of them.
+
+00:16.112 --> 00:18.972
+The null hypothesis says
+that there is no difference.
+
+00:19.295 --> 00:21.600
+The alternative says that there is one.
+
+00:22.050 --> 00:23.465
+Here is an example.
+
+00:23.700 --> 00:26.923
+A company has a new training
+class. 10 people took
+
+00:26.923 --> 00:29.887
+the old class, and 10
+people took the new one.
+
+00:30.131 --> 00:33.205
+Then each person was timed on the same job.
+
+00:33.168 --> 00:38.350
+The mean is 32 minutes for the old
+class, and 28 minutes for the new class.
+
+00:38.310 --> 00:42.003
+The new class looks faster by 4 minutes.
+
+00:42.113 --> 00:44.412
+But these are only 20 people.
+
+00:44.700 --> 00:47.690
+Would you see a difference like
+that if the classes were the same?
+
+00:48.140 --> 00:50.769
+Before you look at the
+answer, pick a cutoff.
+
+00:50.846 --> 00:52.859
+Most people use 0.05.
+
+00:53.420 --> 00:55.041
+Now use the T.TEST function.
+
+00:55.442 --> 00:59.806
+Type the first group, the second
+group, then 2, and then 3.
+
+01:00.203 --> 01:02.513
+The 2 means that the difference
+could go either way.
+
+01:02.819 --> 01:06.188
+The 3 means two separate groups
+that may not have the same spread.
+
+01:06.633 --> 01:08.007
+The answer is the p-value.
+
+01:08.380 --> 01:10.223
+It is about 0.002.
+
+01:10.636 --> 01:13.684
+If the classes were really
+the same, you would see a
+
+01:13.684 --> 01:17.201
+difference this big, or bigger,
+only about 2 times in 1,000.
+
+01:17.710 --> 01:24.233
+0.002 is less than 0.05, so
+reject the null hypothesis.
+
+01:24.580 --> 01:27.411
+The company has good evidence that
+the two classes are different.
+
+01:28.058 --> 01:32.369
+If the p-value were more than
+0.05, you would not reject it.
+
+01:32.695 --> 01:34.977
+That does not prove that
+the classes are the same.
+
+01:35.323 --> 01:37.430
+It means you do not have enough evidence.
+
+01:37.880 --> 01:41.482
+A small p-value does not mean
+that the difference is large.
+
+01:41.815 --> 01:43.535
+Always report the difference too.
+
+01:44.010 --> 01:47.292
+Here it is 4 minutes on a 32 minute job.
+
+01:47.612 --> 01:51.000
+The company has to decide if that
+is worth the cost of the class.
+
+01:51.450 --> 01:54.322
+To review, write the two hypotheses.
+
+01:54.569 --> 01:56.379
+Pick the cutoff before you start.
+
+01:56.662 --> 01:59.385
+Find the p-value with the T.TEST function.
+
+01:59.423 --> 02:02.717
+Then make the decision, and
+say how big the difference is.
+
+02:02.777 --> 02:05.010
+Now try it yourself on
+the practice problems.
+

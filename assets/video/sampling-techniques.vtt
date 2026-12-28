@@ -1,0 +1,143 @@
+WEBVTT
+
+00:00.000 --> 00:01.469
+Sampling techniques.
+
+00:01.851 --> 00:04.777
+In this lesson, you will
+choose a sample from a list,
+
+00:04.777 --> 00:06.985
+and use Microsoft Excel to make it fair.
+
+00:07.639 --> 00:10.202
+The population is everyone
+you want to know about.
+
+00:10.692 --> 00:12.611
+The sample is the part that you ask.
+
+00:13.160 --> 00:16.640
+A good sample looks like the
+population, only smaller.
+
+00:17.090 --> 00:18.385
+Here is an example.
+
+00:18.995 --> 00:21.379
+A company has 1,200 employees.
+
+00:21.642 --> 00:26.396
+It wants to know how long they drive to
+work, and it has time to ask 100 of them.
+
+00:26.897 --> 00:30.356
+The easy way is to ask the first
+100 people in the parking lot.
+
+00:30.502 --> 00:32.126
+That is a convenience sample.
+
+00:32.432 --> 00:34.824
+People who come in early may live closer,
+
+00:34.824 --> 00:37.392
+or farther away, so the answer can be wrong.
+
+00:37.900 --> 00:41.579
+In a simple random sample,
+everyone has the same chance.
+
+00:41.712 --> 00:43.073
+Put the names in column A.
+
+00:43.562 --> 00:49.814
+In column B, type =RAND() and fill down.
+
+00:50.292 --> 00:53.080
+The numbers change every
+time Excel calculates,
+
+00:53.080 --> 00:55.334
+so copy them and paste them as values.
+
+00:55.387 --> 00:58.820
+Then sort by column B, and
+take the first 100 names.
+
+00:59.270 --> 01:05.356
+A systematic sample takes every so many
+names. 1,200 divided by 100 is 12,
+
+01:05.356 --> 01:10.867
+so pick a random start from 1 to
+12, and then take every 12th name.
+
+01:11.163 --> 01:14.839
+A stratified sample makes sure
+that each group is in it. 300
+
+01:14.839 --> 01:18.331
+people work in the office, and
+900 work in the warehouse.
+
+01:18.606 --> 01:24.415
+The office is 25%, so pick 25 at random
+from the office and 75 from the warehouse.
+
+01:24.904 --> 01:27.685
+A cluster sample picks whole groups.
+
+01:27.837 --> 01:29.562
+The company has 40 teams.
+
+01:29.672 --> 01:33.039
+Pick 4 of them at random, and
+ask everyone on those teams.
+
+01:33.243 --> 01:37.030
+It is less work, but people on
+the same team can be alike.
+
+01:37.480 --> 01:39.779
+How close will the sample be?
+
+01:39.864 --> 01:43.507
+Divide the standard deviation by
+the square root of the sample size.
+
+01:43.746 --> 01:45.270
+This is the standard error.
+
+01:45.565 --> 01:51.003
+If the standard deviation is 15 minutes,
+15 divided by 10 is 1.5 minutes.
+
+01:50.997 --> 01:53.604
+With 400 people, it is 0.75.
+
+01:53.916 --> 01:57.049
+It takes 4 times as many people
+to cut the error in half.
+
+01:57.222 --> 02:00.240
+A bigger sample does not fix
+a bad way of choosing it.
+
+02:00.690 --> 02:03.865
+To review, decide who is in the population.
+
+02:04.004 --> 02:05.431
+Get a complete list.
+
+02:05.739 --> 02:07.764
+Let Excel choose, and not you.
+
+02:08.086 --> 02:11.022
+Then find the standard error
+to see how close you are.
+
+02:11.523 --> 02:13.850
+Now try it yourself on
+the practice problems.
+

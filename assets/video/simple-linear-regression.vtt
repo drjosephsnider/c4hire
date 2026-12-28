@@ -1,0 +1,232 @@
+WEBVTT
+
+00:00.000 --> 00:03.577
+Simple linear regression in Microsoft Excel.
+
+00:03.651 --> 00:06.849
+In this lesson, you will find
+the straight line that best
+
+00:06.849 --> 00:09.766
+fits a set of data, and use
+it to make a prediction.
+
+00:10.514 --> 00:13.297
+The X variable is the independent variable.
+
+00:13.458 --> 00:16.617
+It is the one you use
+to make the prediction.
+
+00:16.683 --> 00:19.564
+The Y variable is the dependent variable.
+
+00:19.791 --> 00:21.560
+It is the one you want to predict.
+
+00:22.010 --> 00:23.831
+Here is an example.
+
+00:23.941 --> 00:26.404
+A delivery company recorded eight trips.
+
+00:26.663 --> 00:30.310
+X is the distance in miles,
+and Y is the time in minutes.
+
+00:30.923 --> 00:32.384
+Open a blank spreadsheet.
+
+00:32.809 --> 00:38.239
+Type the label, Miles, in cell A1,
+and the label, Minutes, in cell B1.
+
+00:38.600 --> 00:41.459
+Then enter the eight pairs
+in rows 2 through 9.
+
+00:41.646 --> 00:45.834
+Keep each pair on the same row, with
+the X values in the left column.
+
+00:45.978 --> 00:49.250
+Excel puts the left column
+across the bottom of the chart.
+
+00:49.700 --> 00:51.611
+Next, make a scatter plot.
+
+00:52.013 --> 00:54.687
+Select cells A1 through B9.
+
+00:55.104 --> 00:58.948
+On the Insert tab, in the Charts
+group, click the scatter chart button.
+
+00:59.447 --> 01:01.913
+Then choose the first type,
+the one with only dots.
+
+01:02.511 --> 01:04.173
+Each dot is one trip.
+
+01:04.823 --> 01:09.213
+The dots rise from left to right, and
+they stay close to a straight line,
+
+01:09.213 --> 01:12.280
+so simple linear regression
+is a reasonable choice.
+
+01:12.790 --> 01:14.428
+Now add the trend line.
+
+01:14.775 --> 01:18.088
+Right-click any one of the
+dots, and choose Add Trendline.
+
+01:18.460 --> 01:21.728
+In the Format Trendline
+options, keep Linear selected.
+
+01:21.983 --> 01:24.990
+Then check two boxes:
+Display Equation on chart,
+
+01:24.990 --> 01:27.308
+and Display R-squared value on chart.
+
+01:27.917 --> 01:32.594
+Excel draws the line that best fits the
+dots, and shows the equation and R squared.
+
+01:32.955 --> 01:35.830
+If the text covers a dot,
+drag it to an open spot.
+
+01:36.280 --> 01:38.491
+Here is how to read the equation.
+
+01:38.724 --> 01:42.642
+Y equals 3 times X, plus 6.
+
+01:43.388 --> 01:45.378
+The number next to X is the slope.
+
+01:45.624 --> 01:50.155
+The slope is 3, so each extra
+mile adds about three minutes.
+
+01:50.563 --> 01:53.375
+The other number is the Y intercept.
+
+01:53.553 --> 01:56.341
+It is the value of Y when X is zero.
+
+01:56.568 --> 01:58.200
+Here, it is six minutes.
+
+01:58.650 --> 02:01.744
+R squared tells you how well the line fits.
+
+02:01.983 --> 02:07.215
+It runs from zero to one, and a value near
+one means the dots are close to the line.
+
+02:07.649 --> 02:09.789
+Here it is about 0.97.
+
+02:10.148 --> 02:15.216
+So the distance accounts for about 97
+percent of the variation in the time.
+
+02:15.530 --> 02:19.350
+A strong relationship does
+not prove that X causes Y.
+
+02:19.520 --> 02:21.930
+It takes more study to
+show cause and effect.
+
+02:22.380 --> 02:24.739
+Now use the equation to predict.
+
+02:25.051 --> 02:28.258
+How long should a trip of 5.5 miles take?
+
+02:28.743 --> 02:35.281
+Click an empty cell, and type =3*5.5+6.
+
+02:35.601 --> 02:36.975
+The * means multiply.
+
+02:37.460 --> 02:38.108
+Press Enter.
+
+02:38.716 --> 02:40.770
+Excel shows 22.5.
+
+02:41.214 --> 02:43.902
+The predicted time is
+twenty-two and a half minutes.
+
+02:44.522 --> 02:45.945
+Stay inside your data.
+
+02:46.242 --> 02:48.972
+These trips run from 2 to 9 miles.
+
+02:49.092 --> 02:52.036
+Predicting the time for
+a 40-mile trip is called
+
+02:52.036 --> 02:54.919
+extrapolation, and the
+answer could be far off.
+
+02:55.430 --> 02:58.050
+Your own equation will
+usually have decimals.
+
+02:58.335 --> 03:00.889
+The chart rounds them,
+and that can throw off a
+
+03:00.889 --> 03:03.823
+prediction when the X values
+are large, such as years.
+
+03:04.255 --> 03:09.021
+To get every decimal place,
+type =SLOPE, then the Y range,
+
+03:09.021 --> 03:12.309
+a comma, and the X range in parentheses.
+
+03:12.624 --> 03:14.066
+The Y values go first.
+
+03:14.514 --> 03:16.535
+The intercept function works the same way.
+
+03:16.960 --> 03:21.521
+Then multiply the slope cell by your
+X value, and add the intercept cell.
+
+03:21.777 --> 03:24.190
+The answer is still 22.5.
+
+03:24.640 --> 03:25.959
+Those are the steps.
+
+03:26.274 --> 03:28.851
+Enter the pairs, make a scatter plot,
+
+03:28.851 --> 03:32.263
+add a trend line, read the
+equation, and predict.
+
+03:32.830 --> 03:35.000
+Now try them yourself on
+the practice problems.
+
