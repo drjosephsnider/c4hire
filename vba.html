@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visual Basic for Applications (VBA) | C4Hire</title>
+<meta name="description" content="An Excel tutorial on the Developer tab, a simple VBA function, and forms, with a video and four practice problems.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body class="plain">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="index.html">Courses</a></li><li><a href="course.html">Course map</a></li><li><a href="syllabus.html">Syllabus</a></li><li><a href="outside.html">Consultant for Hire</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="lesson">
+<nav class="toc" aria-label="On this page"><ul><li><a href="#introduction">Introduction</a></li><li><a href="#video">Video</a></li><li><a href="#steps">Steps</a></li><li><a href="#practice">Practice</a></li><li><a href="#references">References</a></li></ul></nav>
+<header><p class="label">Excel tutorial: Visual Basic for Applications (VBA)</p>
+<h1>Write Your Own Function</h1>
+<p class="lead">A walk through the Developer tab, a simple function, and a short look at forms.</p>
+<p class="draft">Draft tutorial, not yet reviewed by the instructor.</p></header>
+<div class="prose">
+<section id="introduction"><h2>Introduction</h2>
+<p><strong>Visual Basic for Applications</strong>, or VBA, is the programming language inside of Microsoft Excel. Use it when Excel does not have the function that you need, or when you do the same steps again and again.</p><p>A <strong>macro</strong> is a set of steps that Excel can run for you. A <strong>function</strong> takes some numbers and gives you back an answer.</p><p>Code can have mistakes in it, just like a spreadsheet can (Powell et al., 2008). Test it with numbers that you know before you use it.</p>
+<p>In this tutorial, you will:</p>
+<ol><li>Turn on the Developer tab, and learn what is on it</li><li>Write a function and use it on your sheet</li><li>Save a workbook with code in it</li><li>See how a form is made</li></ol></section>
+<section id="video"><h2>Video</h2>
+<p>The video takes a little more than two minutes. You can run it as many times as you need to.</p>
+<div class="video"><video controls preload="metadata" playsinline poster="assets/img/vba-poster.jpg" aria-label="Visual Basic for Applications (VBA) in Microsoft Excel"><source src="assets/video/vba.mp4" type="video/mp4"><track kind="captions" src="assets/video/vba.vtt" srclang="en" label="English"></video></div>
+<p class="note"><a href="assets/video/vba.mp4">Open the video file</a> if the video does not play here.</p>
+<p><a href="vba-transcript.html">Read the transcript</a>, which also describes what is shown on screen.</p></section>
+<section id="steps"><h2>Steps</h2>
+<h3>1. Turn on the Developer tab</h3><ol><li>Click <strong>File</strong>, and then <strong>Options</strong>.</li><li>Click <strong>Customize Ribbon</strong>.</li><li>Under Main Tabs, check the box for <strong>Developer</strong>. Click <strong>OK</strong>.</li></ol><p>On a Mac, choose Excel, Preferences, and then Ribbon &amp; Toolbar.</p><h3>2. Look at the options</h3><p>Your version of Excel may have a few more or a few less.</p><div class="scroll" tabindex="0" role="region" aria-label="Options on the Developer tab"><table><thead><tr><th scope="col">Group</th><th scope="col">Option</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Code</th><td>Visual Basic</td><td>Opens the editor, where you write code. You can also press Alt + F11.</td></tr><tr><th scope="row">Code</th><td>Macros</td><td>Shows a list of your macros. You can run, change, or delete one.</td></tr><tr><th scope="row">Code</th><td>Record Macro</td><td>Writes the code for you while you work</td></tr><tr><th scope="row">Code</th><td>Use Relative References</td><td>Records your steps from the cell that you are on, and not from the same cell every time</td></tr><tr><th scope="row">Code</th><td>Macro Security</td><td>Decides which macros can run. Do not turn on macros in a file from someone you do not know.</td></tr><tr><th scope="row">Add-ins</th><td>Excel Add-ins</td><td>Turns on extra tools, such as Solver and the Analysis ToolPak</td></tr><tr><th scope="row">Add-ins</th><td>COM Add-ins</td><td>Turns on tools from other companies</td></tr><tr><th scope="row">Controls</th><td>Insert</td><td>Puts a button, a check box, or a list on your sheet</td></tr><tr><th scope="row">Controls</th><td>Design Mode</td><td>Lets you change a control without running it</td></tr><tr><th scope="row">Controls</th><td>Properties</td><td>Changes the name, the color, and other settings of a control</td></tr><tr><th scope="row">Controls</th><td>View Code</td><td>Shows the code for a control</td></tr><tr><th scope="row">XML</th><td>Source, Import, Export</td><td>Moves data between Excel and other programs. Most people do not need it.</td></tr></tbody></table></div><h3>3. Write a function</h3><ol><li>On the Developer tab, click <strong>Visual Basic</strong>.</li><li>In the editor, click <strong>Insert</strong>, and then <strong>Module</strong>.</li><li>Type the function on the blank page.</li></ol><pre class="vb" tabindex="0" role="region" aria-label="VBA code for the SalePrice function"><code>Function SalePrice(ListPrice As Double, DownPayment As Double) As Double
+    SalePrice = ListPrice - DownPayment
+End Function</code></pre><p>The first line has the name of the function, and the two numbers that it needs. <strong>As Double</strong> means that it is a number that can have decimals. The second line does the math, and puts the answer in the name of the function. The last line ends it.</p><h3>4. Use it and save it</h3><ol><li>Go back to your sheet. Put 30000 in B1 and 4000 in B2.</li><li>In B3, type <strong>=SalePrice(B1,B2)</strong>. The answer is 26,000.</li><li>Click <strong>File</strong>, and then <strong>Save As</strong>. Choose <strong>Excel Macro-Enabled Workbook (*.xlsm)</strong>. A regular workbook does not keep the code.</li></ol><h3>5. A short look at forms</h3><p>A <strong>form</strong> is a window with boxes and buttons. It is easier for someone who does not know your spreadsheet. You need Excel for Windows to draw one.</p><ol><li>In the editor, click <strong>Insert</strong>, and then <strong>UserForm</strong>. The Toolbox opens next to it.</li><li>Drag a <strong>label</strong> and a <strong>text box</strong> for each number that you need. Drag one more label for the answer, and a <strong>command button</strong>.</li><li>In the Properties window, give each one a clear name. This example uses txtList, txtDown, txtRate, txtNumber, lblPayment, and cmdCalculate.</li><li>Double-click the button, and type the code that runs when someone clicks it.</li><li>Press F5 to try the form.</li></ol><pre class="vb" tabindex="0" role="region" aria-label="VBA code for the Calculate button on the form"><code>Private Sub cmdCalculate_Click()
+    Dim Price As Double
+    Price = CDbl(txtList.Value) - CDbl(txtDown.Value)
+    lblPayment.Caption = Format(-Pmt(CDbl(txtRate.Value), _
+        CDbl(txtNumber.Value), Price), &quot;$#,##0.00&quot;)
+End Sub</code></pre><p>With 30000, 4000, 0.005, and 60, the form shows $502.65. Type the rate as 0.005 and not 0.5%, because the code needs a number. This is the same car as in the <a href="goal-seek.html">Modeling Spreadsheets</a> tutorial.</p></section>
+<section id="practice"><h2>Practice</h2>
+<div class="problem"><h3>Practice problem 1</h3>
+<p>Which option on the Developer tab would you use? Do this one without Excel.</p>
+<ol><li>You want to write a new function.</li><li>You format the same report every Monday, and you want Excel to learn the steps.</li><li>You want to turn on Solver.</li><li>You want a button on your sheet.</li><li>You want to see all of the macros in your workbook.</li></ol><details><summary>Check your results</summary><ol><li>Visual Basic</li><li>Record Macro</li><li>Excel Add-ins</li><li>Insert, in the Controls group</li><li>Macros</li></ol></details></div>
+<div class="problem"><h3>Practice problem 2</h3>
+<p>Type the SalePrice function in a module, and use it on your sheet.</p>
+<ol><li>What is the sale price for a list price of $30,000 and a down payment of $4,000?</li><li>What is it for $18,500 and $2,250?</li><li>Change the list price on your sheet. Does the answer change?</li></ol><details><summary>Check your results</summary><p>The answers are 26,000 and 16,250. Yes, it changes, just like any other function.</p></details></div>
+<div class="problem"><h3>Practice problem 3</h3>
+<p>Write a function called PercentChange. It needs an old value and a new value. The answer is the new value minus the old value, divided by the old value.</p>
+<ol><li>Write the function.</li><li>Test it with 200 and 250. Then try 400 and 300.</li><li>What happens if the old value is 0? Why?</li></ol><details><summary>Check your results</summary><pre class="vb" tabindex="0" role="region" aria-label="VBA code for the PercentChange function"><code>Function PercentChange(OldValue As Double, NewValue As Double) As Double
+    PercentChange = (NewValue - OldValue) / OldValue
+End Function</code></pre><p>200 to 250 is 0.25, or 25%. 400 to 300 is &minus;0.25, or &minus;25%. Use the Percent Style button to show it as a percent.</p><p>If the old value is 0, you see #VALUE!. You cannot divide by zero.</p></details></div>
+<div class="problem"><h3>Practice problem 4</h3>
+<p>Write a function called CarPayment. It needs the list price, the down payment, the rate per month, and the number of payments. VBA has its own Pmt function that you can use.</p>
+<ol><li>Write the function.</li><li>Test it with $30,000, $4,000, 0.5%, and 60.</li><li>Check it with the PMT function on your sheet. Do they match?</li></ol><details><summary>Check your results</summary><pre class="vb" tabindex="0" role="region" aria-label="VBA code for the CarPayment function"><code>Function CarPayment(ListPrice As Double, DownPayment As Double, _
+        MonthlyRate As Double, Payments As Double) As Double
+    CarPayment = -Pmt(MonthlyRate, Payments, ListPrice - DownPayment)
+End Function</code></pre><p>The space and underline at the end of the first line mean that the line keeps going. You can also type it all on one line.</p><p>On your sheet, <strong>=CarPayment(30000,4000,0.5%,60)</strong> is 502.65. <strong style="white-space:nowrap">=-PMT(0.5%,60,26000)</strong> is the same.</p></details></div>
+
+<p>If you see #NAME?, check the spelling, and make sure that the function is in a module and not on the page for a sheet. If the function does not run, close the workbook, open it again, and choose Enable Content.</p>
+<h3>More help</h3>
+<ul><li>Microsoft: <a href="https://support.microsoft.com/en-us/office/show-the-developer-tab-e1192344-5e56-4d45-931b-e5fd9bea2d45">Show the Developer tab</a></li><li>Microsoft: <a href="https://support.microsoft.com/en-us/office/create-custom-functions-in-excel-2f06c10b-3622-40d6-a1b2-b6748ae8231f">Create custom functions in Excel</a></li><li>Microsoft: <a href="https://learn.microsoft.com/en-us/office/vba/excel/concepts/controls-dialogboxes-forms/create-a-custom-dialog-box">Create a custom dialog box</a></li></ul>
+<p><a class="button" href="course.html">Back to the course map</a></p></section>
+<section id="references" class="refs"><h2>References</h2>
+<p style="padding:0;text-indent:0">The video and practice problems are original material. The data was made up for this tutorial. The video narration uses a computer-generated voice.</p>
+<p>Powell, S. G., Baker, K. R., &amp; Lawson, B. (2008). A critical review of the literature on spreadsheet errors. <em>Decision Support Systems, 46</em>(1), 128&ndash;138. <a href="https://doi.org/10.1016/j.dss.2008.06.001">https://doi.org/10.1016/j.dss.2008.06.001</a></p><p>Microsoft. (n.d.). <em>Show the Developer tab</em>. Microsoft Support. <a href="https://support.microsoft.com/en-us/office/show-the-developer-tab-e1192344-5e56-4d45-931b-e5fd9bea2d45">https://support.microsoft.com/en-us/office/show-the-developer-tab-e1192344-5e56-4d45-931b-e5fd9bea2d45</a></p><p>Microsoft. (n.d.). <em>Create custom functions in Excel</em>. Microsoft Support. <a href="https://support.microsoft.com/en-us/office/create-custom-functions-in-excel-2f06c10b-3622-40d6-a1b2-b6748ae8231f">https://support.microsoft.com/en-us/office/create-custom-functions-in-excel-2f06c10b-3622-40d6-a1b2-b6748ae8231f</a></p><p>Microsoft. (n.d.). <em>Create a custom dialog box</em>. Microsoft Learn. <a href="https://learn.microsoft.com/en-us/office/vba/excel/concepts/controls-dialogboxes-forms/create-a-custom-dialog-box">https://learn.microsoft.com/en-us/office/vba/excel/concepts/controls-dialogboxes-forms/create-a-custom-dialog-box</a></p></section>
+</div></div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2015 C4Hire. Designed by Joseph A. Snider.</p>
+</footer>
+</body>
+</html>

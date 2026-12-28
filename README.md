@@ -1,6 +1,6 @@
 # C4Hire: Business Statistics
 
-A Business Statistics course site by Joseph A. Snider. Lessons 1 through 14 are complete. Lessons 15, 16, and 17 are drafts. The Excel tutorials are under construction.
+A Business Statistics course site by Joseph A. Snider. All 17 lessons are complete. Three of the Excel tutorials are drafts, and the other three are under construction.
 
 It is plain HTML, CSS and a small JavaScript file. There is nothing to install or build. Open `index.html` to view it on your own computer.
 
@@ -9,9 +9,12 @@ It is plain HTML, CSS and a small JavaScript file. There is nothing to install o
 - `index.html`: course list
 - `course.html`: course map with the 17 lessons
 - `simple-linear-regression.html`: Lesson 14 WebQuest
-- `control-charting.html`: Lesson 15 WebQuest (draft)
-- `interpretation.html`: Lesson 16 WebQuest (draft)
-- `reporting.html`: Lesson 17 WebQuest (draft)
+- `control-charting.html`: Lesson 15 WebQuest
+- `interpretation.html`: Lesson 16 WebQuest
+- `reporting.html`: Lesson 17 WebQuest
+- `goal-seek.html`: Modeling Spreadsheets tutorial (draft)
+- `statistical-functions.html`: Working with Formulas tutorial (draft)
+- `vba.html`: Visual Basic for Applications (VBA) tutorial (draft)
 - `databases.html`: Lesson 1 WebQuest
 - `surveys.html`: Lesson 2 WebQuest
 - `type-of-data.html`: Lesson 3 WebQuest

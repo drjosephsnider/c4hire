@@ -1,0 +1,140 @@
+WEBVTT
+
+00:00.000 --> 00:01.816
+Working with formulas.
+
+00:02.277 --> 00:06.011
+This tutorial is about the statistical
+functions in Microsoft Excel.
+
+00:06.634 --> 00:10.251
+A formula is something that
+you type to get an answer.
+
+00:10.571 --> 00:12.497
+It always starts with an equal sign.
+
+00:13.069 --> 00:17.520
+A function is a formula that Excel
+already knows, such as average.
+
+00:17.970 --> 00:19.384
+Here is an example.
+
+00:19.688 --> 00:22.287
+A coffee shop wrote down
+the high temperature and
+
+00:22.287 --> 00:24.939
+the number of cold drinks
+that it sold on 10 days.
+
+00:25.339 --> 00:28.581
+To find the mean number of
+drinks, type an equal sign,
+
+00:28.581 --> 00:31.883
+the name of the function, and
+the range in parentheses.
+
+00:32.322 --> 00:35.952
+A range is the first cell,
+a colon, and the last cell.
+
+00:36.279 --> 00:37.570
+The mean is 37.
+
+00:38.020 --> 00:40.964
+You do not have to
+remember all of the names.
+
+00:41.166 --> 00:43.878
+On the Formulas tab, click Insert Function.
+
+00:44.066 --> 00:45.905
+Choose the Statistical category.
+
+00:46.436 --> 00:49.100
+Click on a name, and Excel
+tells you what it does.
+
+00:49.550 --> 00:51.991
+These functions describe one column.
+
+00:52.102 --> 00:54.112
+COUNT tells you how many numbers there are.
+
+00:54.398 --> 00:55.823
+MEDIAN finds the middle.
+
+00:56.135 --> 00:58.591
+MIN and MAX find the lowest and the highest.
+
+00:59.118 --> 01:02.140
+For the standard deviation,
+use the one that ends in S.
+
+01:02.305 --> 01:04.506
+The S means that your data is a sample.
+
+01:04.664 --> 01:07.910
+The one that ends in P is only
+for when you have everyone.
+
+01:08.360 --> 01:11.542
+Some functions only use
+the rows that you ask for.
+
+01:11.626 --> 01:14.719
+COUNTIF counts the days that
+were 80 degrees or more.
+
+01:14.989 --> 01:15.888
+There were 4.
+
+01:16.100 --> 01:18.382
+Put the rule in quotation marks.
+
+01:18.655 --> 01:21.430
+AVERAGEIF finds the mean
+for those same days.
+
+01:21.749 --> 01:25.431
+The first range has the temperatures,
+and the last range has the drinks.
+
+01:25.773 --> 01:28.520
+On hot days, the mean was 48 drinks.
+
+01:28.970 --> 01:31.229
+Other functions use two columns.
+
+01:31.221 --> 01:33.953
+CORREL tells you how
+closely they move together.
+
+01:34.048 --> 01:37.861
+It is 0.99, and the highest
+that it can be is 1.
+
+01:38.078 --> 01:41.490
+So on warmer days, the shop
+sold more cold drinks.
+
+01:41.940 --> 01:44.514
+To review, start with an equal sign.
+
+01:44.803 --> 01:47.582
+Look in the Statistical
+category to find a function.
+
+01:47.933 --> 01:49.998
+Check that the range has all of your data.
+
+01:50.239 --> 01:52.206
+Then ask if the answer makes sense.
+
+01:52.528 --> 01:54.780
+Now try it yourself on
+the practice problems.
+

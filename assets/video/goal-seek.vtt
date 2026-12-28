@@ -1,0 +1,141 @@
+WEBVTT
+
+00:00.000 --> 00:02.477
+Modeling spreadsheets with Goal Seek.
+
+00:02.730 --> 00:06.610
+In this tutorial, you will find the price
+of a car that fits a monthly payment.
+
+00:07.002 --> 00:10.542
+A model is a spreadsheet that uses
+formulas to answer a question.
+
+00:10.790 --> 00:14.271
+Most of the time, you change a number
+and see what happens to the answer.
+
+00:14.541 --> 00:16.034
+Goal Seek works the other way.
+
+00:16.087 --> 00:19.480
+You give it the answer that you
+want, and it finds the number.
+
+00:19.930 --> 00:21.024
+Here is the model.
+
+00:21.324 --> 00:26.688
+The list price is $30,000, and the
+down payment is 4,000 dollars.
+
+00:27.024 --> 00:30.354
+The percentage rate is 0.5% per month.
+
+00:30.739 --> 00:34.313
+There are 60 payments, one
+each month for five years.
+
+00:34.751 --> 00:38.042
+The sale price is the list
+price minus the down payment.
+
+00:38.330 --> 00:40.461
+That is $26,000.
+
+00:40.807 --> 00:44.250
+Use a formula, so that it changes
+when the list price changes.
+
+00:44.700 --> 00:48.237
+Now find the payment per
+month with the PMT function.
+
+00:48.629 --> 00:49.996
+It needs three things.
+
+00:50.342 --> 00:54.075
+The rate per month, the number
+of payments, and the sale price.
+
+00:54.788 --> 00:58.759
+Excel shows a payment as a negative
+number, because the money is going out.
+
+00:59.238 --> 01:02.801
+Put a minus sign in front
+of PMT to make it positive.
+
+01:03.402 --> 01:07.020
+The payment is $502.65.
+
+01:07.470 --> 01:09.921
+But you can only pay $400 a month.
+
+01:10.215 --> 01:11.922
+What list price can you afford?
+
+01:12.835 --> 01:13.774
+Click on the payment.
+
+01:14.227 --> 01:19.054
+On the Data tab, choose What-If
+Analysis, and then Goal Seek.
+
+01:19.953 --> 01:21.313
+There are three boxes.
+
+01:21.702 --> 01:24.089
+Set cell is the payment.
+
+01:24.354 --> 01:26.380
+To value is 400.
+
+01:26.931 --> 01:29.240
+By changing cell is the list price.
+
+01:29.814 --> 01:31.110
+Then click OK.
+
+01:31.560 --> 01:35.903
+Goal Seek changes the list price
+until the payment is $400.
+
+01:36.142 --> 01:39.774
+The answer is about $24,690.
+
+01:40.274 --> 01:43.976
+Click OK to keep it, or click
+Cancel to go back to the old price.
+
+01:44.406 --> 01:45.842
+Remember three rules.
+
+01:46.160 --> 01:48.791
+The set cell must have a formula in it.
+
+01:49.128 --> 01:52.663
+The changing cell must have a
+number in it, and not a formula.
+
+01:52.872 --> 01:56.080
+And Goal Seek can only
+change one cell at a time.
+
+01:56.530 --> 01:59.453
+To review, build the model with formulas.
+
+01:59.709 --> 02:01.550
+Find the payment with PMT.
+
+02:02.071 --> 02:05.319
+Then open Goal Seek, type
+the payment that you want,
+
+02:05.319 --> 02:07.380
+and let it change the list price.
+
+02:07.926 --> 02:10.170
+Now try it yourself on
+the practice problems.
+

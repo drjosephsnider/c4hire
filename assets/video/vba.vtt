@@ -1,0 +1,155 @@
+WEBVTT
+
+00:00.000 --> 00:03.751
+Visual Basic for Applications, or VBA.
+
+00:03.726 --> 00:07.050
+In this tutorial, you will
+look at the Developer tab,
+
+00:07.050 --> 00:10.310
+write a simple function,
+and see how a form is made.
+
+00:10.372 --> 00:14.330
+VBA is the programming language
+inside of Microsoft Excel.
+
+00:14.705 --> 00:17.750
+You can use it when Excel
+does not have what you need,
+
+00:17.750 --> 00:20.344
+or when you do the same
+steps again and again.
+
+00:20.850 --> 00:24.990
+First, turn on the Developer
+tab, because Excel hides it.
+
+00:24.950 --> 00:28.813
+Click File, Options, and
+then Customize Ribbon.
+
+00:29.015 --> 00:31.730
+Check the box for Developer, and click OK.
+
+00:32.180 --> 00:34.838
+The Developer tab has four groups.
+
+00:35.196 --> 00:36.718
+The first one is Code.
+
+00:37.279 --> 00:39.548
+Visual Basic opens the editor.
+
+00:39.569 --> 00:42.398
+Macros shows a list of
+the macros that you have.
+
+00:43.033 --> 00:46.735
+Record Macro writes the code
+for you while you work.
+
+00:46.989 --> 00:50.791
+Macro Security decides which macros can run.
+
+00:51.071 --> 00:55.864
+Add-ins turns on extra
+tools, such as Solver.
+
+00:55.876 --> 00:58.671
+Controls puts buttons and
+check boxes on your sheet.
+
+00:59.006 --> 01:02.980
+XML brings in data from other programs,
+and most people do not need it.
+
+01:03.430 --> 01:04.877
+Now write a function.
+
+01:05.144 --> 01:06.585
+Click Visual Basic.
+
+01:06.884 --> 01:09.725
+In the editor, click
+Insert, and then Module.
+
+01:10.052 --> 01:11.326
+A blank page opens.
+
+01:11.760 --> 01:14.132
+This function finds the sale price of a car.
+
+01:14.460 --> 01:18.349
+The first line has the name of the function
+and the two numbers that it needs.
+
+01:18.682 --> 01:20.166
+The second line does the math.
+
+01:20.521 --> 01:21.910
+The last line ends it.
+
+01:22.360 --> 01:25.484
+Go back to your sheet, and use
+it like any other function.
+
+01:25.776 --> 01:30.259
+Type =SalePrice, and choose the
+list price and the down payment.
+
+01:30.564 --> 01:32.892
+The answer is $26,000.
+
+01:33.667 --> 01:37.139
+When you save, choose Excel
+Macro-Enabled Workbook.
+
+01:37.446 --> 01:41.000
+If you save it as a regular
+workbook, Excel takes the code out.
+
+01:41.450 --> 01:44.412
+A form is a window with boxes and buttons.
+
+01:44.663 --> 01:47.800
+In the editor, click
+Insert, and then UserForm.
+
+01:48.270 --> 01:51.990
+Drag labels, text boxes, and
+a button from the Toolbox.
+
+01:52.327 --> 01:53.877
+Give each one a clear name.
+
+01:54.155 --> 01:58.644
+Then double-click the button, and write
+the code that runs when someone clicks it.
+
+01:59.018 --> 02:02.626
+The form reads the boxes, finds
+the payment, and shows it.
+
+02:02.947 --> 02:05.370
+You need Excel for Windows to draw a form.
+
+02:05.820 --> 02:08.471
+To review, turn on the Developer tab.
+
+02:08.818 --> 02:11.181
+Open Visual Basic, and insert a module.
+
+02:11.669 --> 02:14.507
+Write the function, and test
+it with numbers that you know.
+
+02:14.922 --> 02:17.002
+Save it as a macro-enabled workbook.
+
+02:17.490 --> 02:19.700
+Now try it yourself on
+the practice problems.
+

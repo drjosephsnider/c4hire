@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modeling Spreadsheets Video Transcript | C4Hire</title>
+<meta name="description" content="Modeling Spreadsheets Video Transcript: the narration and a description of what is shown on screen.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body class="plain">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="index.html">Courses</a></li><li><a href="course.html">Course map</a></li><li><a href="syllabus.html">Syllabus</a></li><li><a href="outside.html">Consultant for Hire</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="reading">
+<p class="label">Excel tutorial: Modeling Spreadsheets</p>
+<h1>Modeling Spreadsheets Video Transcript</h1>
+<p class="lead">This transcript has the full narration and describes what is shown on screen. The video is 2 minutes and 12 seconds long.</p>
+<p><a href="goal-seek.html#video">Back to the tutorial</a></p>
+<section><h2>Introduction</h2><p><strong>On screen:</strong> The title, &quot;Modeling Spreadsheets with Goal Seek.&quot;</p><p><strong>Narrator:</strong> Modeling spreadsheets with Goal Seek. In this tutorial, you will find the price of a car that fits a monthly payment.</p><p><strong>On screen:</strong> Two boxes appear. Most of the time: change a number, and see the answer. Goal Seek: give the answer, and find the number.</p><p><strong>Narrator:</strong> A model is a spreadsheet that uses formulas to answer a question. Most of the time, you change a number and see what happens to the answer. Goal Seek works the other way. You give it the answer that you want, and it finds the number.</p></section>
+<section><h2>Build the model</h2><p><strong>On screen:</strong> The title is &quot;The model.&quot; A spreadsheet has labels in column A and numbers in column B. List price $30,000. Down payment $4,000. Sale price, empty. Rate per month 0.5%. Number of payments 60. Payment per month, empty. Notes say that 0.5% a month is 6% a year ÷ 12, and that 60 months is 5 years.</p><p><strong>Narrator:</strong> Here is the model. The list price is 30,000 dollars, and the down payment is 4,000 dollars. The percentage rate is 0.5% per month. There are 60 payments, one each month for five years.</p><p><strong>On screen:</strong> The title is &quot;The sale price.&quot; The formula in B3 is =B1-B2, and the answer is $26,000.</p><p><strong>Narrator:</strong> The sale price is the list price minus the down payment. That is 26,000 dollars. Use a formula, so that it changes when the list price changes.</p></section>
+<section><h2>The payment per month</h2><p><strong>On screen:</strong> The title is &quot;The PMT function.&quot; =PMT(rate, payments, price). The rate per month is in B4, the number of payments is in B5, and the sale price is in B3.</p><p><strong>Narrator:</strong> Now find the payment per month with the PMT function. It needs three things. The rate per month, the number of payments, and the sale price.</p><p><strong>On screen:</strong> The title is &quot;The payment per month.&quot; The formula in B6 is =-PMT(B4,B5,B3), and the answer is $502.65.</p><p><strong>Narrator:</strong> Excel shows a payment as a negative number, because the money is going out. Put a minus sign in front of PMT to make it positive. The payment is 502 dollars and 65 cents.</p></section>
+<section><h2>Use Goal Seek</h2><p><strong>On screen:</strong> The title is &quot;Open Goal Seek.&quot; Data, What-If Analysis, Goal Seek. Notes say to click on B6 first, and that you want it to be $400.</p><p><strong>Narrator:</strong> But you can only pay 400 dollars a month. What list price can you afford? Click on the payment. On the Data tab, choose What-If Analysis, and then Goal Seek.</p><p><strong>On screen:</strong> The title is &quot;Three boxes.&quot; The Goal Seek window has Set cell: B6. To value: 400. By changing cell: B1.</p><p><strong>Narrator:</strong> There are three boxes. Set cell is the payment. To value is 400. By changing cell is the list price. Then click OK.</p></section>
+<section><h2>The answer</h2><p><strong>On screen:</strong> The title is &quot;The answer.&quot; The list price is now $24,690, the sale price is $20,690, and the payment per month is $400.00. Notes say that OK keeps it, and that Cancel goes back to $30,000.</p><p><strong>Narrator:</strong> Goal Seek changes the list price until the payment is 400 dollars. The answer is about 24,690 dollars. Click OK to keep it, or click Cancel to go back to the old price.</p><p><strong>On screen:</strong> Three rules. The set cell must have a formula. The changing cell must have a number. Goal Seek changes only one cell at a time.</p><p><strong>Narrator:</strong> Remember three rules. The set cell must have a formula in it. The changing cell must have a number in it, and not a formula. And Goal Seek can only change one cell at a time.</p></section>
+<section><h2>Summary</h2><p><strong>On screen:</strong> Four steps. 1. Build the model with formulas. 2. Find the payment with PMT. 3. Data, What-If Analysis, Goal Seek. 4. Set the payment to the amount you want, by changing the list price.</p><p><strong>Narrator:</strong> To review, build the model with formulas. Find the payment with PMT. Then open Goal Seek, type the payment that you want, and let it change the list price.</p><p><strong>On screen:</strong> The same four steps, with the title &quot;Your turn: practice problems 1 to 4.&quot;</p><p><strong>Narrator:</strong> Now try it yourself on the practice problems.</p></section>
+<p><a class="button" href="goal-seek.html#video">Back to the tutorial</a></p>
+</div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2015 C4Hire. Designed by Joseph A. Snider.</p>
+</footer>
+</body>
+</html>

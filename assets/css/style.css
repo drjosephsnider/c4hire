@@ -171,3 +171,5 @@ a.spot::after{content:"";position:absolute;left:50%;top:50%;width:16px;height:16
 
 /* Long Excel formulas wrap on small screens */
 p,li{overflow-wrap:anywhere}
+
+.vb{overflow-x:auto;max-width:100%;padding:1rem 1.1rem;margin:1rem 0;border:1px solid #c6cede;border-radius:8px;background:#fff;color:#182033;font:600 .9rem/1.65 ui-monospace,Consolas,Menlo,monospace}

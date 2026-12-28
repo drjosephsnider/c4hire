@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modeling Spreadsheets | C4Hire</title>
+<meta name="description" content="An Excel tutorial on modeling a car price with the PMT function and Goal Seek, with a video and four practice problems.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body class="plain">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="index.html">Courses</a></li><li><a href="course.html">Course map</a></li><li><a href="syllabus.html">Syllabus</a></li><li><a href="outside.html">Consultant for Hire</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="lesson">
+<nav class="toc" aria-label="On this page"><ul><li><a href="#introduction">Introduction</a></li><li><a href="#video">Video</a></li><li><a href="#steps">Steps</a></li><li><a href="#practice">Practice</a></li><li><a href="#references">References</a></li></ul></nav>
+<header><p class="label">Excel tutorial: Modeling Spreadsheets</p>
+<h1>What Price Can You Afford?</h1>
+<p class="lead">How to use Goal Seek to find the price of a car from the payment that you want each month.</p>
+<p class="draft">Draft tutorial, not yet reviewed by the instructor.</p></header>
+<div class="prose">
+<section id="introduction"><h2>Introduction</h2>
+<p>A <strong>model</strong> is a spreadsheet that uses formulas to answer a question. Most of the time, you change a number and see what happens to the answer. This is called a what-if analysis.</p><p><strong>Goal Seek</strong> works the other way. You give it the answer that you want, and it finds the number that gets you there.</p><p>Powell et al. (2008) found that errors are common in the spreadsheets that people use at work, and that they can lead to poor decisions. Put a label next to every number, and check your model with an example that you know.</p>
+<p>In this tutorial, you will:</p>
+<ol><li>Build a model for the price of a car</li><li>Find the payment per month with the PMT function</li><li>Use Goal Seek to find the list price for a payment of $400</li></ol></section>
+<section id="video"><h2>Video</h2>
+<p>The video takes a little more than two minutes. You can run it as many times as you need to.</p>
+<div class="video"><video controls preload="metadata" playsinline poster="assets/img/goal-seek-poster.jpg" aria-label="Goal Seek in Microsoft Excel"><source src="assets/video/goal-seek.mp4" type="video/mp4"><track kind="captions" src="assets/video/goal-seek.vtt" srclang="en" label="English"></video></div>
+<p class="note"><a href="assets/video/goal-seek.mp4">Open the video file</a> if the video does not play here.</p>
+<p><a href="goal-seek-transcript.html">Read the transcript</a>, which also describes what is shown on screen.</p></section>
+<section id="steps"><h2>Steps</h2>
+<h3>1. Build the model</h3><p>Type the labels in column A, and the numbers and formulas in column B.</p><div class="scroll" tabindex="0" role="region" aria-label="The car price model"><table><thead><tr><th scope="col">Cell</th><th scope="col">Label</th><th scope="col">What to type</th><th scope="col">What you see</th></tr></thead><tbody><tr><th scope="row">B1</th><td>List price</td><td>30000</td><td>$30,000</td></tr><tr><th scope="row">B2</th><td>Down payment</td><td>4000</td><td>$4,000</td></tr><tr><th scope="row">B3</th><td>Sale price</td><td>=B1-B2</td><td>$26,000</td></tr><tr><th scope="row">B4</th><td>Percentage rate per month</td><td>0.5%</td><td>0.5%</td></tr><tr><th scope="row">B5</th><td>Number of payments</td><td>60</td><td>60</td></tr><tr><th scope="row">B6</th><td>Payment per month</td><td>=-PMT(B4,B5,B3)</td><td>$502.65</td></tr></tbody></table></div><p>The sale price is the list price minus the down payment. The rate is for one month, so 6% a year is 6% &divide; 12, or 0.5%. The payments are also by the month, so 5 years is 60.</p><p><strong>PMT</strong> needs the rate, the number of payments, and the sale price, in that order. Excel shows a payment as a negative number, because the money is going out. The minus sign in front of PMT makes it positive.</p><h3>2. Use Goal Seek</h3><ol><li>Click on B6, the payment per month.</li><li>On the <strong>Data</strong> tab, choose <strong>What-If Analysis</strong>, and then <strong>Goal Seek</strong>.</li><li>In <strong>Set cell</strong>, make sure that it says B6.</li><li>In <strong>To value</strong>, type 400.</li><li>In <strong>By changing cell</strong>, click on B1, the list price.</li><li>Click <strong>OK</strong>.</li></ol><p>The list price changes to about $24,690, and the sale price is about $20,690. Click <strong>OK</strong> to keep the answer, or <strong>Cancel</strong> to go back to $30,000.</p><h3>3. Remember the rules</h3><ul><li>The set cell must have a formula in it.</li><li>The changing cell must have a number in it, and not a formula.</li><li>Goal Seek can only change one cell at a time. To change more than one, use the Solver add-in.</li><li>Goal Seek stops when it is very close, so the answer may be off by a few cents.</li><li>This model does not have sales tax, title, or other fees in it.</li></ul></section>
+<section id="practice"><h2>Practice</h2>
+<div class="problem"><h3>Practice problem 1</h3>
+<p>Build the model with these numbers. The list price is $21,000, the down payment is $3,000, the rate is 0.45% per month, and there are 48 payments.</p>
+<ol><li>What is the sale price?</li><li>What is the payment per month?</li><li>How much will you pay in all 48 payments? How much of that is interest?</li></ol><details><summary>Check your results</summary><div class="scroll" tabindex="0" role="region" aria-label="Answers"><table class="xy fit"><thead><tr><th scope="col">Label</th><th scope="col">Formula</th><th scope="col">Answer</th></tr></thead><tbody><tr><th scope="row">Sale price</th><td>=B1-B2</td><td>$18,000</td></tr><tr><th scope="row">Payment per month</th><td>=-PMT(B4,B5,B3)</td><td>$417.80</td></tr><tr><th scope="row">All of the payments</th><td>=B6*B5</td><td>$20,054.24</td></tr><tr><th scope="row">Interest</th><td>=B6*B5-B3</td><td>$2,054.24</td></tr></tbody></table></div></details></div>
+<div class="problem"><h3>Practice problem 2</h3>
+<p>Go back to the numbers in the video. Now you can only pay $350 a month.</p>
+<ol><li>Which cell is the set cell, and which cell changes?</li><li>What is the highest list price that you can afford?</li><li>What is the sale price?</li></ol><details><summary>Check your results</summary><p>The set cell is B6, the value is 350, and the changing cell is B1. The list price is about $22,104. The sale price is about $18,104.</p></details></div>
+<div class="problem"><h3>Practice problem 3</h3>
+<p>The car that you want has a list price of $30,000. You still want to pay $400 a month for 60 months, at 0.5% per month.</p>
+<ol><li>This time, which cell should change?</li><li>How much do you need for the down payment?</li></ol><details><summary>Check your results</summary><p>Put 30000 back in B1. Change B2, the down payment. You need about $9,310.</p></details></div>
+<div class="problem"><h3>Practice problem 4</h3>
+<p>You have $4,000 for the down payment on the same $30,000 car, and you want to pay $400 a month. You can take longer to pay.</p>
+<ol><li>Use Goal Seek to change the number of payments. What do you get?</li><li>You cannot make part of a payment. What number should you use, and what is the payment then?</li><li>How much more will you pay in all than you would with 60 payments?</li><li>What happens if you try to pay $125 a month? Why?</li></ol><details><summary>Check your results</summary><p>Put 4000 back in B2, and change B5. Goal Seek finds about 78.8 payments. Use 79. The payment is $399.19.</p><p>With 60 payments, you pay $30,159.17 in all. With 79 payments, you pay $31,536.29. That is about $1,377 more.</p><p>Goal Seek cannot find an answer. The interest for the first month is 0.5% of $26,000, or $130. If you only pay $125, you will never pay for the car.</p></details></div>
+
+<p>If Goal Seek says that your cell must contain a formula, you clicked on the wrong set cell. If your payment is much too high, check that the rate is for one month and not for a year.</p>
+<h3>More help</h3>
+<ul><li>Microsoft: <a href="https://support.microsoft.com/en-us/office/use-goal-seek-to-find-the-result-you-want-by-adjusting-an-input-value-320cb99e-f4a4-417f-b1c3-4f369d6e66c7">Use Goal Seek</a></li><li>Microsoft: <a href="https://support.microsoft.com/en-us/office/pmt-function-0214da64-9a63-4996-bc20-214433fa6441">PMT function</a></li></ul>
+<p><a class="button" href="course.html">Back to the course map</a></p></section>
+<section id="references" class="refs"><h2>References</h2>
+<p style="padding:0;text-indent:0">The video and practice problems are original material. The data was made up for this tutorial. The video narration uses a computer-generated voice.</p>
+<p>Powell, S. G., Baker, K. R., &amp; Lawson, B. (2008). A critical review of the literature on spreadsheet errors. <em>Decision Support Systems, 46</em>(1), 128&ndash;138. <a href="https://doi.org/10.1016/j.dss.2008.06.001">https://doi.org/10.1016/j.dss.2008.06.001</a></p><p>Microsoft. (n.d.). <em>Use Goal Seek to find the result you want by adjusting an input value</em>. Microsoft Support. <a href="https://support.microsoft.com/en-us/office/use-goal-seek-to-find-the-result-you-want-by-adjusting-an-input-value-320cb99e-f4a4-417f-b1c3-4f369d6e66c7">https://support.microsoft.com/en-us/office/use-goal-seek-to-find-the-result-you-want-by-adjusting-an-input-value-320cb99e-f4a4-417f-b1c3-4f369d6e66c7</a></p><p>Microsoft. (n.d.). <em>PMT function</em>. Microsoft Support. <a href="https://support.microsoft.com/en-us/office/pmt-function-0214da64-9a63-4996-bc20-214433fa6441">https://support.microsoft.com/en-us/office/pmt-function-0214da64-9a63-4996-bc20-214433fa6441</a></p></section>
+</div></div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2015 C4Hire. Designed by Joseph A. Snider.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Working with Formulas | C4Hire</title>
+<meta name="description" content="An Excel tutorial on the statistical functions, with a video and four practice problems.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body class="plain">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="index.html">Courses</a></li><li><a href="course.html">Course map</a></li><li><a href="syllabus.html">Syllabus</a></li><li><a href="outside.html">Consultant for Hire</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="lesson">
+<nav class="toc" aria-label="On this page"><ul><li><a href="#introduction">Introduction</a></li><li><a href="#video">Video</a></li><li><a href="#steps">Steps</a></li><li><a href="#practice">Practice</a></li><li><a href="#references">References</a></li></ul></nav>
+<header><p class="label">Excel tutorial: Working with Formulas</p>
+<h1>Let Excel Do the Math</h1>
+<p class="lead">How to use the statistical functions in Microsoft Excel.</p>
+<p class="draft">Draft tutorial, not yet reviewed by the instructor.</p></header>
+<div class="prose">
+<section id="introduction"><h2>Introduction</h2>
+<p>A <strong>formula</strong> is something that you type in a cell to get an answer. It always starts with an equal sign. A <strong>function</strong> is a formula that Excel already knows. Excel has hundreds of them. This tutorial is only about the statistical ones, because those are the ones that you need for this course.</p><p>Excel will give you an answer even when you choose the wrong function or the wrong range. Most of the functions work well, but researchers have found problems with a few of the statistical procedures (M&eacute;lard, 2014). Always ask if the answer makes sense.</p>
+<p>In this tutorial, you will:</p>
+<ol><li>Name the parts of a function</li><li>Find a function in the Statistical category</li><li>Describe a column of numbers</li><li>Count and average only the rows that you want</li><li>Compare two columns</li></ol></section>
+<section id="video"><h2>Video</h2>
+<p>The video takes about two minutes. You can run it as many times as you need to.</p>
+<div class="video"><video controls preload="metadata" playsinline poster="assets/img/statistical-functions-poster.jpg" aria-label="Statistical Functions in Microsoft Excel"><source src="assets/video/statistical-functions.mp4" type="video/mp4"><track kind="captions" src="assets/video/statistical-functions.vtt" srclang="en" label="English"></video></div>
+<p class="note"><a href="assets/video/statistical-functions.mp4">Open the video file</a> if the video does not play here.</p>
+<p><a href="statistical-functions-transcript.html">Read the transcript</a>, which also describes what is shown on screen.</p></section>
+<section id="steps"><h2>Steps</h2>
+<h3>1. Know the parts</h3><p>In <strong>=AVERAGE(B2:B11)</strong>, the equal sign starts the formula. AVERAGE is the name of the function. B2:B11 is the range, from the first cell to the last cell. If a function needs more than one thing, put a comma between them.</p><h3>2. Find a function</h3><ol><li>Click on the cell where you want the answer.</li><li>On the <strong>Formulas</strong> tab, click <strong>Insert Function</strong>.</li><li>Choose the <strong>Statistical</strong> category.</li><li>Click on a name, and read what it does. Click <strong>OK</strong>.</li><li>Choose the range, and click <strong>OK</strong> again.</li></ol><h3>3. Choose the right one</h3><p>The examples use the coffee shop in the video. The high temperature for 10 days is in A2:A11, and the number of cold drinks is in B2:B11.</p><div class="scroll" tabindex="0" role="region" aria-label="Statistical functions"><table><thead><tr><th scope="col">Function</th><th scope="col">What it does</th><th scope="col">Example</th><th scope="col">Answer</th></tr></thead><tbody><tr><th scope="row">COUNT</th><td>How many cells have a number</td><td>=COUNT(B2:B11)</td><td>10</td></tr><tr><th scope="row">COUNTA</th><td>How many cells are not empty</td><td>=COUNTA(B1:B11)</td><td>11</td></tr><tr><th scope="row">COUNTIF</th><td>How many cells fit a rule</td><td>=COUNTIF(A2:A11,"&gt;=80")</td><td>4</td></tr><tr><th scope="row">AVERAGE</th><td>The mean</td><td>=AVERAGE(B2:B11)</td><td>37</td></tr><tr><th scope="row">AVERAGEIF</th><td>The mean of the rows that fit a rule</td><td>=AVERAGEIF(A2:A11,"&gt;=80",B2:B11)</td><td>48</td></tr><tr><th scope="row">MEDIAN</th><td>The middle</td><td>=MEDIAN(B2:B11)</td><td>36.5</td></tr><tr><th scope="row">MODE.SNGL</th><td>The one that repeats the most</td><td>=MODE.SNGL(A2:A11)</td><td>88</td></tr><tr><th scope="row">MIN</th><td>The lowest</td><td>=MIN(B2:B11)</td><td>22</td></tr><tr><th scope="row">MAX</th><td>The highest</td><td>=MAX(B2:B11)</td><td>54</td></tr><tr><th scope="row">QUARTILE.EXC</th><td>A quartile: 1, 2, or 3</td><td>=QUARTILE.EXC(B2:B11,1)</td><td>27.25</td></tr><tr><th scope="row">STDEV.S</th><td>The standard deviation of a sample</td><td>=STDEV.S(B2:B11)</td><td>10.9</td></tr><tr><th scope="row">VAR.S</th><td>The variance of a sample</td><td>=VAR.S(B2:B11)</td><td>119.8</td></tr><tr><th scope="row">CORREL</th><td>How closely two columns move together</td><td>=CORREL(A2:A11,B2:B11)</td><td>0.99</td></tr><tr><th scope="row">FORECAST.LINEAR</th><td>A prediction from a straight line</td><td>=FORECAST.LINEAR(78,B2:B11,A2:A11)</td><td>40.3</td></tr></tbody></table></div><p>Some lessons use others, such as <strong>NORM.DIST</strong> in <a href="normal-distribution.html">Lesson 11</a>. They work the same way.</p></section>
+<section id="practice"><h2>Practice</h2>
+<div class="problem"><h3>Practice problem 1</h3>
+<p>Which function would you use? Do this one without Excel.</p>
+<ol><li>The middle price of 40 houses</li><li>The number of people in a list of names</li><li>The mean sale for the East region only</li><li>How spread out the weights of 25 boxes are, when the 25 are a sample</li><li>If people with more training make fewer mistakes</li></ol><details><summary>Check your results</summary><ol><li>MEDIAN</li><li>COUNTA. The names are words, so COUNT would give you 0.</li><li>AVERAGEIF</li><li>STDEV.S</li><li>CORREL. If they do, the answer will be negative.</li></ol></details></div>
+<div class="problem"><h3>Practice problem 2</h3>
+<p>These are the minutes that 12 customers waited in line.</p>
+<div class="row"><table class="xy"><thead><tr><th scope="col">Customer</th><th scope="col">Minutes</th></tr></thead><tbody><tr><td>1</td><td>4</td></tr><tr><td>2</td><td>7</td></tr><tr><td>3</td><td>5</td></tr><tr><td>4</td><td>9</td></tr><tr><td>5</td><td>6</td></tr><tr><td>6</td><td>7</td></tr><tr><td>7</td><td>12</td></tr><tr><td>8</td><td>5</td></tr><tr><td>9</td><td>7</td></tr><tr><td>10</td><td>8</td></tr><tr><td>11</td><td>10</td></tr><tr><td>12</td><td>4</td></tr></tbody></table>
+<ul><li>Find the count, the mean, the median, and the mode</li><li>Find the lowest and the highest</li><li>Find the first and third quartiles</li><li>Find the standard deviation</li></ul></div>
+<details><summary>Check your results</summary><div class="scroll" tabindex="0" role="region" aria-label="Answers"><table class="xy fit"><thead><tr><th scope="col">Label</th><th scope="col">Formula</th><th scope="col">Answer</th></tr></thead><tbody><tr><th scope="row">Count</th><td>=COUNT(B2:B13)</td><td>12</td></tr><tr><th scope="row">Mean</th><td>=AVERAGE(B2:B13)</td><td>7</td></tr><tr><th scope="row">Median</th><td>=MEDIAN(B2:B13)</td><td>7</td></tr><tr><th scope="row">Mode</th><td>=MODE.SNGL(B2:B13)</td><td>7</td></tr><tr><th scope="row">Lowest</th><td>=MIN(B2:B13)</td><td>4</td></tr><tr><th scope="row">Highest</th><td>=MAX(B2:B13)</td><td>12</td></tr><tr><th scope="row">First quartile</th><td>=QUARTILE.EXC(B2:B13,1)</td><td>5</td></tr><tr><th scope="row">Third quartile</th><td>=QUARTILE.EXC(B2:B13,3)</td><td>8.75</td></tr><tr><th scope="row">Standard deviation</th><td>=STDEV.S(B2:B13)</td><td>2.4</td></tr></tbody></table></div></details></div><div class="problem"><h3>Practice problem 3</h3>
+<p>A store wrote down its sales for one week. The computer was down on Thursday, so that cell is empty.</p>
+<div class="row"><table class="xy"><thead><tr><th scope="col">Day</th><th scope="col">Type</th><th scope="col">Sales</th></tr></thead><tbody><tr><td>Mon</td><td>Weekday</td><td>310</td></tr><tr><td>Tue</td><td>Weekday</td><td>290</td></tr><tr><td>Wed</td><td>Weekday</td><td>335</td></tr><tr><td>Thu</td><td>Weekday</td><td></td></tr><tr><td>Fri</td><td>Weekday</td><td>405</td></tr><tr><td>Sat</td><td>Weekend</td><td>520</td></tr><tr><td>Sun</td><td>Weekend</td><td>480</td></tr></tbody></table>
+<ul><li>How many days have sales? How many days are in the list?</li><li>Find the mean sales for the week</li><li>Find the mean for the weekdays, and for the weekend</li><li>How many days had sales of 400 or more?</li><li>Type a 0 for Thursday. What happens to the mean? Which one is right?</li></ul></div>
+<details><summary>Check your results</summary><div class="scroll" tabindex="0" role="region" aria-label="Answers"><table class="xy fit"><thead><tr><th scope="col">Label</th><th scope="col">Formula</th><th scope="col">Answer</th></tr></thead><tbody><tr><th scope="row">Days with sales</th><td>=COUNT(C2:C8)</td><td>6</td></tr><tr><th scope="row">Days in the list</th><td>=COUNTA(A2:A8)</td><td>7</td></tr><tr><th scope="row">Mean</th><td>=AVERAGE(C2:C8)</td><td>390</td></tr><tr><th scope="row">Weekday mean</th><td>=AVERAGEIF(B2:B8,"Weekday",C2:C8)</td><td>335</td></tr><tr><th scope="row">Weekend mean</th><td>=AVERAGEIF(B2:B8,"Weekend",C2:C8)</td><td>500</td></tr><tr><th scope="row">400 or more</th><td>=COUNTIF(C2:C8,"&gt;=400")</td><td>3</td></tr></tbody></table></div><p>With a 0, the mean falls to 334. The empty cell is right. The store does not know what it sold on Thursday, and that is not the same as selling nothing.</p></details></div><div class="problem"><h3>Practice problem 4</h3>
+<p>Use the coffee shop in the video.</p>
+<div class="row"><table class="xy"><thead><tr><th scope="col">High</th><th scope="col">Drinks</th></tr></thead><tbody><tr><td>60</td><td>22</td></tr><tr><td>64</td><td>25</td></tr><tr><td>68</td><td>30</td></tr><tr><td>70</td><td>28</td></tr><tr><td>72</td><td>35</td></tr><tr><td>76</td><td>38</td></tr><tr><td>80</td><td>41</td></tr><tr><td>84</td><td>47</td></tr><tr><td>88</td><td>50</td></tr><tr><td>88</td><td>54</td></tr></tbody></table>
+<ul><li>Find the correlation</li><li>Predict how many cold drinks the shop will sell if the high is 78</li><li>Predict for a high of 40. Does the answer make sense?</li></ul></div>
+<details><summary>Check your results</summary><div class="scroll" tabindex="0" role="region" aria-label="Answers"><table class="xy fit"><thead><tr><th scope="col">Label</th><th scope="col">Formula</th><th scope="col">Answer</th></tr></thead><tbody><tr><th scope="row">Correlation</th><td>=CORREL(A2:A11,B2:B11)</td><td>0.99</td></tr><tr><th scope="row">High of 78</th><td>=FORECAST.LINEAR(78,B2:B11,A2:A11)</td><td>40.3, so about 40</td></tr><tr><th scope="row">High of 40</th><td>=FORECAST.LINEAR(40,B2:B11,A2:A11)</td><td>&minus;1.4</td></tr></tbody></table></div><p>The shop cannot sell less than zero drinks. The lowest high in the data is 60, so do not use it to predict a day that is 40. <a href="simple-linear-regression.html">Lesson 14</a> explains how the line is made.</p></details></div>
+<p>If you see #NAME?, check the spelling of the function. If you see #DIV/0!, there are no numbers in the range. If a count is too low, some of your numbers may have been typed as text.</p>
+<h3>More help</h3>
+<ul><li>Microsoft: <a href="https://support.microsoft.com/en-us/office/statistical-functions-reference-624dac86-a375-4435-bc25-76d659719ffd">Statistical functions (reference)</a>, a list of all of them</li></ul>
+<p><a class="button" href="course.html">Back to the course map</a></p></section>
+<section id="references" class="refs"><h2>References</h2>
+<p style="padding:0;text-indent:0">The video and practice problems are original material. The data was made up for this tutorial. The video narration uses a computer-generated voice.</p>
+<p>M&eacute;lard, G. (2014). On the accuracy of statistical procedures in Microsoft Excel 2010. <em>Computational Statistics, 29</em>, 1095&ndash;1128. <a href="https://doi.org/10.1007/s00180-014-0482-5">https://doi.org/10.1007/s00180-014-0482-5</a></p><p>Microsoft. (n.d.). <em>Statistical functions (reference)</em>. Microsoft Support. <a href="https://support.microsoft.com/en-us/office/statistical-functions-reference-624dac86-a375-4435-bc25-76d659719ffd">https://support.microsoft.com/en-us/office/statistical-functions-reference-624dac86-a375-4435-bc25-76d659719ffd</a></p></section>
+</div></div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2015 C4Hire. Designed by Joseph A. Snider.</p>
+</footer>
+</body>
+</html>
