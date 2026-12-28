@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Improving Processes: Control Charting Video Transcript | C4Hire</title>
+<meta name="description" content="Improving Processes: Control Charting Video Transcript: the narration and a description of what is shown on screen.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body class="plain">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="index.html">Courses</a></li><li><a href="course.html">Course map</a></li><li><a href="syllabus.html">Syllabus</a></li><li><a href="outside.html">Consultant for Hire</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="reading">
+<p class="label">Lesson 15: Improving Processes: Control Charting</p>
+<h1>Improving Processes: Control Charting Video Transcript</h1>
+<p class="lead">This transcript has the full narration and describes what is shown on screen. The video is 2 minutes and 12 seconds long.</p>
+<p><a href="control-charting.html#process">Back to the lesson</a></p>
+<section><h2>Introduction</h2><p><strong>On screen:</strong> The title, &quot;Lesson 15: Improving Processes: Control Charting.&quot;</p><p><strong>Narrator:</strong> Improving processes with control charts. In this lesson, you will decide if something changed, or if it is only the normal ups and downs. You will use Microsoft Excel to make the chart.</p><p><strong>On screen:</strong> Two boxes appear. Common cause: the normal ups and downs. Special cause: something different happened.</p><p><strong>Narrator:</strong> Every process goes up and down. Common cause means the normal ups and downs that happen all of the time. Special cause means that something different happened, and you should find out what it was.</p></section>
+<section><h2>Example: loading a truck</h2><p><strong>On screen:</strong> The title is &quot;Minutes to load a truck.&quot; A spreadsheet has 10 days in column A and the minutes in column B: 42, 45, 41, 44, 40, 43, 46, 42, 44, and 43. Notes say one number for each day, and keep the days in order.</p><p><strong>Narrator:</strong> Here is an example. A warehouse writes down how many minutes it takes to load a truck each day. This is the data for 10 days.</p><p><strong>On screen:</strong> The title is &quot;How far is too far?&quot; A line chart of the 10 days goes up and down around a green line at 43. Mean: 43 minutes. Lowest: 40. Highest: 46.</p><p><strong>Narrator:</strong> The mean is 43 minutes. Some days are more, and some days are less. How far from 43 does a day have to be before you should worry about it?</p></section>
+<section><h2>The moving range</h2><p><strong>On screen:</strong> The title is &quot;The moving range.&quot; The formula in C3 is =ABS(B3-B2). 45 − 42 = 3. Notes say to fill down to C11, and that the first day does not have one.</p><p><strong>Narrator:</strong> First, find how much the time changes from one day to the next. This is called the moving range. In cell C3, use the ABS function, and subtract the day before. Then fill down.</p><p><strong>On screen:</strong> The title is &quot;The mean of the moving ranges.&quot; The moving ranges are 3, 4, 3, 4, 3, 3, 4, 2, and 1. The formula is =AVERAGE(C3:C11), and the answer is 3 minutes.</p><p><strong>Narrator:</strong> The mean of the moving ranges is 3. So on most days, the time changes by about 3 minutes.</p></section>
+<section><h2>The control limits</h2><p><strong>On screen:</strong> The title is &quot;How far to go.&quot; 2.66 (always the same) × 3 (mean moving range) = about 8. A note says to use 2.66 when you have one number for each day.</p><p><strong>Narrator:</strong> Now find the control limits. Multiply the mean of the moving ranges by 2.66. The number 2.66 is always the same for this kind of chart. 2.66 times 3 is about 8.</p><p><strong>On screen:</strong> The title is &quot;The control limits.&quot; 43 + 8 = 51. 43 − 8 = 35. Upper limit: 51 minutes. Lower limit: 35 minutes.</p><p><strong>Narrator:</strong> Add 8 to the mean for the upper limit, which is 51. Subtract 8 from the mean for the lower limit, which is 35.</p></section>
+<section><h2>Read the chart</h2><p><strong>On screen:</strong> The title is &quot;All 10 days are inside.&quot; The line chart now has the mean at 43 and dashed red lines at 51 and 35. Every point is between them. Common cause: the ups and downs are normal.</p><p><strong>Narrator:</strong> Put the time, the mean, and the two limits in columns next to each other. Select them, and insert a line chart. All 10 days are between the limits, so this is common cause. Do not blame anyone for one slow day.</p><p><strong>On screen:</strong> The title is &quot;Day 11: 54 minutes.&quot; A large red point is above the upper limit. Notes say special cause, and find out what happened.</p><p><strong>Narrator:</strong> On day 11, it takes 54 minutes. That is above the upper limit. It is a special cause, so find out what happened that day.</p><p><strong>On screen:</strong> The title is &quot;8 in a row on one side.&quot; A different line chart has its last 8 points marked. All 8 are below the mean, but above the lower limit. The process may have changed.</p><p><strong>Narrator:</strong> Also look for 8 days in a row on the same side of the mean. That can mean that the process has changed, even if every day is between the limits.</p></section>
+<section><h2>Summary</h2><p><strong>On screen:</strong> Four steps. 1. Put the data in order by time. 2. Find the mean and the moving ranges. 3. Limits: the mean, plus and minus 2.66 times the mean moving range. 4. Make a line chart. Look for a point outside, or 8 in a row.</p><p><strong>Narrator:</strong> To review, put the data in order by time. Find the mean and the moving ranges. Use 2.66 to find the limits. Then make a line chart, and look for a point outside of the limits, or 8 in a row on one side.</p><p><strong>On screen:</strong> The same four steps, with the title &quot;Your turn: practice problems 1 to 4.&quot;</p><p><strong>Narrator:</strong> Now try it yourself on the practice problems.</p></section>
+<p><a class="button" href="control-charting.html#process">Back to the lesson</a></p>
+</div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2015 C4Hire. Designed by Joseph A. Snider.</p>
+</footer>
+</body>
+</html>

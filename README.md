@@ -1,6 +1,6 @@
 # C4Hire: Business Statistics
 
-A Business Statistics course site by Joseph A. Snider. Lessons 1 through 7 and 14 are complete. Lessons 8 through 13 are drafts. The other lessons are under construction.
+A Business Statistics course site by Joseph A. Snider. Lessons 1 through 14 are complete. Lessons 15, 16, and 17 are drafts. The Excel tutorials are under construction.
 
 It is plain HTML, CSS and a small JavaScript file. There is nothing to install or build. Open `index.html` to view it on your own computer.
 
@@ -9,6 +9,9 @@ It is plain HTML, CSS and a small JavaScript file. There is nothing to install o
 - `index.html`: course list
 - `course.html`: course map with the 17 lessons
 - `simple-linear-regression.html`: Lesson 14 WebQuest
+- `control-charting.html`: Lesson 15 WebQuest (draft)
+- `interpretation.html`: Lesson 16 WebQuest (draft)
+- `reporting.html`: Lesson 17 WebQuest (draft)
 - `databases.html`: Lesson 1 WebQuest
 - `surveys.html`: Lesson 2 WebQuest
 - `type-of-data.html`: Lesson 3 WebQuest
@@ -16,25 +19,26 @@ It is plain HTML, CSS and a small JavaScript file. There is nothing to install o
 - `chart-for-variability.html`: Lesson 5 WebQuest
 - `combinations-and-permutations.html`: Lesson 6 WebQuest
 - `basic-statistics.html`: Lesson 7 WebQuest
-- `probability.html`: Lesson 8 WebQuest (draft)
-- `conditional-probability.html`: Lesson 9 WebQuest (draft)
-- `area-under-a-curve.html`: Lesson 10 WebQuest (draft)
-- `normal-distribution.html`: Lesson 11 WebQuest (draft)
-- `sampling-techniques.html`: Lesson 12 WebQuest (draft)
-- `testing-a-hypothesis.html`: Lesson 13 WebQuest (draft)
-- `databases-transcript.html`, `surveys-transcript.html`, `types-of-data-transcript.html`, `charts-for-central-tendency-transcript.html`, `charts-for-variability-transcript.html`, `combinations-and-permutations-transcript.html`, `basic-statistics-transcript.html`, `probability-transcript.html`, `conditional-probability-transcript.html`, `area-under-a-curve-transcript.html`, `normal-distribution-transcript.html`, `sampling-techniques-transcript.html`, `testing-a-hypothesis-transcript.html`, `simple-linear-regression-transcript.html`: video transcripts with descriptions of the screen
+- `probability.html`: Lesson 8 WebQuest
+- `conditional-probability.html`: Lesson 9 WebQuest
+- `area-under-a-curve.html`: Lesson 10 WebQuest
+- `normal-distribution.html`: Lesson 11 WebQuest
+- `sampling-techniques.html`: Lesson 12 WebQuest
+- `testing-a-hypothesis.html`: Lesson 13 WebQuest
+- `databases-transcript.html`, `surveys-transcript.html`, `types-of-data-transcript.html`, `charts-for-central-tendency-transcript.html`, `charts-for-variability-transcript.html`, `combinations-and-permutations-transcript.html`, `basic-statistics-transcript.html`, `probability-transcript.html`, `conditional-probability-transcript.html`, `area-under-a-curve-transcript.html`, `normal-distribution-transcript.html`, `sampling-techniques-transcript.html`, `testing-a-hypothesis-transcript.html`, `control-charting-transcript.html`, `interpretation-transcript.html`, `reporting-transcript.html`, `simple-linear-regression-transcript.html`: video transcripts with descriptions of the screen
 - `syllabus.html`: syllabus
 - `outside.html`: start of Consultant for Hire
-- `stats-guru.html`: questions and answers for Lessons 1 through 14
-- `assignments-1.html`, `assignments-2.html`, `assignments-3.html`, `assignments-4.html`, `assignments-5.html`, `assignments-6.html`, `assignments-7.html`, `assignments-8.html`, `assignments-9.html`, `assignments-10.html`, `assignments-11.html`, `assignments-12.html`, `assignments-13.html`, `assignments.html`: client assignments for Lessons 1 through 14
+- `stats-guru.html`: questions and answers for Lessons 1 through 17
+- `assignments-1.html`, `assignments-2.html`, `assignments-3.html`, `assignments-4.html`, `assignments-5.html`, `assignments-6.html`, `assignments-7.html`, `assignments-8.html`, `assignments-9.html`, `assignments-10.html`, `assignments-11.html`, `assignments-12.html`, `assignments-13.html`, `assignments.html`, `assignments-15.html`, `assignments-16.html`, `assignments-17.html`: client assignments for Lessons 1 through 17
 - `maria.html`, `gerald.html`: government and medical jobs for Lessons 3 and 14. Gerald also has the medical job for Lesson 1. Maria has the government job for Lesson 2, and Alyis has the medical job. Maria also has the trucking job for Lesson 5
 - `mr-cho.html`: medical jobs for Lessons 5 and 6
 - `juan.html`, `alyis-wade.html`: jobs for Lessons 4 and 7 (travel, government, and medical). Juan also has the banking job for Lesson 1 and the government job for Lesson 6
 - Lesson 8 jobs: `maria.html` (construction) and `alyis-wade.html` (medical). Lesson 9 jobs: `juan.html` (lending) and `gerald.html` (medical). Lesson 10 jobs: `maria.html` (manufacturing) and `mr-cho.html` (medical)
 - Lesson 11 jobs: `juan.html` (retail) and `alyis-wade.html` (medical). Lesson 12 jobs: `maria.html` (accounting) and `mr-cho.html` (medical). Lesson 13 jobs: `juan.html` (energy) and `gerald.html` (medical)
+- Lesson 15 jobs: `juan.html` (government) and `alyis-wade.html` (medical). Lesson 16 jobs: `maria.html` (education) and `gerald.html` (medical). Lesson 17 jobs: `juan.html` (tourism) and `mr-cho.html` (medical)
 - `assets/css/style.css`: all of the styling
 - `assets/js/site.js`: picture labels and phone directory sorting
-- `assets/video`: videos for Lessons 1 through 14 and their captions
+- `assets/video`: videos for Lessons 1 through 17 and their captions
 - `assets/img`, `assets/data`, `assets/fonts`: pictures, spreadsheets and fonts
 
 ## Put it on GitHub Pages
@@ -117,6 +121,21 @@ Use lowercase file names. GitHub treats `Page.html` and `page.html` as different
 
 - `assets/data/kentucky-home-electricity.xlsx`: 304 houses from the [2020 Residential Energy Consumption Survey](https://www.eia.gov/consumption/residential/data/2020/index.php?view=microdata), U.S. Energy Information Administration. Practice data only.
 - `assets/data/repeat-blood-pressure.xlsx`: 400 adults from [NHANES 2017-2018](https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017), Centers for Disease Control and Prevention. Practice data only.
+
+## Lesson 15 data
+
+- `assets/data/missed-trash-pickups.xlsx`: 49 weekly counts from [Metro 311 service requests 2026](https://louisville-metro-opendata-lojic.hub.arcgis.com/datasets/8b181a19081441cea3403c7f19816751_0), Louisville Metro Government
+- `assets/data/handwashing-1846-to-1848.xlsx`: 36 months of births and deaths at the Vienna General Hospital, first published by Semmelweis (1861), from [this table](https://en.wikipedia.org/wiki/Historical_mortality_rates_of_puerperal_fever)
+
+## Lesson 16 data
+
+- `assets/data/college-admissions-1973.xlsx`: 4,526 applicants, made from the counts in [UCBAdmissions](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/UCBAdmissions.html) ([Bickel et al., 1975](https://doi.org/10.1126/science.187.4175.398))
+- `assets/data/aspirin-study.xlsx`: results of the [Physicians' Health Study](https://doi.org/10.1056/NEJM198907203210301) (1989)
+
+## Lesson 17 data
+
+- `assets/data/mammoth-cave-visits.xlsx`: 132 months from [Visitor Use Statistics](https://irma.nps.gov/Stats/), National Park Service
+- `assets/data/kentucky-flu-covid-rsv.xlsx`: 110 weeks from [Weekly Hospital Respiratory Data](https://data.cdc.gov/d/ua7e-t2fy), Centers for Disease Control and Prevention
 
 ## Rights
 

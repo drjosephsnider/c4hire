@@ -1,0 +1,157 @@
+WEBVTT
+
+00:00.000 --> 00:01.215
+Interpretation.
+
+00:02.348 --> 00:06.821
+In this lesson, you will explain what a
+result means, and what it does not mean.
+
+00:07.150 --> 00:10.079
+You will use Microsoft
+Excel to check the numbers.
+
+00:10.224 --> 00:13.848
+Excel gives you the answer, but it
+does not tell you what it means.
+
+00:14.174 --> 00:15.721
+Always ask two things.
+
+00:15.921 --> 00:16.740
+How big is it?
+
+00:17.005 --> 00:18.640
+And how sure are you?
+
+00:19.090 --> 00:20.410
+Here is an example.
+
+00:20.897 --> 00:23.502
+A store has an old web page and a new one.
+
+00:23.924 --> 00:29.590
+Each visitor was shown one of them at random.
+10,000 people saw each page. 200 people
+
+00:29.590 --> 00:34.856
+bought something from the old page, and
+250 bought something from the new page.
+
+00:34.966 --> 00:39.810
+That is 2% for the old page,
+and 2.5% for the new page.
+
+00:40.260 --> 00:41.921
+How big is the difference?
+
+00:42.243 --> 00:45.308
+Someone could say that sales went up by 25%.
+
+00:45.542 --> 00:49.783
+That is true, because 50
+more sales is 25% of 200.
+
+00:49.966 --> 00:51.614
+This is the relative difference.
+
+00:51.989 --> 00:55.640
+Someone else could say that sales went
+up by half of one percentage point.
+
+00:55.848 --> 00:57.023
+That is also true.
+
+00:57.226 --> 00:58.926
+This is the absolute difference.
+
+00:59.120 --> 01:02.070
+It means 1 more sale for every 200 visitors.
+
+01:02.353 --> 01:05.100
+Report both of them, so nobody is misled.
+
+01:05.550 --> 01:06.967
+How sure are you?
+
+01:07.419 --> 01:10.575
+Find the 95% confidence
+interval for the difference.
+
+01:11.049 --> 01:13.931
+First, find the standard
+error with the SQRT function.
+
+01:14.508 --> 01:18.443
+Then go 2 standard errors below
+the difference, and 2 above it.
+
+01:18.936 --> 01:23.249
+The interval is from about
+0.1 to 0.9 percentage points.
+
+01:23.923 --> 01:28.025
+Zero is not in it, so there is good
+evidence that the new page is better.
+
+01:28.377 --> 01:31.550
+But it could be a lot better,
+or only a little better.
+
+01:32.000 --> 01:34.441
+Be careful with charts.
+
+01:34.406 --> 01:38.035
+On this one, the axis starts at 1.9%.
+
+01:38.334 --> 01:41.639
+The new page looks 6 times
+as tall as the old one.
+
+01:42.106 --> 01:45.388
+This is the same data, with
+the axis starting at zero.
+
+01:45.669 --> 01:48.052
+Now the columns show the real difference.
+
+01:48.421 --> 01:54.160
+In Excel, right-click on the axis, choose
+Format Axis, and set the minimum to zero.
+
+01:54.610 --> 01:57.320
+Last, ask what caused it.
+
+01:57.357 --> 02:00.547
+Here, the visitors were put
+in two groups at random,
+
+02:00.547 --> 02:02.816
+so the new page is the likely reason.
+
+02:03.071 --> 02:05.339
+If the people had picked
+the page themselves,
+
+02:05.339 --> 02:07.960
+the two groups might be
+different in some other way.
+
+02:08.460 --> 02:12.682
+To review, say how big the
+difference is, both ways.
+
+02:13.015 --> 02:14.706
+Find the confidence interval.
+
+02:14.820 --> 02:16.972
+Start the axis at zero.
+
+02:17.501 --> 02:20.121
+Then ask if something
+else could be the cause.
+
+02:20.597 --> 02:23.100
+Now try it yourself on
+the practice problems.
+

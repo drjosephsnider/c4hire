@@ -1,0 +1,150 @@
+WEBVTT
+
+00:00.000 --> 00:01.076
+Reporting.
+
+00:01.333 --> 00:05.716
+In this lesson, you will write a one
+page report that a busy person can use.
+
+00:05.837 --> 00:09.340
+You will use Microsoft Excel to
+make the summary and the chart.
+
+00:09.700 --> 00:12.556
+Before you write anything, ask two things.
+
+00:12.943 --> 00:14.415
+Who is going to read it?
+
+00:14.675 --> 00:16.280
+And what do they have to decide?
+
+00:16.730 --> 00:17.851
+Here is an example.
+
+00:18.073 --> 00:20.117
+A company has a help desk.
+
+00:20.366 --> 00:24.632
+The manager wants to know if she needs
+one more person, and on what day.
+
+00:24.784 --> 00:29.414
+You have a list of 400 calls from one
+month, with the day for each one.
+
+00:29.414 --> 00:31.458
+Use a PivotTable to count them.
+
+00:31.780 --> 00:35.628
+Click on the list, choose
+Insert, and then PivotTable.
+
+00:35.855 --> 00:39.672
+Drag Day to Rows, and drag Call to Values.
+
+00:40.085 --> 00:42.839
+If Excel adds up the call
+numbers, change it to Count.
+
+00:43.168 --> 00:46.610
+Monday has 120 calls, which is 30%.
+
+00:47.060 --> 00:49.131
+Put the answer first.
+
+00:49.232 --> 00:51.548
+Do not start with how you did it.
+
+00:51.843 --> 00:54.774
+A report that starts with
+the mean and the standard
+
+00:54.774 --> 00:57.476
+deviation makes the reader
+look for the answer.
+
+00:57.825 --> 00:58.688
+This is better.
+
+00:58.993 --> 01:00.730
+Add one person on Mondays.
+
+01:00.874 --> 01:02.809
+Monday has 30% of the calls.
+
+01:03.220 --> 01:05.540
+Now she knows what to do, and why.
+
+01:05.990 --> 01:07.971
+Next, make one chart.
+
+01:08.154 --> 01:09.572
+This is what Excel gives you.
+
+01:09.871 --> 01:14.084
+The title does not say very much, and
+all of the columns look the same.
+
+01:14.541 --> 01:16.927
+Change the title so it says what you found.
+
+01:17.316 --> 01:19.819
+Take out the gridlines, and add data labels.
+
+01:20.109 --> 01:23.644
+Then click on the Monday column two
+times, and give it a different color.
+
+01:23.806 --> 01:26.230
+Now the reader sees it right away.
+
+01:26.680 --> 01:29.183
+Tell the reader what you do not know.
+
+01:29.544 --> 01:31.223
+This is only one month.
+
+01:31.537 --> 01:34.370
+We also do not know how long each call took.
+
+01:35.186 --> 01:38.215
+If you leave this out, and
+someone finds it later,
+
+01:38.215 --> 01:40.819
+they may not trust the rest of your report.
+
+01:41.330 --> 01:43.070
+A one page report has six parts.
+
+01:43.030 --> 01:46.860
+The answer, the evidence,
+the chart, the limits,
+
+01:46.860 --> 01:50.530
+what to do next, and
+where the data came from.
+
+01:51.060 --> 01:53.865
+To review, find out who will read it.
+
+01:54.189 --> 01:55.465
+Put the answer first.
+
+01:55.793 --> 01:57.401
+Use one clear chart.
+
+01:57.735 --> 02:01.435
+Say what you do not know, and
+say where the data came from.
+
+02:01.753 --> 02:05.031
+Then ask someone else to read
+it, and tell you what it says.
+
+02:05.494 --> 02:07.940
+Now try it yourself on
+the practice problems.
+
