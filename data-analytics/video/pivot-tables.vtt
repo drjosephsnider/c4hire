@@ -1,0 +1,137 @@
+WEBVTT
+
+00:00.600 --> 00:02.990
+Sort, filter and pivot.
+
+00:03.560 --> 00:06.030
+In this video, you will
+put rows in order,
+
+00:06.360 --> 00:09.090
+keep the ones you need,
+and count them in groups.
+
+00:09.800 --> 00:11.150
+Here is an example.
+
+00:11.640 --> 00:14.290
+A community theater keeps
+a list of ticket orders.
+
+00:14.700 --> 00:18.110
+Each row is one order,
+with the show, the day,
+
+00:18.200 --> 00:19.330
+and the number of seats.
+
+00:19.800 --> 00:22.280
+To find the largest
+order, sort by seats,
+
+00:22.280 --> 00:23.690
+with the largest first.
+
+00:24.220 --> 00:26.990
+Order 107 is at the
+top, with six seats.
+
+00:27.340 --> 00:29.930
+Sort the whole table,
+not just one column,
+
+00:30.000 --> 00:31.730
+or the rows will come apart.
+
+00:32.200 --> 00:34.730
+A filter hides the
+rows you do not need.
+
+00:35.040 --> 00:39.530
+Pick comedy, then pick Friday,
+and two orders are left.
+
+00:40.020 --> 00:41.630
+The other rows are still there.
+
+00:41.900 --> 00:43.290
+Clear the filter when you are done.
+
+00:43.860 --> 00:45.870
+Now count the orders for each show.
+
+00:46.280 --> 00:49.150
+Open the insert menu
+and choose pivot table.
+
+00:49.440 --> 00:53.090
+Put show in rows, and
+put order in values.
+
+00:53.640 --> 00:54.630
+Look at the total.
+
+00:54.940 --> 00:58.790
+It says 836, but there
+are only eight orders.
+
+00:59.200 --> 01:01.550
+The pivot table added
+up the order numbers.
+
+01:01.760 --> 01:02.970
+That number means nothing.
+
+01:03.740 --> 01:05.510
+Change the value to a count.
+
+01:05.880 --> 01:08.130
+In Google Sheets it is called COUNTA.
+
+01:08.280 --> 01:09.630
+In Excel it is count.
+
+01:10.220 --> 01:13.600
+Now the grand total is eight, the
+same as the number of rows in the
+
+01:13.600 --> 01:14.130
+list.
+
+01:15.040 --> 01:19.050
+Add the day to columns, and you
+get a table with two fields.
+
+01:19.580 --> 01:22.200
+Shows go down the side and
+days go across the top.
+
+01:22.200 --> 01:25.830
+To read it, go across from
+comedy and down from Friday.
+
+01:26.180 --> 01:29.050
+The answer is two, the same
+as you got with the filter.
+
+01:29.840 --> 01:30.910
+Sort the whole table.
+
+01:31.400 --> 01:32.950
+Filter, then clear it.
+
+01:33.180 --> 01:35.900
+For a pivot table, pick
+the rows, the columns,
+
+01:35.900 --> 01:36.790
+and the value.
+
+01:37.100 --> 01:40.270
+Then check that the total is the
+number of rows you started with.
+
+01:40.660 --> 01:42.650
+Now try it yourself
+with the mine records.
+

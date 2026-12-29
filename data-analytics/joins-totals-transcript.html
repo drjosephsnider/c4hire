@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joins and Totals in SQL Video Transcript | C4Hire</title>
+<meta name="description" content="Joins and Totals in SQL: the narration and a description of what is shown on screen.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="hunt.css">
+<script src="hunt.js" defer></script>
+</head>
+<body class="plain hunt">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="../index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="../index.html">Courses</a></li><li><a href="index.html" data-hunt>Hunt map</a></li><li><a href="start.html" data-hunt>Start here</a></li><li><a href="../outside.html">Consultant for Hire</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="reading">
+<p class="label">Stop 11: Joins and Totals in SQL</p>
+<h1>Joins and Totals in SQL Video Transcript</h1>
+<p class="lead">This transcript has the full narration and describes what is shown on screen. The video is 1 minute and 38 seconds long.</p>
+<p><a href="stop-11.html#process" data-hunt>Back to Stop 11</a></p>
+<section><h2>Introduction</h2><p><strong>On screen:</strong> The title, &quot;Stop 11: Joins and Totals in SQL.&quot;</p><p><strong>Narrator:</strong> Joins and totals in SQL. In this video, you will put two tables together, add up groups, and find what is missing.</p></section>
+<section><h2>Two tables</h2><p><strong>On screen:</strong> Two tables. center.sessions: The columns are session, tutor_id, subject. The rows are: 11, 1, Math; 12, 2, Writing; 13, 1, Math; 14, 3, Biology; 15, 1, Physics; 16, 9, Math; 17, 2, Writing. center.tutors: The columns are tutor_id, tutor. The rows are: 1, Ada; 2, Ben; 3, Cara; 4, Dev.</p><p><strong>Narrator:</strong> Here is an example. A tutoring center has a table of sessions and a table of tutors. The sessions table only has a tutor number. The names are in the other table.</p><p><strong>On screen:</strong> The tutor_id column is highlighted in both tables.</p><p><strong>Narrator:</strong> Both tables have the tutor number. That is the field you will join on.</p></section>
+<section><h2>Join</h2><p><strong>On screen:</strong> The query is SELECT s.session, t.tutor FROM center.sessions AS s JOIN center.tutors AS t  ON s.tutor_id = t.tutor_id ORDER BY s.session. The result has six rows: 11, Ada; 12, Ben; 13, Ada; 14, Cara; 15, Ada; 17, Ben.</p><p><strong>Narrator:</strong> Name the second table after join. After on, say which fields must match. The letters s and t are short names for the tables. Now each session has a name.</p><p><strong>On screen:</strong> The row for session 16 is highlighted. Its tutor_id is 9. A note says there were 7 rows before the join and 6 after.</p><p><strong>Narrator:</strong> There were seven sessions, but the result has six. Session 16 has tutor number nine, and there is no tutor nine. A join drops rows with no match, and it does not tell you.</p></section>
+<section><h2>Totals</h2><p><strong>On screen:</strong> The query counts the rows for each tutor with GROUP BY t.tutor. The results are Ada 3, Ben 2 and Cara 1.</p><p><strong>Narrator:</strong> To count sessions for each tutor, add group by. You get one row for each tutor, like the rows in a pivot table.</p><p><strong>On screen:</strong> The line HAVING COUNT(*) >= 2 is added. The results are Ada 3 and Ben 2.</p><p><strong>Narrator:</strong> To keep only some of the groups, use having. Here it keeps tutors with two or more sessions.</p></section>
+<section><h2>What is missing</h2><p><strong>On screen:</strong> The query now starts from center.tutors and uses LEFT JOIN to center.sessions. It counts s.session. The results are Ada 3, Ben 2, Cara 1 and Dev 0.</p><p><strong>Narrator:</strong> Where is Dev? He has no sessions, so the join left him out. Start from the tutors and use a left join. It keeps every tutor, and Dev shows up with zero.</p><p><strong>On screen:</strong> The same query with COUNT(*). Now Dev shows 1, which is wrong.</p><p><strong>Narrator:</strong> Be careful with the count. If you count the star, Dev gets a one, because the left join kept a row for him. Count a field from the sessions table, and he gets zero.</p></section>
+<section><h2>Summary</h2><p><strong>On screen:</strong> Four steps. 1. Find the field the tables share. 2. JOIN, then count the rows. 3. Total with GROUP BY. Keep groups with HAVING. 4. Find what is missing with LEFT JOIN.</p><p><strong>Narrator:</strong> Find the field the tables share. Join them and count the rows. Use group by for totals and having to keep some of them. Use a left join to find what is missing. Now try it yourself with the mine records.</p></section>
+<p><a class="button" href="stop-11.html#process" data-hunt>Back to Stop 11</a></p>
+</div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2026 C4Hire. Newly Designed by Joseph A. Snider. This course is not affiliated with or endorsed by Google.</p>
+</footer>
+</body>
+</html>

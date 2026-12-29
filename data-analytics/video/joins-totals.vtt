@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00.600 --> 00:03.200
+Joins and totals in SQL.
+
+00:03.200 --> 00:05.570
+In this video, you will
+put two tables together,
+
+00:05.800 --> 00:07.970
+add up groups, and
+find what is missing.
+
+00:09.140 --> 00:10.290
+Here is an example.
+
+00:10.600 --> 00:14.270
+A tutoring center has a table of
+sessions and a table of tutors.
+
+00:14.480 --> 00:16.890
+The sessions table only
+has a tutor number.
+
+00:17.140 --> 00:18.870
+The names are in the other table.
+
+00:19.840 --> 00:21.570
+Both tables have the tutor number.
+
+00:21.780 --> 00:23.910
+That is the field you will join on.
+
+00:24.500 --> 00:26.350
+Name the second table after join.
+
+00:26.600 --> 00:29.120
+After on, say which fields must match.
+
+00:29.120 --> 00:32.510
+The letters s and t are
+short names for the tables.
+
+00:32.860 --> 00:34.590
+Now each session has a name.
+
+00:35.780 --> 00:38.230
+There were seven sessions,
+but the result has six.
+
+00:38.880 --> 00:42.720
+Session 16 has tutor number nine,
+and there is no tutor nine.
+
+00:42.720 --> 00:46.290
+A join drops rows with no match,
+and it does not tell you.
+
+00:47.200 --> 00:50.230
+To count sessions for
+each tutor, add group by.
+
+00:50.420 --> 00:53.810
+You get one row for each tutor,
+like the rows in a pivot table.
+
+00:54.960 --> 00:57.400
+To keep only some of
+the groups, use having.
+
+00:57.400 --> 01:00.470
+Here it keeps tutors with
+two or more sessions.
+
+01:01.680 --> 01:02.610
+Where is Dev?
+
+01:02.960 --> 01:05.850
+He has no sessions, so
+the join left him out.
+
+01:07.080 --> 01:09.370
+Start from the tutors
+and use a left join.
+
+01:09.560 --> 01:12.350
+It keeps every tutor, and
+Dev shows up with zero.
+
+01:13.660 --> 01:14.930
+Be careful with the count.
+
+01:15.140 --> 01:19.480
+If you count the star, Dev gets a
+one, because the left join kept
+
+01:19.480 --> 01:20.430
+a row for him.
+
+01:20.800 --> 01:23.990
+Count a field from the sessions
+table, and he gets zero.
+
+01:24.980 --> 01:26.540
+Find the field the tables share.
+
+01:26.540 --> 01:28.670
+Join them and count the rows.
+
+01:29.060 --> 01:32.130
+Use group by for totals and
+having to keep some of them.
+
+01:32.360 --> 01:34.550
+Use a left join to
+find what is missing.
+
+01:34.960 --> 01:36.790
+Now try it yourself
+with the mine records.
+

@@ -15,7 +15,6 @@ body.hunt .site-header{background:var(--wall)}
 .hunt-map svg{width:100%;height:auto}
 .hunt-map .county{fill:#eef1ea;stroke:#b9a68a;stroke-width:.6}
 .hunt-map .outline{fill:none;stroke:var(--contour);stroke-width:1.6}
-.hunt-map g[data-key] .county{fill:#e3e7de}
 .hunt-map g[data-key].lit .county{fill:var(--wood);stroke:var(--wall);stroke-width:1.2}
 .hunt-map .pin{fill:#fff;stroke:var(--muted);stroke-width:2}
 .hunt-map .lit .pin{fill:var(--route);stroke:#fff}
@@ -23,6 +22,11 @@ body.hunt .site-header{background:var(--wall)}
 .hunt-map .lit .pin-n{fill:#fff}
 .hunt-map .name{font:600 14px var(--body);fill:var(--text);paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round;display:none}
 .hunt-map .lit .name{display:block}
+.hunt-map g[data-key]:not(.lit) .pin-link{display:none}
+.hunt-map .hit{fill:transparent;stroke:none}
+.hunt-map a.pin-link{cursor:pointer;outline:none}
+.hunt-map a.pin-link:hover .name{text-decoration:underline}
+.hunt-map a.pin-link:hover .pin,.hunt-map a.pin-link:focus-visible .pin{stroke:var(--text);stroke-width:4}
 .hunt-map .route{fill:none;stroke:var(--route);stroke-width:2.5;stroke-dasharray:7 6;stroke-linecap:round}
 .hunt-map .map-label{font:500 12px var(--body);fill:var(--muted)}
 .map-note{font-size:var(--sm);color:var(--muted);margin:0 0 2rem}

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stop 11: Joins and Totals in SQL | C4Hire</title>
+<meta name="description" content="Stop 11 of the Lost Silver Mine hunt: JOIN, LEFT JOIN, GROUP BY and HAVING in BigQuery.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="hunt.css">
+<script src="hunt.js" defer></script>
+</head>
+<body class="plain hunt">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="../index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="../index.html">Courses</a></li><li><a href="index.html" data-hunt>Hunt map</a></li><li><a href="start.html" data-hunt>Start here</a></li><li><a href="../outside.html">Consultant for Hire</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="gate" data-need="10" data-box="H+an+4zebG4b7TAU.KKjcehhUCkI/crcE/+vkY6f/ZL4=" hidden>
+<p class="label">Stop 11 is locked</p>
+<h1 tabindex="-1">Solve Stop 10 first</h1>
+<p>This stop opens with the key from <a href="stop-10.html" data-hunt>Stop 10</a>. If you solved it on another computer, type that key here.</p>
+<form><label for="gate11">Key from Stop 10</label><input id="gate11" autocomplete="off" spellcheck="false"><button class="button" type="submit">Open Stop 11</button><p class="lock-msg" role="status"></p></form>
+</div><div class="lesson stop-body">
+<nav class="toc" aria-label="On this page"><ul><li><a href="#introduction">Introduction</a></li><li><a href="#task">Task</a></li><li><a href="#process">Process</a></li><li><a href="#lock">The lock</a></li><li><a href="#evaluation">Evaluation</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#credits">Credits</a></li></ul></nav>
+<header><p class="label">Stop 11 of 20: Mine, Hardin County</p>
+<h1 tabindex="-1">Joins and Totals in SQL</h1>
+<p class="lead">A WebQuest on putting two tables together in BigQuery, adding up groups, and finding what is not there.</p></header>
+<div class="prose">
+<section id="introduction"><h2>Introduction</h2>
+<p>A <strong>join</strong> puts two tables together by matching a field they share (Codd, 1970). At Stop 5 you saw that the county name in the sites table points to a row in the counties table. That is the field you will join on.</p>
+<pre><code>SELECT s.site_name, c.fips
+FROM hunt.sites_clean AS s
+JOIN hunt.counties AS c
+  ON s.county = c.county</code></pre>
+<p>The letters <code>s</code> and <code>c</code> are short names for the tables. You need them because both tables have a column called county. The <code>ON</code> line says how the rows match.</p>
+<p>You will use two kinds of join:</p>
+<ul><li><strong>JOIN</strong>, also called an inner join, keeps only the rows that match in both tables. Rows with no match drop out, and you do not get a warning.</li>
+<li><strong>LEFT JOIN</strong> keeps every row of the first table. Where there is no match, it fills in NULL. Codd (1979) described joins of this kind, called outer joins, because the ordinary join loses information.</li></ul>
+<p>To get totals, add <strong>GROUP BY</strong>. It works like the Rows box in a pivot table. To keep only some of the groups, use <strong>HAVING</strong>. WHERE works on the rows before they are grouped, and HAVING works on the groups after (Google Cloud, n.d.).</p></section>
+<section id="task"><h2>The Task</h2>
+<p>In this stop, you will be able to:</p>
+<ol><li>Join two tables and count what drops out</li><li>Total the rows in each group with GROUP BY and keep some groups with HAVING</li><li>Use a LEFT JOIN to find what is missing</li></ol></section>
+<section id="process"><h2>The Process</h2>
+<p>First run the video. Then load the tables and work the practice problems. The video uses a tutoring center that is made up, so you will do your own work on the practice problems and the lock.</p><div class="video"><video controls preload="metadata" playsinline poster="img/joins-totals-poster.jpg" aria-label="Joins and Totals in SQL"><source src="video/joins-totals.mp4" type="video/mp4"><track kind="captions" src="video/joins-totals.vtt" srclang="en" label="English" default></video></div>
+<p><a href="joins-totals-transcript.html" data-hunt>Read the transcript</a>, which also describes what is shown on screen. The video is 1 minute and 38 seconds long and uses a computer-generated voice.</p><h3>Load two more tables</h3>
+<ol><li>Download the <a href="data/kentucky-counties.csv">counties CSV file</a> and the <a href="data/kentucky-county-areas.csv">county areas CSV file</a>. The second one has the land area of each county in square miles, from the U.S. Census Bureau (2024).</li>
+<li>Load each one into your <code>hunt</code> dataset the way you did at <a href="stop-6.html" data-hunt>Stop 6</a>, with Auto detect checked. Name them <code>counties</code> and <code>areas</code>.</li>
+<li>Check that each table has 120 rows.</li></ol>
+<p>You also need <code>hunt.sites_clean</code> from <a href="stop-8.html" data-hunt>Stop 8</a>. If it has been more than 60 days, the sandbox has deleted it, so make it again.</p><div class="problem"><h3>Practice problem 1</h3>
+<p>Join <code>sites_clean</code> to <code>counties</code> on the county name and count the rows. How many of the 615 records are left? What happened to the others?</p>
+<details><summary>Check your results</summary><pre><code>SELECT COUNT(*)
+FROM hunt.sites_clean AS s
+JOIN hunt.counties AS c
+  ON s.county = c.county</code></pre><p>The answer is 608. Seven records dropped out. They are the seven with more than one county in the cell, and "Fayette, Clark" does not match any county name.</p><p>Always count the rows before and after a join. If you lost some, find out which ones.</p></details></div><div class="problem"><h3>Practice problem 2</h3>
+<p>Count the records for each county. Keep only the counties with 10 or more, and put the largest first. Does it match your pivot table from Stop 10?</p>
+<details><summary>Check your results</summary><pre><code>SELECT c.county, COUNT(*) AS records
+FROM hunt.sites_clean AS s
+JOIN hunt.counties AS c
+  ON s.county = c.county
+GROUP BY c.county
+HAVING COUNT(*) &gt;= 10
+ORDER BY records DESC</code></pre><div class="scroll" tabindex="0" role="region" aria-label="Counties with 10 or more records"><table class="fit"><thead><tr><th scope="col">County</th><th scope="col">Records</th></tr></thead><tbody><tr><th scope="row">Crittenden</th><td>105</td></tr><tr><th scope="row">Livingston</th><td>51</td></tr><tr><th scope="row">Carter</th><td>30</td></tr><tr><th scope="row">Caldwell</th><td>25</td></tr><tr><th scope="row">Graves</th><td>14</td></tr><tr><th scope="row">Greenup</th><td>14</td></tr><tr><th scope="row">Jefferson</th><td>13</td></tr><tr><th scope="row">Hancock</th><td>12</td></tr><tr><th scope="row">Hardin</th><td>12</td></tr></tbody></table></div><p>These are the same nine counties and the same counts as the pivot table. Counties with the same count can come out in either order.</p></details></div><div class="problem"><h3>Practice problem 3</h3>
+<p>Which counties have no records? A plain JOIN cannot tell you, because they have nothing to match. Start from the counties table and use a LEFT JOIN. Count <code>s.dep_id</code> for each county and keep the ones with 0.</p><p>Then change <code>COUNT(s.dep_id)</code> to <code>COUNT(*)</code> in both places. Why do you get nothing?</p>
+<details><summary>Check your results</summary><pre><code>SELECT c.county, COUNT(s.dep_id) AS records
+FROM hunt.counties AS c
+LEFT JOIN hunt.sites_clean AS s
+  ON c.county = s.county
+GROUP BY c.county
+HAVING COUNT(s.dep_id) = 0
+ORDER BY c.county</code></pre><p>You get eight counties: Clark, Grant, Kenton, Leslie, Lyon, Robertson, Trimble and Woodford. They are the same eight you found at Stop 5.</p><p><code>COUNT(*)</code> counts rows. The LEFT JOIN keeps one row for a county with no match, so the count is 1 and not 0. <code>COUNT(s.dep_id)</code> skips the NULL, so the count is 0.</p><p>Clark does have a record. It is in the cell with Fayette. The other seven have none.</p></details></div><div class="lockbox" id="lock">
+<h3>The lock for Stop 11</h3>
+<p>Eight counties have no matching record. How big are they? If a county is small, you might expect it to have few mines. If it is large, the gap is harder to explain.</p>
+<p>Join in the <code>areas</code> table to get the land area of each of the eight. The one with the most land is the key.</p>
+<form class="lock" data-stop="11" data-box="f5P66WsUUKatab0J.9sjxTlazR62sjz7MRAeWgzpWz0MbLsnO9mHpwByBe6qI5BJVQF6TOjfj+HzxT9F+CzpTjE4KomR1gt9AVg3ZgEp7QUQSMrYt9Q+MHnM1OnyfeW5cbJMUCS7tLPpkus0FhtH2GPZ4kX0Gk/oUW4NBblmiwDquqfSy2kliLFOhiXuKkF3oOBXFU92kS93SqMh/fjRgVeTk6aW+hdZoaSLSqrnH7UYcV7FcA82WjjH//nX3U68JiUZqCBTa0BwRtNeV7GM12XjWIX23w1gzoUY6t6tcnBVyJHiXeNxZnBRP75qIAI5iit8Z5y1DPUVlHuguREXxXWvJYfuLGIb1tOv1bSoLepPP22zEIJfa0ZX4XVlySGE993FDWCZu23L1L33uNtvr5qgS2pmwtfJMICvhB7g1/2l9Qy92cXY9R+keeUOgGo+ToK9OytXd2x5G9cmpf/2ap3NsDex3oNc4BfaDad9doDEsrFB3Fubmr0e+Lnf+ulg0Fj0wWJWc/cyG/PSKanOyjh/z9JoLhxZjeYt38FAfNCYIuo7Injef+C9r2MUdhxG5O+foGPMGcq8MtJOTC375Cpim8stl02RM4Y8P20wJC4pcayfp14Qj/cTFzVV6tGjCiZIMqqiD89LXNJHtda885Bd/WB70ShRNmRWBTkS8CDb6CNYnOGMFQplGDN6B+lL1cLddLoOAbYCUDvqTUSfjBA3kCDW19ESGJ9Gq6FfwrzaFV2CZbQvrL0U84KYKHo+tvSKh5q/qMGi9UVjASb33lyIKwnsEA5w/BJvPLTlDvYe/a6PkSuNrp5cShKIlY7GBYxBSxbmYRBwUuFFL0dyFGRgEBeejIDLYQlDHSnOA1zfgJWlv" hidden>
+<label for="key11">Key (a Kentucky county)</label>
+<input id="key11" autocomplete="off" spellcheck="false" autocapitalize="characters">
+<button class="button" type="submit">Try the key</button>
+<p class="lock-msg" role="status"></p>
+</form>
+<noscript><p class="note">Turn on JavaScript to use the lock. You can still do the work and turn in your evidence note.</p></noscript>
+<div class="reveal" tabindex="-1" hidden></div>
+<div class="hints"><details><summary>Hint 1</summary><div><p>You need three tables. Start with counties. Use JOIN for areas, because every county has an area. Use LEFT JOIN for sites_clean.</p></div></details><details><summary>Hint 2</summary><div><p>The counties and areas tables share the field <code>fips</code>. The line is <code>JOIN hunt.areas AS a ON c.fips = a.fips</code>.</p></div></details><details><summary>Hint 3</summary><div><p>To keep only the counties with no match, you can use <code>WHERE s.dep_id IS NULL</code>. Then sort by <code>a.land_sq_mi</code>, largest first.</p></div></details><details><summary>Worked steps</summary><div><ol><li>Open a blank query and type this:<pre><code>SELECT c.county, a.land_sq_mi
+FROM hunt.counties AS c
+JOIN hunt.areas AS a
+  ON c.fips = a.fips
+LEFT JOIN hunt.sites_clean AS s
+  ON c.county = s.county
+WHERE s.dep_id IS NULL
+ORDER BY a.land_sq_mi DESC</code></pre></li><li>Click Run. You should get eight rows.</li><li>The first row has a little over 400 square miles. The next one has about 258.</li><li>Read the county in the first row. That is the key.</li></ol></div></details></div>
+</div><p>Write your evidence note for this stop and turn it in to Brightspace. Use three sentences:</p><ol><li>The claim: what the legend, or the question, says.</li><li>What the data show.</li><li>The limits: what the data cannot tell you.</li></ol></section>
+<section id="evaluation"><h2>Evaluation</h2>
+<p>There is a maximum of 8 points for this stop. Turn in your evidence note to Brightspace.</p><div class="scroll" tabindex="0" role="region" aria-label="Scoring rubric"><table><thead><tr><th scope="col">Objective</th><th scope="col">Beginning<br>1</th><th scope="col">Developing<br>2</th><th scope="col">Accomplished<br>3</th><th scope="col">Exemplary<br>4</th><th scope="col">Score</th></tr></thead><tbody><tr><th scope="row">Write the join</th><td>For 0 or 1 of the practice problems, the student can accurately write a query that joins the tables and totals each group.</td><td>For 2 of the practice problems, the student can accurately write a query that joins the tables and totals each group.</td><td>For 3 of the practice problems, the student can accurately write a query that joins the tables and totals each group.</td><td>For 3 practice problems and the evidence note, the student can accurately write a query that joins the tables and totals each group.</td><td>1-4</td></tr><tr><th scope="row">Account for every row</th><td>For 0 or 1 of the practice problems, the student can accurately tell which rows did not match and explain why.</td><td>For 2 of the practice problems, the student can accurately tell which rows did not match and explain why.</td><td>For 3 of the practice problems, the student can accurately tell which rows did not match and explain why.</td><td>For 3 practice problems and the evidence note, the student can accurately tell which rows did not match and explain why.</td><td>1-4</td></tr></tbody><tfoot><tr><th scope="row" colspan="5">Total</th><td>2-8</td></tr></tfoot></table></div></section>
+<section id="conclusion"><h2>Conclusion</h2>
+<p>To master joins, a person needs to know which field matches the two tables, which rows will drop out, and when to use a LEFT JOIN to keep them. Count the rows before and after every time.</p>
+<p>If you reached at least a score of 6 from the rubric above, you are ready to move to the next stop. If not, work the practice problems again.</p>
+<p><a class="button" href="index.html" data-hunt>Back to the hunt map</a></p></section>
+<section id="credits" class="refs"><h2>Credits &amp; References</h2>
+<p style="padding:0;text-indent:0">The practice problems and the video are original material. The tutoring center in the video is made up. The mine data is from the U.S. Geological Survey, and the county names, codes and land areas are from the U.S. Census Bureau. All of it is public domain. The concepts can also be found in the following references:</p>
+<p>Codd, E. F. (1970). A relational model of data for large shared data banks. <cite>Communications of the ACM, 13</cite>(6), 377-387. <a href="https://doi.org/10.1145/362384.362685">https://doi.org/10.1145/362384.362685</a></p><p>Codd, E. F. (1979). Extending the database relational model to capture more meaning. <cite>ACM Transactions on Database Systems, 4</cite>(4), 397-434. <a href="https://doi.org/10.1145/320107.320109">https://doi.org/10.1145/320107.320109</a></p><p>Google Cloud. (n.d.). <cite>Query syntax</cite>. Retrieved December 29, 2026, from <a href="https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax">https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax</a></p><p>U.S. Census Bureau. (2024). <cite>2024 U.S. gazetteer files: Counties</cite> [Data set]. <a href="https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html">https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html</a></p></section>
+</div></div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2026 C4Hire. Newly Designed by Joseph A. Snider. This course is not affiliated with or endorsed by Google.</p>
+</footer>
+</body>
+</html>

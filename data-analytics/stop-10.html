@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stop 10: Sort, Filter and Pivot | C4Hire</title>
+<meta name="description" content="Stop 10 of the Lost Silver Mine hunt: sort, filter and build pivot tables in Google Sheets or Excel.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="hunt.css">
+<script src="hunt.js" defer></script>
+</head>
+<body class="plain hunt">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="../index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="../index.html">Courses</a></li><li><a href="index.html" data-hunt>Hunt map</a></li><li><a href="start.html" data-hunt>Start here</a></li><li><a href="../outside.html">Consultant for Hire</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="gate" data-need="9" data-box="Sp1+HAyG95AGoK84.XEDykUjOkge9KgiG2Zr4rJ6NVoo=" hidden>
+<p class="label">Stop 10 is locked</p>
+<h1 tabindex="-1">Solve Stop 9 first</h1>
+<p>This stop opens with the key from <a href="stop-9.html" data-hunt>Stop 9</a>. If you solved it on another computer, type that key here.</p>
+<form><label for="gate10">Key from Stop 9</label><input id="gate10" autocomplete="off" spellcheck="false"><button class="button" type="submit">Open Stop 10</button><p class="lock-msg" role="status"></p></form>
+</div><div class="lesson stop-body">
+<nav class="toc" aria-label="On this page"><ul><li><a href="#introduction">Introduction</a></li><li><a href="#task">Task</a></li><li><a href="#process">Process</a></li><li><a href="#lock">The lock</a></li><li><a href="#evaluation">Evaluation</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#credits">Credits</a></li></ul></nav>
+<header><p class="label">Stop 10 of 20: Mine, Boone County</p>
+<h1 tabindex="-1">Sort, Filter and Pivot</h1>
+<p class="lead">A WebQuest on putting rows in order, keeping the ones you need, and counting them in groups with a pivot table.</p></header>
+<div class="prose">
+<section id="introduction"><h2>Introduction</h2>
+<p>The file is clean, so now you can analyze it. Start with the three simplest tools:</p>
+<ul><li><strong>Sort</strong> puts the rows in order, so the largest and smallest are easy to find.</li>
+<li><strong>Filter</strong> hides the rows you do not need. You can filter on two or more columns at once.</li>
+<li>A <strong>pivot table</strong> puts the rows in groups and gives you one number for each group. You do not write any formulas.</li></ul>
+<p>A pivot table has three parts you fill in:</p>
+<ul><li><strong>Rows:</strong> the field that goes down the side</li><li><strong>Columns:</strong> the field that goes across the top, if you want one</li><li><strong>Values:</strong> what to count or add up in each cell</li></ul>
+<p>With a field on each side, you get what is called a cross-tabulation. The totals at the end of each row and column are sub-totals, and the number in the corner is the grand total (Gray et al., 1997).</p>
+<p>A pivot table only works if the data is laid out as a rectangle, with one row for each record, one column for each field, and one row of headings (Broman &amp; Woo, 2018).</p>
+<p>You will pivot on development status, so you need to know what the words mean. A <strong>producer</strong> was a working mine when the record was entered. A <strong>prospect</strong> is a deposit where someone has done more work, such as digging trenches or drilling, but it is not a working mine. At an <strong>occurrence</strong>, the mineral was found and little or nothing else was done (U.S. Geological Survey, n.d.).</p></section>
+<section id="task"><h2>The Task</h2>
+<p>In this stop, you will be able to:</p>
+<ol><li>Filter on two columns at once and sort the result</li><li>Build a pivot table with rows, columns and a count</li><li>Check a pivot table against a total you already know</li></ol></section>
+<section id="process"><h2>The Process</h2>
+<p>Use your file from Stop 7, with the <code>main_mineral</code> column in W. If you do not have it, download the <a href="data/kentucky-mineral-sites.xlsx">Kentucky mineral sites file</a> and make column W again from the steps at <a href="stop-7.html" data-hunt>Stop 7</a>.</p><p>First run the video. Then work the practice problems with your file open. The video uses a community theater that is made up, so you will do your own work on the practice problems and the lock.</p><div class="video"><video controls preload="metadata" playsinline poster="img/pivot-tables-poster.jpg" aria-label="Sort, Filter and Pivot"><source src="video/pivot-tables.mp4" type="video/mp4"><track kind="captions" src="video/pivot-tables.vtt" srclang="en" label="English" default></video></div>
+<p><a href="pivot-tables-transcript.html" data-hunt>Read the transcript</a>, which also describes what is shown on screen. The video is 1 minute and 44 seconds long and uses a computer-generated voice.</p><p>Menu names can change. If yours look different, use the instructions for <a href="https://support.google.com/docs/answer/1272900">Google Sheets</a> or <a href="https://support.microsoft.com/en-us/office/create-a-pivottable-to-analyze-worksheet-data-a9a84538-bfe9-40a9-a8e9-f99134456576">Excel</a>.</p><div class="problem"><h3>Practice problem 1</h3>
+<p>How many underground mines were producing when their records were entered? Filter <code>oper_type</code> to Underground and <code>dev_stat</code> to Producer. Then sort by <code>main_mineral</code>, the column you made at Stop 7. What were they mining?</p>
+<details><summary>Check your results</summary><p>There are 24, and every one of them is crushed or broken stone. Not one is a metal mine.</p><p>You can check the count with <code>=COUNTIFS(O:O, "Underground", R:R, "Producer")</code>. COUNTIFS works like COUNTIF but takes more than one condition.</p><p>Clear the filter before you go on.</p></details></div><div class="problem"><h3>Practice problem 2</h3>
+<p>Build a pivot table that counts the records for each county.</p><ol><li>Select columns A to W on the sites sheet. Do not select the columns from the split at Stop 7, because some of them have no heading.</li><li>In Google Sheets or Excel, choose <strong>Insert</strong>, then <strong>Pivot table</strong>, and put it on a new sheet.</li><li>Put <code>county</code> in Rows and <code>dep_id</code> in Values.</li><li>Set Values to a count. In Google Sheets, choose <strong>COUNTA</strong> under Summarize by. In Excel, change Sum to <strong>Count</strong>.</li><li>Sort the counties by the count, from largest to smallest.</li></ol><p>What is the grand total? What happens if you leave the values as a sum?</p>
+<details><summary>Check your results</summary><p>The grand total is 615. The first three counties are Crittenden 105, Livingston 51 and Carter 30, the same as at Stop 2.</p><p>As a sum, you get a number in the billions. The pivot table adds up the ID numbers, which means nothing. The software cannot tell that <code>dep_id</code> is a label, so you have to.</p><p>If you see a row for blanks, you selected the whole column and it picked up the empty rows at the bottom. Filter it out.</p><p>The pivot table has 117 counties in it, and 5 of those are cells with several counties. That is because column J is the raw column. Leave them for now, and say so if you use the counts.</p></details></div><div class="problem"><h3>Practice problem 3</h3>
+<p>Make a second pivot table with two fields. Put <code>oper_type</code> in Rows, <code>dev_stat</code> in Columns, and a count of <code>dep_id</code> in Values.</p><p>How many underground mines are past producers? Which row has the most prospects? Find the 24 from practice problem 1.</p>
+<details><summary>Check your results</summary><div class="scroll" tabindex="0" role="region" aria-label="Operation type by development status"><table><thead><tr><th scope="col">Type</th><th scope="col">Occurrence</th><th scope="col">Past Producer</th><th scope="col">Plant</th><th scope="col">Producer</th><th scope="col">Prospect</th><th scope="col">Unknown</th><th scope="col">Total</th></tr></thead><tbody><tr><th scope="row">Offshore</th><td>0</td><td>7</td><td>0</td><td>11</td><td>0</td><td>0</td><td>18</td></tr><tr><th scope="row">Processing Plant</th><td>0</td><td>2</td><td>7</td><td>10</td><td>0</td><td>5</td><td>24</td></tr><tr><th scope="row">Surface</th><td>3</td><td>71</td><td>2</td><td>122</td><td>122</td><td>18</td><td>338</td></tr><tr><th scope="row">Surface-Underground</th><td>1</td><td>13</td><td>0</td><td>0</td><td>7</td><td>1</td><td>22</td></tr><tr><th scope="row">Underground</th><td>5</td><td>72</td><td>1</td><td>24</td><td>29</td><td>10</td><td>141</td></tr><tr><th scope="row">Unknown</th><td>26</td><td>22</td><td>0</td><td>8</td><td>14</td><td>2</td><td>72</td></tr><tr><th scope="row">Total</th><td>35</td><td>187</td><td>10</td><td>175</td><td>172</td><td>36</td><td>615</td></tr></tbody></table></div><p>There are 72 underground past producers. Surface has the most prospects, with 122. The 24 is where the Underground row meets the Producer column. Your table may show a blank where this one shows 0.</p><p>Offshore is an odd word for a state with no ocean. The USGS uses it for underwater mining (U.S. Geological Survey, n.d.). Going by their names, most of the 18 are river dredges.</p></details></div><div class="lockbox" id="lock">
+<h3>The lock for Stop 10</h3>
+<p>Make a pivot table with <code>county</code> in Rows, <code>dev_stat</code> in Columns, and a count of <code>dep_id</code> in Values. Sort it by the grand total, from largest to smallest.</p>
+<p>Nine counties have 10 or more records. In eight of them, the largest number in the row is under Producer or Past Producer. In one county, the largest number is under Prospect. That county is the key.</p>
+<form class="lock" data-stop="10" data-box="fz8Bey/CshOcUpqY.uFjNvgHembEGGpzA9LCYnIv780SZvdcM3OpCKX66ioNxYho3tjSQgsNjhj5mr5Gn7Ib7hY0/TvYOgFoEnAP4u1Ual1KYn0si1aSSMSSL6+4l9R+T9svNdJnNECHCw6zERgj4yuzg+ej6a+rN64zVOrc5hKjDrq7QeRiMFTc/hrG6H4lxyxL535DQAPIUpTGWrgsX6fq2faRxAfMRG+stkJyld8VNTYhFGl3z5NRhyJzUtl/BhIM1cPmi6x4TgtgRzEHJjQIxIoDPbiH17OHhGT8GBC4ZeG8hOq2fAnH1jppcrIM45fXsfCoX9cSs3LmRihDJJnZlhcrl88C1/rUlEuIu+Ve4JuAYWSxtxIq6W819Cg9nNVaYZV9qXNtshlhGkmGhJrEfb3d7Q/X1HYeFr5TQPe3w/st560m3RVYY7DYMCBNrzeQrqLbpxdT7OGj9AYT2bC88Fg8Xt1jBERQToZGvdpeWzPw45gWV00vAGwI7WNMAApbrBzoKwoQzrriQrxwX1qHvk3Nn4S+k451/aQ5XsDXvVUtPltiws2w4fvwcZ3IObC3TsQ/PFUU+uACEiFqj0g9QMyo/LTKTyDxjx0Tfeqas9cq/9Yt0etuQcIQIpNXoWbTGFKojYgET9DTLxILd15Mvny+qw69gvSJt27qITb4S62/oeqX0NSmcYFuxaeQ7RkMGKiFVshW+2eIsoK16NSmcgh3asVdLg47L/XnZemWWuBJxlAyrzNUwUJyhKmoHeHJfye1h50Vvw6o9kGtaHXVUTDtaZKnNpWcmRqoTAQrFxiXJ6F1EGPOpXV++K60Xcejd5RwIq9YFVdQ4N/Uk6sQ=" hidden>
+<label for="key10">Key (a Kentucky county)</label>
+<input id="key10" autocomplete="off" spellcheck="false" autocapitalize="characters">
+<button class="button" type="submit">Try the key</button>
+<p class="lock-msg" role="status"></p>
+</form>
+<noscript><p class="note">Turn on JavaScript to use the lock. You can still do the work and turn in your evidence note.</p></noscript>
+<div class="reveal" tabindex="-1" hidden></div>
+<div class="hints"><details><summary>Hint 1</summary><div><p>Start with the pivot table from practice problem 2 and add <code>dev_stat</code> to Columns.</p></div></details><details><summary>Hint 2</summary><div><p>You only need the first nine rows. For each one, find the largest number, but skip the grand total.</p></div></details><details><summary>Hint 3</summary><div><p>Livingston has 19 prospects, but it has 24 past producers. Crittenden has 22 prospects and 49 past producers. Look farther down.</p></div></details><details><summary>Worked steps</summary><div><ol><li>Build the pivot table: <code>county</code> in Rows, <code>dev_stat</code> in Columns, count of <code>dep_id</code> in Values.</li><li>Sort the rows by the grand total, largest first. The ninth county has 12 records, and so does the eighth.</li><li>Go across each of the nine rows and find the largest number.</li><li>In one row the numbers are Past Producer 3, Producer 4 and Prospect 5. Read the county at the start of that row. That is the key.</li></ol></div></details></div>
+</div><p>Write your evidence note for this stop and turn it in to Brightspace. Use three sentences:</p><ol><li>The claim: what the legend, or the question, says.</li><li>What the data show.</li><li>The limits: what the data cannot tell you.</li></ol></section>
+<section id="evaluation"><h2>Evaluation</h2>
+<p>There is a maximum of 8 points for this stop. Turn in your evidence note to Brightspace.</p><div class="scroll" tabindex="0" role="region" aria-label="Scoring rubric"><table><thead><tr><th scope="col">Objective</th><th scope="col">Beginning<br>1</th><th scope="col">Developing<br>2</th><th scope="col">Accomplished<br>3</th><th scope="col">Exemplary<br>4</th><th scope="col">Score</th></tr></thead><tbody><tr><th scope="row">Build the pivot table</th><td>For 0 or 1 of the practice problems, the student can accurately filter, sort and build a pivot table with the right rows, columns and values.</td><td>For 2 of the practice problems, the student can accurately filter, sort and build a pivot table with the right rows, columns and values.</td><td>For 3 of the practice problems, the student can accurately filter, sort and build a pivot table with the right rows, columns and values.</td><td>For 3 practice problems and the evidence note, the student can accurately filter, sort and build a pivot table with the right rows, columns and values.</td><td>1-4</td></tr><tr><th scope="row">Read the result</th><td>For 0 or 1 of the practice problems, the student can accurately read a number from the table and check it against a known total.</td><td>For 2 of the practice problems, the student can accurately read a number from the table and check it against a known total.</td><td>For 3 of the practice problems, the student can accurately read a number from the table and check it against a known total.</td><td>For 3 practice problems and the evidence note, the student can accurately read a number from the table and check it against a known total.</td><td>1-4</td></tr></tbody><tfoot><tr><th scope="row" colspan="5">Total</th><td>2-8</td></tr></tfoot></table></div></section>
+<section id="conclusion"><h2>Conclusion</h2>
+<p>To master a pivot table, a person needs to choose the rows, the columns and the value, and make sure the value is a count when it should be. Then check that the grand total is the number of records you started with.</p>
+<p>If you reached at least a score of 6 from the rubric above, you are ready to move to the next stop. If not, work the practice problems again.</p>
+<p><a class="button" href="index.html" data-hunt>Back to the hunt map</a></p></section>
+<section id="credits" class="refs"><h2>Credits &amp; References</h2>
+<p style="padding:0;text-indent:0">The practice problems and the video are original material. The community theater in the video is made up. The mine data is from the U.S. Geological Survey and is public domain. The concepts can also be found in the following references:</p>
+<p>Broman, K. W., &amp; Woo, K. H. (2018). Data organization in spreadsheets. <cite>The American Statistician, 72</cite>(1), 2-10. <a href="https://doi.org/10.1080/00031305.2017.1375989">https://doi.org/10.1080/00031305.2017.1375989</a></p><p>Gray, J., Chaudhuri, S., Bosworth, A., Layman, A., Reichart, D., Venkatrao, M., Pellow, F., &amp; Pirahesh, H. (1997). Data cube: A relational aggregation operator generalizing group-by, cross-tab, and sub-totals. <cite>Data Mining and Knowledge Discovery, 1</cite>(1), 29-53. <a href="https://doi.org/10.1023/A:1009726021843">https://doi.org/10.1023/A:1009726021843</a></p><p>U.S. Geological Survey. (n.d.). <cite>Mineral Resources Data System</cite>. Retrieved December 29, 2026, from <a href="https://mrdata.usgs.gov/metadata/mrds.faq.html">https://mrdata.usgs.gov/metadata/mrds.faq.html</a></p></section>
+</div></div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2026 C4Hire. Newly Designed by Joseph A. Snider. This course is not affiliated with or endorsed by Google.</p>
+</footer>
+</body>
+</html>

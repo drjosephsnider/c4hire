@@ -32,7 +32,7 @@
     if (canStore) return;
     const code = btoa(JSON.stringify(memory)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
     document.querySelectorAll('a[data-hunt]').forEach((a) => {
-      a.href = a.getAttribute('href').split('#')[0] + '#p=' + code;
+      a.setAttribute('href', a.getAttribute('href').split('#')[0] + '#p=' + code); // Works for map pins too.
     });
   };
 
