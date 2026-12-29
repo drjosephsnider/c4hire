@@ -47,6 +47,17 @@ It is plain HTML, CSS and a small JavaScript file. There is nothing to install o
 - `assets/video`: videos for Lessons 1 through 17 and their captions
 - `assets/img`, `assets/data`, `assets/fonts`: pictures, spreadsheets and fonts
 
+## Data Analytics course
+
+The second course is in the `data-analytics` folder. Stops 1 through 3 are complete. Stops 4 through 20 are in preparation.
+
+- `data-analytics/index.html`: hunt map, evidence notebook, and travel pass
+- `data-analytics/start.html`: the assignment, the rules, and the tools
+- `data-analytics/stop-1.html`, `stop-2.html`, `stop-3.html`: Area 1
+- `data-analytics/hunt.css`, `hunt.js`: styling and the locks
+- `data-analytics/locks.js`: encoded evidence cards. The answers are kept outside this repository
+- `data-analytics/data`: Kentucky mineral site records from the U.S. Geological Survey
+
 ## Put it on GitHub Pages
 
 1. Open the repository on GitHub. Choose Add file, then Upload files.
