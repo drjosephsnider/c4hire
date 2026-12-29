@@ -1,0 +1,117 @@
+WEBVTT
+
+00:00.600 --> 00:03.510
+ggplot2 and R Markdown.
+
+00:04.440 --> 00:08.530
+In this video, you will build a chart
+in layers and put it in a report.
+
+00:09.560 --> 00:10.750
+A chart has parts.
+
+00:11.260 --> 00:12.210
+There is the data.
+
+00:12.700 --> 00:16.850
+There is which column goes where,
+such as up the side or in the color.
+
+00:17.420 --> 00:20.050
+There is the shape,
+such as bars or points.
+
+00:20.560 --> 00:22.010
+And there are the labels.
+
+00:22.760 --> 00:25.310
+In ggplot2, you name each part.
+
+00:25.920 --> 00:28.090
+This is a hiking club that is made up.
+
+00:28.400 --> 00:29.910
+Each row is one hike.
+
+00:30.300 --> 00:35.470
+Put the group up the side, add bars,
+and R counts the rows for you.
+
+00:35.820 --> 00:37.590
+The plus sign joins the parts.
+
+00:37.960 --> 00:39.390
+Keep it at the end of the line.
+
+00:39.880 --> 00:43.910
+Add one more column, the kind of
+trail, and use it for the color.
+
+00:44.560 --> 00:46.490
+Now each bar has parts.
+
+00:47.060 --> 00:49.370
+But who likes the
+easy trails the most?
+
+00:49.860 --> 00:53.150
+It is hard to tell, because the
+bars are not the same length.
+
+00:53.880 --> 01:00.220
+Set the position to fill, and every
+bar goes from zero to 100 percent.
+
+01:00.220 --> 01:02.430
+Sixty percent of the hikes
+for juniors were easy,
+
+01:02.560 --> 01:04.370
+and 25 percent for adults.
+
+01:04.980 --> 01:06.490
+Remember what you gave up, though.
+
+01:06.660 --> 01:10.050
+This chart does not show that
+the juniors only had ten hikes.
+
+01:11.180 --> 01:14.290
+R Markdown puts your words
+and your code in one file.
+
+01:14.820 --> 01:18.130
+Click Knit, and R runs the
+code and makes the report.
+
+01:18.740 --> 01:20.650
+Nobody typed the number 65.
+
+01:21.340 --> 01:22.390
+R counted it.
+
+01:22.740 --> 01:26.400
+If you add a hike and knit it again,
+the number and the chart both
+
+01:26.400 --> 01:27.050
+change.
+
+01:27.580 --> 01:30.710
+Name the data, the
+columns and the shape.
+
+01:31.240 --> 01:32.590
+Add one part at a time.
+
+01:33.120 --> 01:35.150
+Use fill to compare parts of a whole.
+
+01:35.720 --> 01:37.930
+And let the code put the
+numbers in the report.
+
+01:38.480 --> 01:40.550
+Now try it yourself
+with the mine records.
+
