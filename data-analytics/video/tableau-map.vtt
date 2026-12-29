@@ -1,0 +1,134 @@
+WEBVTT
+
+00:00.600 --> 00:02.930
+A map in Tableau Public.
+
+00:03.320 --> 00:06.230
+In this video, you will
+put records on a map,
+
+00:06.400 --> 00:10.170
+color them, and use a filter to
+find one in the wrong place.
+
+00:11.140 --> 00:14.800
+Tableau Public is free, but anything
+you publish there can be seen
+
+00:14.800 --> 00:15.770
+by anyone.
+
+00:16.200 --> 00:17.410
+Use public data.
+
+00:17.780 --> 00:20.030
+Never use student or patient records.
+
+00:20.580 --> 00:21.950
+Here is an example.
+
+00:22.460 --> 00:24.790
+A town has seven community gardens.
+
+00:25.160 --> 00:29.370
+Each row has an ID number,
+a name, what they grow,
+
+00:29.540 --> 00:31.450
+and the latitude and longitude.
+
+00:31.860 --> 00:33.620
+Load the file and open a sheet.
+
+00:33.620 --> 00:36.830
+Double-click longitude,
+and then latitude.
+
+00:37.280 --> 00:39.050
+You get a map with one dot.
+
+00:39.800 --> 00:43.250
+Tableau averaged all seven gardens
+and put one dot in the middle.
+
+00:43.880 --> 00:47.130
+Drag the ID number above the
+line in the list of fields,
+
+00:47.140 --> 00:49.170
+so Tableau does not add it up.
+
+00:49.400 --> 00:51.090
+Then drop it on Detail.
+
+00:51.460 --> 00:53.790
+Now you have one dot for each garden.
+
+00:54.040 --> 00:56.730
+Check the number of marks at
+the bottom of the window.
+
+00:56.940 --> 00:57.930
+It should be seven.
+
+00:59.460 --> 01:01.630
+Drag the kind of garden to Color.
+
+01:02.100 --> 01:04.490
+Use a few colors that
+people can tell apart.
+
+01:04.900 --> 01:09.140
+Blue and gold work better than red
+and green for people who are color
+
+01:09.140 --> 01:09.640
+blind.
+
+01:09.140 --> 01:12.320
+Put the name on Detail too, so you
+can see it when you point to a
+
+01:12.320 --> 01:12.820
+dot.
+
+01:14.020 --> 01:17.390
+Drag the kind to Filters
+and check only vegetables.
+
+01:17.920 --> 01:19.350
+Now there are four dots.
+
+01:19.720 --> 01:21.890
+The other three are
+hidden, not deleted.
+
+01:22.240 --> 01:24.550
+Now look for a dot that does not fit.
+
+01:25.020 --> 01:27.010
+The school garden is in the lake.
+
+01:27.480 --> 01:30.250
+In the table, those numbers
+looked like all the others.
+
+01:30.640 --> 01:32.970
+On the map, you can see
+that something is wrong.
+
+01:33.560 --> 01:35.870
+The map does not tell
+you which part is wrong,
+
+01:35.960 --> 01:37.730
+the location or the name.
+
+01:38.260 --> 01:40.330
+Write it down, and
+do not move the dot.
+
+01:41.100 --> 01:43.390
+Now try it yourself
+with the mine records.
+
