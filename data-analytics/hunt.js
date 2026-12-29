@@ -1,195 +1,164 @@
-// Data Analytics treasure hunt.
-// The lessons can be read without this file. It runs the locks, the map, and the travel pass.
-// The answers are not in this file or in locks.js. A correct key decodes the evidence card.
-
+// The Lost Silver Mine hunt. Every page can be read without this file.
+// It adds the locks, the lit counties on the map, and saved progress.
+// The locks are part of the game. They are not a test and they are not security.
 (() => {
-  document.documentElement.classList.add('js');
-  const LOCKS = window.HUNT_LOCKS || {};
-  const SAVE = 'c4hire-data-analytics';
-  const stop = Number(document.body.dataset.stop || 0);
-  const solved = {};
-  const $ = (s, el = document) => el.querySelector(s);
-  const $$ = (s, el = document) => [...el.querySelectorAll(s)];
-  const bytes = (b64) => Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
-  const clean = (t) => t.toUpperCase().replace(/\b(COUNTY|KENTUCKY|KY)\b/g, '').replace(/[^A-Z0-9]/g, '');
+  const STORE = 'c4hire-da-hunt-v1';
+  const enc = new TextEncoder();
+  const dec = new TextDecoder();
+  const subtle = window.crypto && window.crypto.subtle;
 
-  async function open(box, phrase) {
+  // Progress is a list of solved keys by stop number, such as {"1":"CARTER"}.
+  let memory = {};
+  let canStore = true;
+  const fromHash = () => {
+    const m = location.hash.match(/(?:^#|&)p=([A-Za-z0-9_-]+)/);
+    if (!m) return null;
+    try { return JSON.parse(atob(m[1].replace(/-/g, '+').replace(/_/g, '/'))); } catch (e) { return null; }
+  };
+  memory = Object.assign({}, fromHash() || {});
+  const load = () => {
+    let saved = null;
+    try { saved = JSON.parse(localStorage.getItem(STORE) || 'null'); } catch (e) { canStore = false; }
+    const carried = fromHash();
+    return Object.assign({}, saved || {}, carried || {}, memory);
+  };
+  const save = (p) => {
+    memory = p;
+    try { localStorage.setItem(STORE, JSON.stringify(p)); } catch (e) { canStore = false; }
+    carry();
+  };
+  // When the browser will not save, carry progress in the links between hunt pages.
+  const carry = () => {
+    if (canStore) return;
+    const code = btoa(JSON.stringify(memory)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    document.querySelectorAll('a[data-hunt]').forEach((a) => {
+      a.href = a.getAttribute('href').split('#')[0] + '#p=' + code;
+    });
+  };
+
+  const norm = (s) => s.toUpperCase().replace(/[^A-Z]/g, '').replace(/COUNTY$/, '');
+  const b64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
+  const keyFor = async (label, word) => {
+    const raw = await subtle.digest('SHA-256', enc.encode('c4hire-da|' + label + '|' + word));
+    return subtle.importKey('raw', raw, 'AES-GCM', false, ['decrypt']);
+  };
+  // Returns the hidden text, or null if the word is not the key.
+  const open = async (label, word, box) => {
+    const [iv, data] = box.split('.');
     try {
-      const raw = await crypto.subtle.importKey('raw', new TextEncoder().encode(phrase), 'PBKDF2', false, ['deriveKey']);
-      const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt: bytes(box.s), iterations: 120000 }, raw, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
-      const out = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: bytes(box.i) }, key, bytes(box.d));
-      return new TextDecoder().decode(out);
-    } catch { return null; }
-  }
+      const k = await keyFor(label, word);
+      const out = await subtle.decrypt({ name: 'AES-GCM', iv: b64(iv) }, k, b64(data));
+      return dec.decode(out);
+    } catch (e) { return null; }
+  };
+  const solvedThrough = (p) => { let n = 0; while (p[n + 1]) n++; return n; };
 
-  // Saved progress. Some browsers block it, so links carry the travel pass as a backup.
-  let canSave = true;
-  const read = () => { try { return localStorage.getItem(SAVE) || ''; } catch { canSave = false; return ''; } };
-  const write = (v) => { try { localStorage.setItem(SAVE, v); } catch { canSave = false; } };
-  const pass = () => { const k = Object.keys(solved).map((n) => n + solved[n].key).join('.'); return k ? btoa(k).replace(/=+$/, '') : ''; };
+  const noLocks = (el) => {
+    el.innerHTML = '<p class="note">The locks need a newer browser, or the page needs to be opened from its web address. You can still read every stop and turn in your evidence notes.</p>';
+  };
 
-  async function usePass(code) {
-    let text = '';
-    try { text = atob(code.trim()); } catch { return 0; }
-    let count = 0;
-    for (const part of text.split('.')) {
-      const m = part.match(/^(\d+)([A-Z]+)$/);
-      if (m && LOCKS[m[1]] && (solved[m[1]] || await solve(m[1], m[2]))) count++;
+  // A lock at the end of a stop.
+  document.querySelectorAll('form.lock').forEach((form) => {
+    const stop = form.dataset.stop;
+    const box = form.dataset.box;
+    const out = form.parentElement.querySelector('.reveal');
+    const msg = form.querySelector('.lock-msg');
+    if (!subtle) { noLocks(form); return; }
+    form.hidden = false;
+    const show = (html) => { out.innerHTML = html; out.hidden = false; carry(); };
+    const p = load();
+    if (p[stop]) {
+      open('stop-' + stop, p[stop], box).then((html) => { if (html) { show(html); form.querySelector('input').value = p[stop]; msg.textContent = 'Solved. The key was ' + p[stop] + '.'; } });
     }
-    return count;
-  }
-
-  async function solve(n, phrase) {
-    const found = await open(LOCKS[n].box, phrase);
-    if (!found) return false;
-    solved[n] = { key: phrase, ...JSON.parse(found) };
-    return true;
-  }
-
-  async function tryKey(n, typed) {
-    const phrase = clean(typed);
-    if (!phrase) return 'empty';
-    if (await solve(n, phrase)) { keep(); return 'one'; }
-    const master = await open(LOCKS[n].master, phrase);
-    if (!master) return 'no';
-    for (const m of Object.keys(LOCKS)) await solve(m, await open(LOCKS[m].master, phrase));
-    keep();
-    return 'all';
-  }
-  const keep = () => write(pass());
-
-  // Map
-  const NS = 'http://www.w3.org/2000/svg';
-  const make = (tag, attrs, text) => { const e = document.createElementNS(NS, tag); for (const a in attrs) e.setAttribute(a, attrs[a]); if (text) e.textContent = text; return e; };
-  function drawMap(fresh) {
-    $$('.ky').forEach((svg) => {
-      const at = (k) => $(`.counties [data-k="${k}"]`, svg);
-      const route = $('.route', svg);
-      route.replaceChildren();
-      const home = at('JEFFERSON');
-      home.classList.add('start');
-      const spots = [{ el: home, n: 'S' }];
-      $$('.lit', svg).forEach((e) => e.classList.remove('lit'));
-      Object.keys(solved).forEach((n) => { const el = at(solved[n].key); if (el) { el.classList.add('lit'); spots.push({ el, n }); } });
-      const xy = (e) => [Number(e.dataset.x), Number(e.dataset.y)];
-      spots.slice(1).forEach((s, i) => {
-        const [a, b] = xy(spots[i].el); const [c, d] = xy(s.el);
-        route.append(make('path', { class: 'line' + (String(fresh) === s.n ? ' fresh' : ''), d: `M${a},${b}L${c},${d}` }));
-      });
-      const v = svg.dataset;
-      Object.values(solved).forEach((s) => (s.points || []).forEach(([lon, lat]) => {
-        route.append(make('circle', { class: 'silver', r: 7, cx: 20 + (lon - v.x0) * v.kx, cy: 14 + (v.y1 - lat) * v.ky }));
-      }));
-      spots.forEach((s) => {
-        const [x, y] = xy(s.el);
-        const g = make('g', { class: 'mark' });
-        g.append(make('circle', { cx: x, cy: y, r: 13 }), make('text', { x, y: y + 5 }, s.n));
-        route.append(g, make('text', { class: 'name', x: Math.min(Math.max(x, 75), 925), y: y - 24 }, s.el.dataset.n));
-      });
-      svg.setAttribute('aria-label', 'Map of Kentucky counties. Found so far: ' + (spots.slice(1).map((s) => s.el.dataset.n).join(', ') || 'none') + '.');
-    });
-  }
-
-  // Pages
-  function card(n) {
-    const s = solved[n];
-    const div = document.createElement('article');
-    div.className = 'card';
-    div.innerHTML = `<h3>${s.title}</h3>${s.html}`;
-    return div;
-  }
-
-  function render(fresh) {
-    drawMap(fresh);
-    const count = Object.keys(solved).length;
-    $$('[data-count]').forEach((e) => { e.textContent = `${count} of 3 keys found.`; });
-    $$('[data-stop-state]').forEach((e) => {
-      const n = Number(e.dataset.stopState);
-      const text = solved[n] ? 'Key found' : n === 1 || solved[n - 1] ? 'Open' : 'Locked';
-      e.textContent = text;
-      e.className = 'state ' + (solved[n] ? 'done' : text === 'Open' ? 'open' : '');
-    });
-    const next = $('[data-next]');
-    if (next) {
-      const n = [1, 2, 3].find((i) => !solved[i]);
-      const code = Object.keys(solved).length;
-      next.href = n ? (code || n > 1 ? `stop-${n}.html` : 'start.html') : 'stop-3.html';
-      next.textContent = n ? (code ? `Go to Stop ${n}` : 'Start the hunt') : 'Review Stop 3';
-    }
-    const book = $('[data-notebook]');
-    if (book) { book.replaceChildren(...Object.keys(solved).map(card)); $('[data-nobook]').hidden = count > 0; }
-    $$('[data-pass]').forEach((e) => { e.value = pass(); });
-
-    if (stop) {
-      const shut = stop > 1 && !solved[stop - 1];
-      $('.gate') && ($('.gate').hidden = !shut);
-      $$('.prose > section, .toc').forEach((e) => { e.hidden = shut; });
-      const found = $('.found');
-      found.hidden = !solved[stop];
-      if (solved[stop]) $('[data-card]', found).replaceChildren(card(stop));
-    }
-    if (!canSave && count) $$('a[href]').forEach((a) => { const h = a.getAttribute('href'); if (/^(index|start|stop-\d+)\.html/.test(h)) a.href = h.split('#')[0] + '#pass=' + pass(); });
-  }
-
-  $$('form.try').forEach((form) => {
-    const n = Number(form.dataset.lock);
-    const out = $('.answer:not(.twice)', form.parentElement);
-    form.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      const button = $('button', form);
-      button.disabled = true;
-      const r = await tryKey(n, $('input', form).value);
-      button.disabled = false;
-      out.classList.toggle('no', r === 'no' || r === 'empty');
-      if (r === 'empty') { out.textContent = 'Type the name of a county first.'; return; }
-      if (r === 'no') { out.textContent = 'That key does not fit. Check the spelling, then check your work or open a hint.'; return; }
-      out.textContent = r === 'all' ? 'Every lock is open.' : 'The key fits.';
-      render(n);
-      if (n === stop) $('.found').focus();
+    form.addEventListener('submit', async (ev) => {
+      ev.preventDefault();
+      const word = norm(form.querySelector('input').value);
+      if (!word) { msg.textContent = 'Type a county name.'; return; }
+      const html = await open('stop-' + stop, word, box);
+      if (!html) { msg.textContent = word + ' does not open this lock. Check your work, or open a hint.'; return; }
+      const q = load(); q[stop] = word; save(q);
+      msg.textContent = 'Solved. The key was ' + word + '.';
+      show(html);
+      out.focus();
     });
   });
 
-  // Stop 1: number the six tasks and read the letters in order
-  const sorter = $('.sorter');
-  if (sorter) {
-    const spell = $('.spell');
-    const update = () => {
-      const row = ['_', '_', '_', '_', '_', '_'];
-      const picked = $$('select', sorter).filter((s) => s.value);
-      picked.forEach((s) => { row[s.value - 1] = s.closest('li').dataset.letter; });
-      const twice = new Set(picked.map((s) => s.value)).size < picked.length;
-      spell.textContent = row.join(' ');
-      $('.twice').textContent = twice ? 'Two tasks have the same step. Each step is used one time.' : '';
-    };
-    sorter.addEventListener('change', update);
+  // A gate at the top of a stop: the key from the stop before opens it.
+  const gate = document.querySelector('.gate');
+  if (gate && subtle) {
+    const need = gate.dataset.need;
+    const body = document.querySelector('.stop-body');
+    const p = load();
+    if (!p[need]) {
+      body.hidden = true; gate.hidden = false;
+      const form = gate.querySelector('form');
+      const msg = gate.querySelector('.lock-msg');
+      form.addEventListener('submit', async (ev) => {
+        ev.preventDefault();
+        const word = norm(form.querySelector('input').value);
+        const ok = await open('gate-' + need, word, gate.dataset.box);
+        if (ok !== 'open') { msg.textContent = 'That is not the key from Stop ' + need + '.'; return; }
+        const q = load();
+        // The key from a stop also proves every stop before it.
+        for (let i = 1; i < +need; i++) if (!q[i]) q[i] = 'SOLVED';
+        q[need] = word; save(q);
+        gate.hidden = true; body.hidden = false;
+        body.querySelector('h1').focus();
+      });
+    }
   }
 
-  $$('[data-copy]').forEach((b) => b.addEventListener('click', async () => {
-    const box = $('[data-pass]');
-    const say = $('[data-pass-say]');
-    if (!box.value) { say.textContent = 'Find a key first. Then you will have a travel pass.'; return; }
-    try { await navigator.clipboard.writeText(box.value); say.textContent = 'Copied.'; } catch { box.select(); say.textContent = 'Press Ctrl+C to copy it.'; }
-  }));
-  $$('[data-use-pass]').forEach((f) => f.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const n = await usePass($('input', f).value);
-    keep(); render();
-    $('[data-pass-say]').textContent = n ? `The pass opened ${n} ${n === 1 ? 'lock' : 'locks'}.` : 'That travel pass does not work. Copy the whole code and try again.';
-  }));
-  $$('[data-reset]').forEach((b) => b.addEventListener('click', () => {
-    if (!b.dataset.sure) { b.dataset.sure = '1'; b.textContent = 'Press again to erase'; return; }
-    try { localStorage.removeItem(SAVE); } catch {}
-    Object.keys(solved).forEach((n) => delete solved[n]);
-    delete b.dataset.sure; b.textContent = 'Start over';
-    if (location.hash) history.replaceState(null, '', location.pathname);
-    render();
-  }));
+  // The hunt map.
+  const map = document.querySelector('.hunt-map');
+  if (map) {
+    const p = load();
+    const n = solvedThrough(p);
+    const route = [];
+    map.querySelectorAll('[data-key]').forEach((g) => {
+      const stop = +g.dataset.stop;
+      const lit = stop === 0 || (p[stop] && p[stop] !== 'SOLVED') || stop <= n;
+      g.classList.toggle('lit', !!lit);
+      if (lit) route.push([stop, g.dataset.cx, g.dataset.cy]);
+    });
+    route.sort((a, b) => a[0] - b[0]);
+    const line = map.querySelector('.route');
+    if (line && route.length > 1) line.setAttribute('points', route.map((r) => r[1] + ',' + r[2]).join(' '));
+    document.querySelectorAll('.stops li[data-stop]').forEach((li) => {
+      const s = +li.dataset.stop;
+      const state = li.querySelector('.state');
+      if (!state || li.classList.contains('later')) return;
+      if (s <= n) { li.classList.add('done'); state.textContent = 'Solved'; }
+      else if (s === n + 1) { li.classList.add('open'); state.textContent = 'Open'; }
+      else { li.classList.add('shut'); state.textContent = 'Locked'; }
+    });
+    const status = document.querySelector('.progress');
+    if (status) status.textContent = n === 0 ? 'No stops solved yet. Start at the C4H office in Louisville.' : 'You have solved ' + n + ' of 20 stops.';
+    const reset = document.querySelector('.reset');
+    if (reset) {
+      reset.hidden = false;
+      reset.addEventListener('click', () => {
+        const box = document.querySelector('.reset-confirm');
+        box.hidden = false; box.querySelector('button').focus();
+      });
+      document.querySelector('.reset-confirm button').addEventListener('click', () => {
+        memory = {}; try { localStorage.removeItem(STORE); } catch (e) {}
+        location.href = location.pathname;
+      });
+    }
+  }
 
-  (async () => {
-    const link = (location.hash.match(/pass=([A-Za-z0-9+/]+)/) || [])[1];
-    const saved = read();
-    if (saved) await usePass(saved);
-    if (link) { await usePass(link); keep(); }
-    render();
-  })();
+  // The instructor's master key opens a list of every answer.
+  const teacher = document.querySelector('form.master');
+  if (teacher && subtle) {
+    teacher.hidden = false;
+    teacher.addEventListener('submit', async (ev) => {
+      ev.preventDefault();
+      const word = teacher.querySelector('input').value.trim().toLowerCase();
+      const html = await open('master', word, teacher.dataset.box);
+      const out = teacher.parentElement.querySelector('.answers');
+      out.innerHTML = html || '<p>That is not the master key.</p>';
+      out.hidden = false;
+    });
+  }
+  carry();
 })();

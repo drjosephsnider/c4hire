@@ -1,8 +1,21 @@
-# C4Hire: Business Statistics
+# C4Hire: Business Statistics and Data Analytics
 
 A Business Statistics course site by Joseph A. Snider. All 17 lessons and all 6 Excel tutorials are complete.
 
 It is plain HTML, CSS and a small JavaScript file. There is nothing to install or build. Open `index.html` to view it on your own computer.
+
+## Data Analytics: The Lost Silver Mine
+
+A second course in the `data-analytics` folder: a treasure hunt in 20 stops across Kentucky, using spreadsheets, SQL, Tableau, Python and R with the USGS mine records. Stops 1 to 3 are open. The other stops are in preparation.
+
+- `data-analytics/index.html`: hunt map and list of stops
+- `data-analytics/start.html`: the assignment, the legend, how the hunt works, and the tools
+- `data-analytics/stop-1.html` to `stop-3.html`: Area 1 WebQuests, each with a lock
+- `data-analytics/hunt.css`, `data-analytics/hunt.js`: hunt styling, locks and saved progress
+- `data-analytics/data`: Kentucky mineral sites (Excel and CSV), public domain from USGS
+- `data-analytics/img`: John Filson's 1784 map, public domain
+
+The lock answers are stored only in encrypted form. The answer key and master key are kept off GitHub.
 
 ## Where things are
 
@@ -46,17 +59,6 @@ It is plain HTML, CSS and a small JavaScript file. There is nothing to install o
 - `assets/js/site.js`: picture labels and phone directory sorting
 - `assets/video`: videos for Lessons 1 through 17 and their captions
 - `assets/img`, `assets/data`, `assets/fonts`: pictures, spreadsheets and fonts
-
-## Data Analytics course
-
-The second course is in the `data-analytics` folder. Stops 1 through 3 are complete. Stops 4 through 20 are in preparation.
-
-- `data-analytics/index.html`: hunt map, evidence notebook, and travel pass
-- `data-analytics/start.html`: the assignment, the rules, and the tools
-- `data-analytics/stop-1.html`, `stop-2.html`, `stop-3.html`: Area 1
-- `data-analytics/hunt.css`, `hunt.js`: styling and the locks
-- `data-analytics/locks.js`: encoded evidence cards. The answers are kept outside this repository
-- `data-analytics/data`: Kentucky mineral site records from the U.S. Geological Survey
 
 ## Put it on GitHub Pages
 

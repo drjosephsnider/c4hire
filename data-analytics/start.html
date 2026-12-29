@@ -3,38 +3,62 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Start here | C4Hire</title>
-<meta name="description" content="How the Data Analytics treasure hunt works and the tools you will use.">
+<title>Start here: The Lost Silver Mine | C4Hire</title>
+<meta name="description" content="Your assignment, the Swift silver mine legend, how the hunt works and the free tools for the Data Analytics course.">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/style.css">
 <link rel="stylesheet" href="hunt.css">
-<script src="locks.js" defer></script>
 <script src="hunt.js" defer></script>
 </head>
-<body>
+<body class="plain hunt">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
 <a class="brand" href="../index.html">C4Hire</a>
-<nav aria-label="Main"><ul><li><a href="../index.html">Courses</a></li><li><a href="index.html">Hunt map</a></li><li><a href="start.html" aria-current="page">Start here</a></li><li><a href="../course.html">Business Statistics</a></li></ul></nav>
+<nav aria-label="Main"><ul><li><a href="../index.html">Courses</a></li><li><a href="index.html" data-hunt>Hunt map</a></li><li><a href="start.html" data-hunt aria-current="page">Start here</a></li><li><a href="../outside.html">Consultant for Hire</a></li></ul></nav>
 </header>
 <main id="main">
-<div class="letter"><div><h1>You have a new assignment</h1>
-<p class="lead">From the director of C4H Inc.</p>
-<p>A Kentucky history museum is planning an exhibit on Swift’s lost silver mine. The museum wants to know one thing before it prints the signs: <strong>does the evidence support the legend?</strong></p>
-<p>The story comes from a journal. It says that Swift and his men mined silver in Kentucky every year from 1760 to 1769, walled up the mine, and left. When he came back he was blind and could not find it (Nickell, 1980). The Kentucky Geological Survey (n.d.) says its investigations have found nothing to support the legend.</p>
-<p>I do not want you to take anyone’s word for it, and that includes ours. Get the data, check it, and bring me a verdict you can defend.</p>
-<div class="actions"><a class="button" href="stop-1.html">Go to Stop 1</a></div></div>
-<img src="../assets/img/director.jpg" alt="The director of C4H Inc. at her desk with a laptop" width="700" height="1050"></div>
-<div class="reading"><section id="how"><h2>How the hunt works</h2><ol><li>Read the stop and do the four practice problems. You can check your own results.</li><li>Use the skill to find the key. The key is always the name of a Kentucky county.</li><li>Type the county into the lock. If it fits, the county lights up on the map and you get an evidence card.</li><li>The key opens the next stop. The third key finishes Area 1.</li><li>Write a short evidence note and turn it in on Brightspace.</li></ol><p>There is no clock and no penalty for a wrong key. Hints are free. The hunt is for practice, and your grade comes from the work you turn in on Brightspace.</p></section>
-<section><h2>What is real</h2><p>The legend is real, and so are the sources about it. The data comes from the U.S. Geological Survey (n.d.) and has 615 records of mineral sites in Kentucky. The museum, C4H Inc., and the assignment are made up for this course.</p></section>
-<section><h2>The tools</h2><p>These are the tools in the Google Data Analytics Certificate, which now teaches Python (Grow with Google, n.d.). This course adds R. All of them have a free version you can use. You only need a spreadsheet for Area 1.</p>
-<div class="scroll" tabindex="0" role="region" aria-label="Tools used in the course"><table class="fit"><thead><tr><th scope="col">Tool</th><th scope="col">What you will use it for</th><th scope="col">Areas</th></tr></thead><tbody><tr><th scope="row">Google Sheets or Microsoft Excel</th><td>Looking at, cleaning, and counting data</td><td>1, 3, 4</td></tr><tr><th scope="row">SQL in <a href="https://docs.cloud.google.com/bigquery/docs/sandbox">BigQuery sandbox</a></th><td>Asking questions of tables</td><td>2, 3, 4</td></tr><tr><th scope="row"><a href="https://help.tableau.com/current/pro/desktop/en-us/public_faq.htm">Tableau Public</a></th><td>Charts and dashboards. Anything you save there can be seen by the public.</td><td>5</td></tr><tr><th scope="row">Python</th><td>Analysis and charts in code</td><td>6</td></tr><tr><th scope="row">R in <a href="https://posit.cloud/plans/free">Posit Cloud</a></th><td>Analysis, charts, and reports in code</td><td>6</td></tr></tbody></table></div>
-<p class="note">This course is not affiliated with or endorsed by Google.</p></section>
-<section class="refs"><h2>Credits &amp; References</h2><p>Grow with Google. (n.d.). <cite>Google Data Analytics Certificate</cite>. Google. <a href="https://grow.google/certificates/data-analytics/">https://grow.google/certificates/data-analytics/</a></p><p>Kentucky Geological Survey. (n.d.). <cite>Jonathon Swift silver mines</cite>. University of Kentucky. <a href="https://www.uky.edu/KGS/rocksmineral/legendJonathonSwift.php">https://www.uky.edu/KGS/rocksmineral/legendJonathonSwift.php</a></p><p>Nickell, J. (1980). Uncovered: The fabulous silver mines of Swift and Filson. <cite>The Filson Club History Quarterly, 54</cite>(4), 325-345. <a href="https://filsonhistorical.org/wp-content/uploads/publicationpdfs/54-4-2_Uncovered-the-Fabulous-Silver-Mines-of-Swift-and-Filson_Nickell-Joe.pdf">https://filsonhistorical.org/wp-content/uploads/publicationpdfs/54-4-2_Uncovered-the-Fabulous-Silver-Mines-of-Swift-and-Filson_Nickell-Joe.pdf</a></p><p>U.S. Geological Survey. (n.d.). <cite>Mineral Resources Data System (MRDS)</cite> [Data set]. <a href="https://mrdata.usgs.gov/mrds/">https://mrdata.usgs.gov/mrds/</a></p></section></div>
+<div class="lesson">
+<nav class="toc" aria-label="On this page"><ul><li><a href="#assignment">The assignment</a></li><li><a href="#legend">The legend</a></li><li><a href="#how">How the hunt works</a></li><li><a href="#tools">Tools</a></li><li><a href="#data">The data</a></li><li><a href="#credits">Credits</a></li></ul></nav>
+<header><p class="label">Data Analytics: Start here</p>
+<h1>The Lost Silver Mine</h1>
+<p class="lead">Your assignment from C4H, how the hunt works, and the free tools you will use.</p></header>
+<div class="prose">
+<section id="assignment"><h2>The assignment</h2>
+<div class="brief"><img src="../assets/img/director.jpg" alt="The director of C4H Inc." width="480" height="480">
+<div><p class="says">"We have a new client. A history museum is planning an exhibit on Swift's lost silver mine, and they want to know what the records really show. I want you on it."</p>
+<p>The director of C4H Inc. hands you the job. The museum wants three things: the story of the legend, what the government mine records say about silver in Kentucky, and a plain verdict they can put on the wall.</p></div></div>
+<p>The museum is made up for this course. The legend, the old map and the mine records are real.</p></section>
+<section id="legend"><h2>The legend</h2>
+<figure class="letter-old"><img src="img/filson-1784.jpg" alt="John Filson's 1784 hand-drawn map of Kentucky, showing rivers, salt licks and the counties of the time" width="1200" height="1353"><figcaption>John Filson's map of Kentucky, 1784 (Filson, 1784). Public domain, Library of Congress.</figcaption></figure>
+<p>For about two hundred years, people in eastern Kentucky have told the story of a man named Jonathan Swift and his lost silver mines. A journal said to be his tells of trips into Kentucky from June 21, 1760, until late 1769, when his party "carried in supplies and took out silver bars and minted coins" (Nickell, 1980, p. 325). In the story, Swift walled up the mine, went away, and came back years later blind and unable to find it.</p>
+<p>John Filson, who drew the first map of Kentucky, recorded a claim to 1,000 acres in 1788 that was said to hold Swift's mine (Nickell, 1980). That record has made some people believe the legend.</p>
+<p>The Kentucky Geological Survey says it has had hundreds of questions about the mines from every county in eastern Kentucky, and that its investigations "found nothing to substantiate this legend" (Kentucky Geological Survey, n.d.). You will not take their word for it, or the legend's. You will look at the records yourself.</p></section>
+<section id="how"><h2>How the hunt works</h2>
+<ol><li>There are 20 stops in 7 areas. The areas follow the six steps of a data analysis: Ask, Prepare, Process, Analyze, Share and Act (Google, n.d.), with a stop for code before the last one.</li>
+<li>Each stop is a WebQuest. Read it, work the practice problems, and check your results.</li>
+<li>At the end of each stop there is a lock. The key is always the name of a Kentucky county. Type it in, and the county lights up on the hunt map and the next stop opens.</li>
+<li>Each lock has three hints and the worked steps. Use them when you need them. They never show the key itself, so you still have to do the last step.</li>
+<li>Each lock also gives you an evidence card. Keep them. You will need them for your verdict at Stop 20.</li>
+<li>Your keys are saved in this browser. On a different computer, type the key from your last solved stop at the next stop and you can go on from there.</li></ol>
+<p>The locks are part of the game. They are not a test, and they do not go to your grade. What counts is the evidence note you turn in to Brightspace for each stop: the claim, what the data show, and the limits of the data.</p>
+<p>Why a game? Two reviews of many studies found that game elements helped students learn, by a small to medium amount (Sailer &amp; Homner, 2020; Dai et al., 2025). The combination of rules and goals, challenge, and mystery had the largest effect in one of them (Dai et al., 2025). A treasure hunt has all three.</p>
+<p><a class="button" href="stop-1.html" data-hunt>Go to Stop 1</a></p></section>
+<section id="tools"><h2>Tools</h2>
+<p>You will use the same kinds of tools as the Google Data Analytics Certificate: spreadsheets, SQL, Tableau, presentations and Python (Coursera, n.d.). The certificate no longer covers R (Coursera, n.d.), so this course adds it. Everything here is free. This course is not affiliated with or endorsed by Google.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Tools"><table><thead><tr><th scope="col">Tool</th><th scope="col">What to use</th><th scope="col">Stops</th></tr></thead><tbody><tr><th scope="row">Spreadsheets</th><td>Google Sheets (free with a Google account) or Microsoft Excel</td><td>1 to 4, 7, 10, 12</td></tr><tr><th scope="row">SQL</th><td>BigQuery sandbox, free with a Google account and no credit card</td><td>6, 8, 11</td></tr><tr><th scope="row">Tableau</th><td>Tableau Public, free. Anything you save there is public.</td><td>14, 15</td></tr><tr><th scope="row">Python</th><td>A free online notebook, with the pandas library</td><td>16, 17</td></tr><tr><th scope="row">R</th><td>Posit Cloud, free plan, with the tidyverse</td><td>18, 19</td></tr><tr><th scope="row">Presentations</th><td>Google Slides or PowerPoint</td><td>15, 20</td></tr></tbody></table></div>
+<p>You only need a spreadsheet for Area 1.</p></section>
+<section id="data"><h2>The data</h2>
+<p>The hunt uses the Kentucky records from the Mineral Resources Data System, a list of mines, prospects and mineral finds kept by the U.S. Geological Survey (U.S. Geological Survey, n.d.). There are 615 Kentucky records. The file is left the way USGS published it, mistakes and all, because cleaning it is part of the course.</p>
+<ul><li><a href="data/kentucky-mineral-sites.xlsx">Kentucky mineral sites (Excel)</a>, with a data dictionary sheet</li><li><a href="data/kentucky-mineral-sites.csv">Kentucky mineral sites (CSV)</a>, for Google Sheets, SQL, Python and R</li></ul>
+<p>USGS says the database has had no regular updates since 2011, so treat it as a record of what was known then.</p></section>
+<section id="credits" class="refs"><h2>Credits &amp; References</h2>
+<p style="padding:0;text-indent:0">The assignment and the museum are made up. The photo of the director is from the Consultant for Hire role-play. The map is public domain. The concepts can also be found in the following references:</p>
+<p>Coursera. (n.d.). <cite>Google Data Analytics Professional Certificate</cite>. Retrieved December 29, 2026, from <a href="https://www.coursera.org/google-certificates/google-data-analytics">https://www.coursera.org/google-certificates/google-data-analytics</a></p><p>Dai, W.-A., Xu, W., &amp; Xing, Q.-W. (2025). Gamified learning impact: A meta-analysis of game element combinations on students&#8217; learning outcomes. <cite>Educational Technology Research and Development, 73</cite>(4), 2617-2643. <a href="https://doi.org/10.1007/s11423-025-10493-y">https://doi.org/10.1007/s11423-025-10493-y</a></p><p>Filson, J. (1784). <cite>This map of Kentucke</cite> [Map]. Library of Congress. <a href="https://www.loc.gov/item/73691819/">https://www.loc.gov/item/73691819/</a></p><p>Google. (n.d.). <cite>What is data analytics?</cite> Grow with Google. Retrieved December 29, 2026, from <a href="https://grow.google/grow-your-career/articles/what-is-data-analytics/">https://grow.google/grow-your-career/articles/what-is-data-analytics/</a></p><p>Kentucky Geological Survey. (n.d.). <cite>Jonathon Swift silver mines</cite>. University of Kentucky. <a href="https://www.uky.edu/KGS/rocksmineral/legendJonathonSwift.php">https://www.uky.edu/KGS/rocksmineral/legendJonathonSwift.php</a></p><p>Nickell, J. (1980). Uncovered: The fabulous silver mines of Swift and Filson. <cite>The Filson Club History Quarterly, 54</cite>(4), 325-346. <a href="https://filsonhistorical.org/wp-content/uploads/publicationpdfs/54-4-2_Uncovered-the-Fabulous-Silver-Mines-of-Swift-and-Filson_Nickell-Joe.pdf">https://filsonhistorical.org/wp-content/uploads/publicationpdfs/54-4-2_Uncovered-the-Fabulous-Silver-Mines-of-Swift-and-Filson_Nickell-Joe.pdf</a></p><p>Sailer, M., &amp; Homner, L. (2020). The gamification of learning: A meta-analysis. <cite>Educational Psychology Review, 32</cite>(1), 77-112. <a href="https://doi.org/10.1007/s10648-019-09498-w">https://doi.org/10.1007/s10648-019-09498-w</a></p><p>U.S. Geological Survey. (n.d.). <cite>Mineral Resources Data System (MRDS)</cite>. Retrieved December 29, 2026, from <a href="https://mrdata.usgs.gov/mrds/">https://mrdata.usgs.gov/mrds/</a></p></section>
+</div></div>
 </main>
 <footer class="site-footer">
-<p>&copy; 2026 C4Hire. Newly Designed by Joseph A. Snider.</p>
+<p>&copy; 2026 C4Hire. Newly Designed by Joseph A. Snider. This course is not affiliated with or endorsed by Google.</p>
 </footer>
 </body>
 </html>
