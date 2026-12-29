@@ -1,0 +1,144 @@
+WEBVTT
+
+00:00.600 --> 00:02.410
+Cleaning in a spreadsheet.
+
+00:02.760 --> 00:05.390
+In this video, you
+will fix extra spaces,
+
+00:05.580 --> 00:08.450
+a blank cell, and cells
+that hold two things.
+
+00:09.140 --> 00:10.450
+Here is an example.
+
+00:10.800 --> 00:12.690
+A summer camp has a sign-up list.
+
+00:12.800 --> 00:16.790
+There is one row for each camper,
+with an activity and a backup choice.
+
+00:17.600 --> 00:20.070
+Before you fix anything, save a copy.
+
+00:20.360 --> 00:24.220
+Put each fix in a new column, so
+you can see the old value next to
+
+00:24.220 --> 00:24.950
+the new one.
+
+00:25.960 --> 00:27.490
+Look at Dee Park.
+
+00:27.780 --> 00:31.220
+There are two spaces in the name,
+and a search with one space will
+
+00:31.220 --> 00:32.190
+not find it.
+
+00:32.380 --> 00:34.930
+The TRIM function takes
+out the extra space.
+
+00:35.820 --> 00:39.130
+Cal Dean has no activity,
+but he has a backup choice.
+
+00:39.580 --> 00:42.500
+This formula says, if the
+activity is filled in,
+
+00:42.500 --> 00:43.070
+use it.
+
+00:43.120 --> 00:44.590
+If not, use the backup.
+
+00:45.080 --> 00:46.370
+Now Cal has canoe.
+
+00:47.160 --> 00:49.900
+That is your rule, not
+something Cal told you.
+
+00:49.900 --> 00:51.070
+So write it down.
+
+00:51.900 --> 00:53.450
+Now look at Ben and Eli.
+
+00:53.760 --> 00:56.150
+Each one has two
+activities in one cell.
+
+00:56.480 --> 01:00.240
+If you count the cells that
+say swim, you only find Ana.
+
+01:00.240 --> 01:01.030
+Split them.
+
+01:01.380 --> 01:05.910
+In Google Sheets, open the data menu
+and choose split text to columns.
+
+01:06.020 --> 01:08.830
+In Excel, it is called
+text to columns.
+
+01:09.120 --> 01:11.070
+Now each cell holds one thing.
+
+01:11.560 --> 01:12.790
+One thing to watch.
+
+01:13.000 --> 01:14.600
+There is a space after the comma.
+
+01:14.600 --> 01:17.830
+If it stays, it ends
+up in front of swim,
+
+01:17.960 --> 01:19.490
+and your count will miss it.
+
+01:19.620 --> 01:23.290
+Replace the comma and space with
+just a comma before you split.
+
+01:24.720 --> 01:26.090
+Count before and after.
+
+01:26.360 --> 01:28.360
+Swim goes from one to three.
+
+01:28.360 --> 01:31.990
+The total is now eight, but
+there are only six campers.
+
+01:32.120 --> 01:35.070
+That is right, because two of
+them picked two activities.
+
+01:36.120 --> 01:37.070
+Save a copy.
+
+01:37.440 --> 01:39.190
+Put each fix in a new column.
+
+01:39.500 --> 01:41.050
+Keep one thing in each cell.
+
+01:41.460 --> 01:45.710
+Then count before and after, and
+be able to explain the change.
+
+01:46.160 --> 01:48.190
+Now try it yourself
+with the mine records.
+

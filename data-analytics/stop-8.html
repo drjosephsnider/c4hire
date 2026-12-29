@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stop 8: Cleaning with SQL | C4Hire</title>
+<meta name="description" content="Stop 8 of the Lost Silver Mine hunt: clean data in BigQuery with IS NULL, COALESCE, TRIM, CAST and CASE.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="hunt.css">
+<script src="hunt.js" defer></script>
+</head>
+<body class="plain hunt">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="../index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="../index.html">Courses</a></li><li><a href="index.html" data-hunt>Hunt map</a></li><li><a href="start.html" data-hunt>Start here</a></li><li><a href="../outside.html">Consultant for Hire</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="gate" data-need="7" data-box="Nbp8VQ/PbfSP0ezj./Tdvum/sZVVbIBtOMeMFX5HM0b0=" hidden>
+<p class="label">Stop 8 is locked</p>
+<h1 tabindex="-1">Solve Stop 7 first</h1>
+<p>This stop opens with the key from <a href="stop-7.html" data-hunt>Stop 7</a>. If you solved it on another computer, type that key here.</p>
+<form><label for="gate8">Key from Stop 7</label><input id="gate8" autocomplete="off" spellcheck="false"><button class="button" type="submit">Open Stop 8</button><p class="lock-msg" role="status"></p></form>
+</div><div class="lesson stop-body">
+<nav class="toc" aria-label="On this page"><ul><li><a href="#introduction">Introduction</a></li><li><a href="#task">Task</a></li><li><a href="#process">Process</a></li><li><a href="#lock">The lock</a></li><li><a href="#evaluation">Evaluation</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#credits">Credits</a></li></ul></nav>
+<header><p class="label">Stop 8 of 20: Assay Office, Lewis County</p>
+<h1 tabindex="-1">Cleaning with SQL</h1>
+<p class="lead">A WebQuest on missing values, text and types in BigQuery, and on building a clean table from a raw one.</p></header>
+<div class="prose">
+<section id="introduction"><h2>Introduction</h2>
+<p>At Stop 7 you cleaned the file with formulas. In SQL you write the cleaning as a query. The query is a record of what you did, and you can run it again if the file changes.</p>
+<p>A blank in a database is usually a <strong>NULL</strong>, which means the value is missing. NULL is not zero and it is not an empty word. If you ask whether NULL equals something, the answer is not true or false. It is unknown (Codd, 1979). So <code>= NULL</code> never finds anything. Use <code>IS NULL</code>.</p>
+<p>These do the cleaning:</p>
+<ul><li><code>COALESCE(a, b, c)</code> gives the first value that is not NULL.</li>
+<li><code>NULLIF(a, '')</code> turns an empty piece of text into NULL.</li>
+<li><code>TRIM(a)</code> takes spaces off both ends. In BigQuery it does not fix extra spaces in the middle. For that, use <code>REPLACE</code>.</li>
+<li><code>LOWER(a)</code> makes every letter small, so capital letters do not matter.</li>
+<li><code>CAST(a AS STRING)</code> changes the type. An ID number should be text, because you would never add it up.</li>
+<li><code>CASE</code> gives each row a label. It goes down the list and stops at the first line that is true (Google Cloud, n.d.-a).</li></ul>
+<p>The free sandbox does not let you change rows that are already in a table (Google Cloud, n.d.-b). That suits us. You will leave the raw table alone and make a clean one from it.</p></section>
+<section id="task"><h2>The Task</h2>
+<p>In this stop, you will be able to:</p>
+<ol><li>Find missing values with IS NULL</li><li>Fill, trim and change the type of a column in a query</li><li>Make a clean table and group its rows with CASE</li></ol></section>
+<section id="process"><h2>The Process</h2>
+<p>First run the video. Then open BigQuery and work the practice problems. The video uses a plant nursery that is made up, so you will do your own work on the practice problems and the lock.</p><div class="video"><video controls preload="metadata" playsinline poster="img/sql-cleaning-poster.jpg" aria-label="Cleaning with SQL"><source src="video/sql-cleaning.mp4" type="video/mp4"><track kind="captions" src="video/sql-cleaning.vtt" srclang="en" label="English" default></video></div>
+<p><a href="sql-cleaning-transcript.html" data-hunt>Read the transcript</a>, which also describes what is shown on screen. The video is 1 minute and 44 seconds long and uses a computer-generated voice.</p><p>You need the <code>hunt.sites</code> table you loaded at <a href="stop-6.html" data-hunt>Stop 6</a>. If it has been more than 60 days, the sandbox has deleted it, so load the file again.</p><div class="problem"><h3>Practice problem 1</h3>
+<p>Count the records where <code>commod1</code> is missing. Try it first with <code>= NULL</code>. Then try it with <code>IS NULL</code>.</p>
+<details><summary>Check your results</summary><pre><code>SELECT COUNT(*)
+FROM hunt.sites
+WHERE commod1 IS NULL OR commod1 = ''</code></pre><p>With <code>= NULL</code> you get 0. With the query above you get 51, the same as in your spreadsheet at Stop 7. The second part, <code>commod1 = ''</code>, is there in case your blanks were loaded as empty text and not as NULL.</p></details></div><div class="problem"><h3>Practice problem 2</h3>
+<p>Make a clean table. Type this query and run it. Then write a second query to check that the new table has all of its rows.</p><pre><code>CREATE OR REPLACE TABLE hunt.sites_clean AS
+SELECT
+  CAST(dep_id AS STRING) AS dep_id,
+  REPLACE(TRIM(site_name), '  ', ' ') AS site_name,
+  county, dev_stat, commod1,
+  COALESCE(NULLIF(commod1, ''),
+           NULLIF(commod2, ''),
+           NULLIF(commod3, '')) AS main_mineral
+FROM hunt.sites</code></pre><p>In the REPLACE line, there are two spaces inside the first pair of quotes and one inside the second.</p><p>How many records have Fluor anywhere in <code>main_mineral</code>? How many have it in <code>commod1</code>?</p>
+<details><summary>Check your results</summary><pre><code>SELECT COUNT(*)
+FROM hunt.sites_clean</code></pre><p>The new table has 615 rows, the same as the raw one. For the second part:</p><pre><code>SELECT COUNT(*)
+FROM hunt.sites_clean
+WHERE main_mineral LIKE '%Fluor%'</code></pre><p>The answer is 166. Change <code>main_mineral</code> to <code>commod1</code> and it is 128. Both match Stop 7.</p><p>If BigQuery will not make the table, take out the first line and run the rest. Then choose <strong>Save results</strong>, then <strong>BigQuery table</strong>, and name it <code>sites_clean</code>.</p></details></div><div class="problem"><h3>Practice problem 3</h3>
+<p>The minerals have many labels: Clay, Ball Clay, Fire Clay (Refractory). Use CASE to put them in groups. <code>GROUP BY</code> gives you one count for each group. You will use it more at Stop 11.</p><pre><code>SELECT
+  CASE
+    WHEN LOWER(main_mineral) LIKE '%clay%' THEN 'Clay'
+    WHEN LOWER(main_mineral) LIKE '%fluor%' THEN 'Fluorspar'
+    WHEN LOWER(main_mineral) LIKE '%stone%' THEN 'Stone'
+    WHEN LOWER(main_mineral) LIKE '%sand%' THEN 'Sand and gravel'
+    ELSE 'Other'
+  END AS mineral_group,
+  COUNT(*) AS records
+FROM hunt.sites_clean
+GROUP BY mineral_group
+ORDER BY records DESC</code></pre><p>Do the groups add up to 615? What would happen to the Stone group without LOWER?</p>
+<details><summary>Check your results</summary><div class="scroll" tabindex="0" role="region" aria-label="Mineral groups"><table class="fit"><thead><tr><th scope="col">Group</th><th scope="col">Records</th></tr></thead><tbody><tr><th scope="row">Clay</th><td>173</td></tr><tr><th scope="row">Fluorspar</th><td>166</td></tr><tr><th scope="row">Stone</th><td>134</td></tr><tr><th scope="row">Other</th><td>93</td></tr><tr><th scope="row">Sand and gravel</th><td>49</td></tr></tbody></table></div><p>They add up to 615. Every record is in one group and only one.</p><p>Without LOWER, and with a capital S in Stone, the Stone group drops to 130. It misses the four that say Limestone, because the s in Limestone is small.</p><p>One record lists both fire clay and stone. It went into Clay because that line comes first. The order of the lines is a choice you make, so write it down.</p></details></div><div class="lockbox" id="lock">
+<h3>The lock for Stop 8</h3>
+<p>The 51 records with a blank <code>commod1</code> were left out of every count you made with that column. Most of them are old mines and prospects. But one has the development status Producer.</p>
+<p>Write a query on your clean table that lists the <code>site_name</code>, <code>county</code> and <code>main_mineral</code> of that record. You need two conditions. Its county is the key.</p>
+<form class="lock" data-stop="8" data-box="Q1UNvimxZ8iSIRyB.ZzXG19DTDETjTGR2yhsmn4rlDGnLxnWfkngy7YbdCq8Kt6V8gFYFLG7yr2JJdIhNUcS7jUY4jvqaJQ5DubnixfcF3ZGnFzQbUsHMj7iFaXrMndgZxWPDskvxWySsgO0GYtlrxVdO+B0KOvMcHafgaHbe+PDOC0S7/1+bjNlFcaCdPfJuQyWrapDj/x6xzxVwDr0oun3kNUMD4r5FBFh00AYemmidA38GHcJYoBPEeLtG/GO6RsIK1NoUwWX1iiXJjQGL11ObjSKu7CjVpBiyQqbZ7R2cO7U8w5Qq2nLuFmoOarzlWV3A05b9r0gv0R9/LeaUyA3UkQU3CUaKuIL07uMs7JPViMt3sClwUl5Nov8rQGMo1QGkVz6aLpDQcsvds+nb2/Yts/Rj32O87Wsa9q0pgxiHo0SXL/OkqLqHOBSdpqozFjkF6YakDHPD5DpJyjs8GE6aluevy2doeVZOC2LcO9atA1nAkqCeaqgQE6ie051h2BFcE2hbTSk1jxfgsb+OMtAWd0G2CUQ1wvqBbE/B/Rzdwb5lZPIV/QoDCTUChTFsWfhf245PKFzIUYBgrPBc/f4Eu87c/NWUAOE80mV3FOllyX+Zl0Qfy0QOnX/wSwsEuJppA14NDgF2iPTUNyYNcRjQ7j43ujJQ5Nk3AUoWM9KeFwL7vrz7Xmc5PLsibqmRQyOE2YwHkOi99AOTxAEOx3PISWngxJaUYm9RebtJ1Q4FDt3O6YlG0zTGhHENk8CNSdRa6aYiT7I7ngCQf57edc2jektejwP5tDU6Qecf6mZfpLGu3m7rwNo8mZ2EZLQyzfdQC5LJj6d6GPgA+M1WnCzhHBlDdYssB31xQ8Y=" hidden>
+<label for="key8">Key (a Kentucky county)</label>
+<input id="key8" autocomplete="off" spellcheck="false" autocapitalize="characters">
+<button class="button" type="submit">Try the key</button>
+<p class="lock-msg" role="status"></p>
+</form>
+<noscript><p class="note">Turn on JavaScript to use the lock. You can still do the work and turn in your evidence note.</p></noscript>
+<div class="reveal" tabindex="-1" hidden></div>
+<div class="hints"><details><summary>Hint 1</summary><div><p>Join two conditions with <code>AND</code>. One is about <code>commod1</code> and the other is about <code>dev_stat</code>.</p></div></details><details><summary>Hint 2</summary><div><p>The second condition is <code>dev_stat = 'Producer'</code>. That does not match Past Producer, because the text has to be the same all the way through.</p></div></details><details><summary>Hint 3</summary><div><p>If you use OR and AND together, put the OR part in parentheses: <code>(commod1 IS NULL OR commod1 = '')</code>.</p></div></details><details><summary>Worked steps</summary><div><ol><li>Open a blank query and type this:<pre><code>SELECT site_name, county, main_mineral
+FROM hunt.sites_clean
+WHERE (commod1 IS NULL OR commod1 = '')
+  AND dev_stat = 'Producer'</code></pre></li><li>Click Run. You should get one row.</li><li>Read the county. That is the key.</li></ol></div></details></div>
+</div><p>Write your evidence note for this stop and turn it in to Brightspace. Use three sentences:</p><ol><li>The claim: what the legend, or the question, says.</li><li>What the data show.</li><li>The limits: what the data cannot tell you.</li></ol></section>
+<section id="evaluation"><h2>Evaluation</h2>
+<p>There is a maximum of 8 points for this stop. Turn in your evidence note to Brightspace.</p><div class="scroll" tabindex="0" role="region" aria-label="Scoring rubric"><table><thead><tr><th scope="col">Objective</th><th scope="col">Beginning<br>1</th><th scope="col">Developing<br>2</th><th scope="col">Accomplished<br>3</th><th scope="col">Exemplary<br>4</th><th scope="col">Score</th></tr></thead><tbody><tr><th scope="row">Write the cleaning query</th><td>For 0 or 1 of the practice problems, the student can accurately write a query that finds, fills and labels the values.</td><td>For 2 of the practice problems, the student can accurately write a query that finds, fills and labels the values.</td><td>For 3 of the practice problems, the student can accurately write a query that finds, fills and labels the values.</td><td>For 3 practice problems and the evidence note, the student can accurately write a query that finds, fills and labels the values.</td><td>1-4</td></tr><tr><th scope="row">Check the clean table</th><td>For 0 or 1 of the practice problems, the student can accurately show that no rows were lost and explain the groups.</td><td>For 2 of the practice problems, the student can accurately show that no rows were lost and explain the groups.</td><td>For 3 of the practice problems, the student can accurately show that no rows were lost and explain the groups.</td><td>For 3 practice problems and the evidence note, the student can accurately show that no rows were lost and explain the groups.</td><td>1-4</td></tr></tbody><tfoot><tr><th scope="row" colspan="5">Total</th><td>2-8</td></tr></tfoot></table></div></section>
+<section id="conclusion"><h2>Conclusion</h2>
+<p>To master cleaning in SQL, a person needs to know how NULL behaves, build a new table instead of changing the old one, and check that every row is still there. Save your queries. They are the record of what you did.</p>
+<p>If you reached at least a score of 6 from the rubric above, you are ready to move to the next stop. If not, work the practice problems again.</p>
+<p><a class="button" href="index.html" data-hunt>Back to the hunt map</a></p></section>
+<section id="credits" class="refs"><h2>Credits &amp; References</h2>
+<p style="padding:0;text-indent:0">The practice problems and the video are original material. The plant nursery in the video is made up. The mine data is from the U.S. Geological Survey and is public domain. The concepts can also be found in the following references:</p>
+<p>Codd, E. F. (1979). Extending the database relational model to capture more meaning. <cite>ACM Transactions on Database Systems, 4</cite>(4), 397-434. <a href="https://doi.org/10.1145/320107.320109">https://doi.org/10.1145/320107.320109</a></p><p>Google Cloud. (n.d.-a). <cite>Conditional expressions</cite>. Retrieved December 29, 2026, from <a href="https://cloud.google.com/bigquery/docs/reference/standard-sql/conditional_expressions">https://cloud.google.com/bigquery/docs/reference/standard-sql/conditional_expressions</a></p><p>Google Cloud. (n.d.-b). <cite>Try BigQuery using the sandbox</cite>. Retrieved December 29, 2026, from <a href="https://cloud.google.com/bigquery/docs/sandbox">https://cloud.google.com/bigquery/docs/sandbox</a></p></section>
+</div></div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2026 C4Hire. Newly Designed by Joseph A. Snider. This course is not affiliated with or endorsed by Google.</p>
+</footer>
+</body>
+</html>

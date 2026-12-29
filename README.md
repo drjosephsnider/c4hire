@@ -6,13 +6,13 @@ It is plain HTML, CSS and a small JavaScript file. There is nothing to install o
 
 ## Data Analytics: The Lost Silver Mine
 
-A second course in the `data-analytics` folder: a treasure hunt in 20 stops across Kentucky, using spreadsheets, SQL, Tableau, Python and R with the USGS mine records. Stops 1 to 6 are open. The other stops are in preparation.
+A second course in the `data-analytics` folder: a treasure hunt in 20 stops across Kentucky, using spreadsheets, SQL, Tableau, Python and R with the USGS mine records. Stops 1 to 9 are open. The other stops are in preparation.
 
 - `data-analytics/index.html`: hunt map and list of stops
 - `data-analytics/start.html`: the assignment, the legend, how the hunt works, and the tools
-- `data-analytics/stop-1.html` to `stop-6.html`: WebQuests for Areas 1 and 2, each with a lock
-- `data-analytics/video`: training videos for Stops 1 to 6 and their captions
-- `data-analytics/six-steps-transcript.html`, `data-questions-transcript.html`, `spreadsheet-basics-transcript.html`, `sources-bias-privacy-transcript.html`, `tables-keys-metadata-transcript.html`, `first-sql-query-transcript.html`: video transcripts for Stops 1 to 6
+- `data-analytics/stop-1.html` to `stop-9.html`: WebQuests for Areas 1 to 3, each with a lock
+- `data-analytics/video`: training videos for Stops 1 to 9 and their captions
+- `data-analytics/six-steps-transcript.html`, `data-questions-transcript.html`, `spreadsheet-basics-transcript.html`, `sources-bias-privacy-transcript.html`, `tables-keys-metadata-transcript.html`, `first-sql-query-transcript.html`, `spreadsheet-cleaning-transcript.html`, `sql-cleaning-transcript.html`, `cleaning-log-transcript.html`: video transcripts for Stops 1 to 9
 - `data-analytics/hunt.css`, `data-analytics/hunt.js`: hunt styling, locks and saved progress
 - `data-analytics/data`: Kentucky mineral sites (Excel and CSV), public domain from USGS, and a list of the 120 counties (CSV), public domain from the U.S. Census Bureau
 - `data-analytics/img`: John Filson's 1784 map, public domain
