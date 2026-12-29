@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stop 16: Python and pandas | C4Hire</title>
+<meta name="description" content="Stop 16 of the Lost Silver Mine hunt: read, filter and group data with Python and pandas in a free notebook.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="hunt.css">
+<script src="hunt.js" defer></script>
+</head>
+<body class="plain hunt">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="../index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="../index.html">Courses</a></li><li><a href="index.html" data-hunt>Hunt map</a></li><li><a href="start.html" data-hunt>Start here</a></li><li><a href="../outside.html">Consultant for Hire</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="gate" data-need="15" data-box="38qeA3BK+7WaDJdY.ril+XxplAWK1LoB5V3SDlf5/mWM=" hidden>
+<p class="label">Stop 16 is locked</p>
+<h1 tabindex="-1">Solve Stop 15 first</h1>
+<p>This stop opens with the key from <a href="stop-15.html" data-hunt>Stop 15</a>. If you solved it on another computer, type that key here.</p>
+<form><label for="gate16">Key from Stop 15</label><input id="gate16" autocomplete="off" spellcheck="false"><button class="button" type="submit">Open Stop 16</button><p class="lock-msg" role="status"></p></form>
+</div><div class="lesson stop-body">
+<nav class="toc" aria-label="On this page"><ul><li><a href="#introduction">Introduction</a></li><li><a href="#task">Task</a></li><li><a href="#process">Process</a></li><li><a href="#lock">The lock</a></li><li><a href="#evaluation">Evaluation</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#credits">Credits</a></li></ul></nav>
+<header><p class="label">Stop 16 of 20: Machine Shop, Johnson County</p>
+<h1 tabindex="-1">Python and pandas</h1>
+<p class="lead">A WebQuest on doing with code what you have done with a spreadsheet and SQL.</p></header>
+<div class="prose">
+<section id="introduction"><h2>Introduction</h2>
+<p>You have done this work with a mouse and with SQL. Now you will write it as code. Code is a list of steps in the order you did them. If someone asks how you got a number, you can show them, and they can run it again.</p>
+<p><strong>Python</strong> is a programming language. <strong>pandas</strong> is a free set of tools for Python that was made for working with tables of data (McKinney, 2010). A table in pandas is called a <strong>DataFrame</strong>. It has rows and columns, like a sheet.</p>
+<p>You will write it in a <strong>notebook</strong>. A notebook has boxes called cells. Some hold code and some hold your notes, and the result shows up under the code. Put one step in each cell, and write down why you did it as well as what you did (Rule et al., 2019).</p>
+<p>You already know most of the ideas:</p><div class="scroll" tabindex="0" role="region" aria-label="The same step in three tools"><table><thead><tr><th scope="col">What you want</th><th scope="col">Spreadsheet</th><th scope="col">SQL</th><th scope="col">pandas</th></tr></thead><tbody><tr><th scope=row>Pick rows</th><td>Filter</td><td><code>WHERE</code></td><td><code>sites[sites['county'] == 'Pike']</code></td></tr><tr><th scope=row>Count each value</th><td>Pivot table</td><td><code>GROUP BY</code> and <code>COUNT(*)</code></td><td><code>sites['county'].value_counts()</code></td></tr><tr><th scope=row>Summarize groups</th><td>Pivot table</td><td><code>GROUP BY</code></td><td><code>sites.groupby('county')</code></td></tr><tr><th scope=row>Sort</th><td>Sort</td><td><code>ORDER BY</code></td><td><code>.sort_values()</code></td></tr></tbody></table></div></section>
+<section id="task"><h2>The Task</h2>
+<p>In this stop, you will be able to:</p>
+<ol><li>Read a CSV file into pandas and check its size</li><li>Filter and count rows with code</li><li>Group rows and sort the result</li></ol></section>
+<section id="process"><h2>The Process</h2>
+<p>First run the video. Then set up your notebook and work the practice problems. The video uses a coffee cart that is made up, so you will do your own work on the practice problems and the lock.</p><div class="video"><video controls preload="metadata" playsinline poster="img/python-pandas-poster.jpg" aria-label="Python and pandas"><source src="video/python-pandas.mp4" type="video/mp4"><track kind="captions" src="video/python-pandas.vtt" srclang="en" label="English" default></video></div>
+<p><a href="python-pandas-transcript.html" data-hunt>Read the transcript</a>, which also describes what is shown on screen. The video is 1 minute and 35 seconds long and uses a computer-generated voice.</p><h3>Set up your notebook</h3>
+<p>Google Colab is a notebook that runs in your browser. It is free, and your notebooks are saved in Google Drive (Google, n.d.). pandas is already in it.</p>
+<ol><li>Download the <a href="data/kentucky-sites-clean.csv">clean mineral sites CSV file</a>.</li><li>Go to <a href="https://colab.research.google.com/">colab.research.google.com</a>, sign in, and start a new notebook.</li><li>Click the folder on the left side to open Files. Upload the CSV file.</li><li>Type code in a cell. Press <strong>Shift</strong> and <strong>Enter</strong> to run it.</li></ol>
+<p>An uploaded file is cleared when your session ends. If you come back the next day and get a "file not found" message, upload it again and run the cells from the top.</p>
+<p>Colab may offer to write the code for you. Type it yourself for this course, so you can explain each line.</p><div class="problem"><h3>Practice problem 1</h3>
+<p>Run this in the first cell:</p><pre tabindex="0"><code>import pandas as pd
+
+sites = pd.read_csv('kentucky-sites-clean.csv')
+sites.shape</code></pre><p>Then run <code>sites.head()</code> in the next cell. How many rows and columns are there? What does <code>head()</code> show you?</p>
+<details><summary>Check your results</summary><p>You get <code>(615, 10)</code>. That is 615 rows and 10 columns, the same number of records as before. <code>head()</code> shows the first five rows.</p><p>Check the size every time you read a file. If it is not what you expect, stop there.</p></details></div><div class="problem"><h3>Practice problem 2</h3>
+<p>At Stop 8 you used SQL to put the records into five groups. Count them with pandas:</p><pre tabindex="0"><code>sites['mineral_group'].value_counts()</code></pre><p>Do the numbers match your SQL?</p>
+<details><summary>Check your results</summary><p>They should. Clay has 173, Fluorspar has 166, Stone has 134, Other has 93, and Sand and gravel has 49. They add up to 615.</p><p>When two tools give you the same answer, you can trust it more. If they do not, find out why before you go on.</p></details></div><div class="problem"><h3>Practice problem 3</h3>
+<p>Which records are for stone and are listed as a producer? Two filters go together with <code>&amp;</code>, and each one needs its own parentheses:</p><pre tabindex="0"><code>stone = sites[(sites['mineral_group'] == 'Stone')
+              &amp; (sites['dev_stat'] == 'Producer')]
+len(stone)</code></pre><p>Then count them by county:</p><pre tabindex="0"><code>stone.groupby('county').size().sort_values(ascending=False).head()</code></pre><p>How many are there? Which two counties have the most?</p>
+<details><summary>Check your results</summary><p>There are 104. Jefferson and Pulaski are tied with 5 each.</p><p>Python has two kinds of equal sign. One <code>=</code> gives something a name. Two, <code>==</code>, asks if two things are the same. If you get an error, look there first, and then at the parentheses.</p></details></div><div class="lockbox" id="lock">
+<h3>The lock for Stop 16</h3>
+<p>You know which counties have the most records. Which county has the most different kinds?</p>
+<p>Group the records by <code>county</code> and find how many different values of <code>mineral_group</code> each one has. Only one county has all five groups. That county is the key.</p>
+<form class="lock" data-stop="16" data-box="lxIi28PZQctmwM0u.fBTzdhF4oXHZZljzYDml96MBzXPy6cvp4a7R87T7YAbv5NCvexoFthxyLc/4P1VHS6aVkYI9aYqV49mt9O1IuDF32apcPR/g8k4gZiXOEtRKTVXn1qVgm35b8bv2kKosR3wigHHgX42f2kIvzBDJAAsKdtVX9/7riW3APGVj3TYBHbvrxrTDvitWQnPLAYJx4f3WqLRcs4tpohgPO3qRd5FiRh+gLsGrSdOuL+ffshOI37hW/rtnIFBLkNwVjTxqimcltwLifcmnnP8nOqazJG1UCQB/JeUDenVnLx+cngJPyaghH10c8nocDUDTKAqLKqLipaggQ0E3VGsppJ232Emh6Ffi6YfT0ozNdDKmEgiaEMpjKlgABJoysNJa9fvfe2bHRHl2W7CRuN/0WSa6LmXll4ZMfRYm/Tb4a3MN/F7xhcD/VvUKwooFioKetDdrdWhvuXbAaSQXtno4XMdeFHoHWukar9hFMWOMLwkdHx+7HAl8AtVs+Wet73hMGrLutnC/3uOcfKF0+NA64vObpGAkCfysOLVMKxbKO1Yjyski1mZLEeqmM4sJsk47G9h+Y7INPkclIGHv3B6SvvvdZl8m4/82qBdCPKndSGLxPhL0nSNClOwy96UE0FxR7S6en80dZvZUn5qWYSr+0FAzx3CMyxObcdh8zOJD7OlLszKuF/QGrVT1metu3wHaV7QCcANw9YPjj3+Tf16HxVSeAJgAEsTnBFZ//zkc6UPSR73aIs9xRfW93Zedjbv/tueYDXrZm8SgW2Y3BW1un4XLYVaQ+GmUNs7FU6yup8siVbyj58k1hoNI4AdASXCsbitKSMbL9ISLZtr7zs+RrTaV2I2B0PPbKlr5AGW+9Or5xIkoP2PM7MbCtPPJqcWiFqN53j+a1Ms=" hidden>
+<label for="key16">Key (a Kentucky county)</label>
+<input id="key16" autocomplete="off" spellcheck="false" autocapitalize="characters">
+<button class="button" type="submit">Try the key</button>
+<p class="lock-msg" role="status"></p>
+</form>
+<noscript><p class="note">Turn on JavaScript to use the lock. You can still do the work and turn in your evidence note.</p></noscript>
+<div class="reveal" tabindex="-1" hidden></div>
+<div class="hints"><details><summary>Hint 1</summary><div><p>You want to count the different values and not the rows. In pandas, <code>nunique()</code> does that. The name is short for "number of unique."</p></div></details><details><summary>Hint 2</summary><div><p>Start with <code>sites.groupby('county')['mineral_group']</code> and put <code>.nunique()</code> after it. Then sort it.</p></div></details><details><summary>Hint 3</summary><div><p>Three counties have four groups. The key has five. It is in western Kentucky and touches the Ohio River.</p></div></details><details><summary>Worked steps</summary><div><ol><li>Run this line:<pre tabindex="0"><code>sites.groupby('county')['mineral_group'].nunique().sort_values(ascending=False).head()</code></pre></li><li>The first row has a 5. The next three have a 4.</li><li>Read the county in the first row. That is the key.</li></ol></div></details></div>
+</div><p>Keep your notebook. You will add to it at Stop 17. Add a text cell above each code cell that says what it does and why. Turn in the link, or a PDF of it, with your evidence note.</p><p>Write your evidence note for this stop and turn it in to Brightspace. Use three sentences:</p><ol><li>The claim: what the legend, or the question, says.</li><li>What the data show.</li><li>The limits: what the data cannot tell you.</li></ol></section>
+<section id="evaluation"><h2>Evaluation</h2>
+<p>There is a maximum of 8 points for this stop. Turn in your evidence note to Brightspace.</p><div class="scroll" tabindex="0" role="region" aria-label="Scoring rubric"><table><thead><tr><th scope="col">Objective</th><th scope="col">Beginning<br>1</th><th scope="col">Developing<br>2</th><th scope="col">Accomplished<br>3</th><th scope="col">Exemplary<br>4</th><th scope="col">Score</th></tr></thead><tbody><tr><th scope="row">Write the code</th><td>For 0 or 1 of the practice problems, the student can accurately read, filter and group the records with pandas.</td><td>For 2 of the practice problems, the student can accurately read, filter and group the records with pandas.</td><td>For 3 of the practice problems, the student can accurately read, filter and group the records with pandas.</td><td>For 3 practice problems and the evidence note, the student can accurately read, filter and group the records with pandas.</td><td>1-4</td></tr><tr><th scope="row">Explain the code</th><td>For 0 or 1 of the practice problems, the student can accurately say what each line does and check the result against another tool.</td><td>For 2 of the practice problems, the student can accurately say what each line does and check the result against another tool.</td><td>For 3 of the practice problems, the student can accurately say what each line does and check the result against another tool.</td><td>For 3 practice problems and the evidence note, the student can accurately say what each line does and check the result against another tool.</td><td>1-4</td></tr></tbody><tfoot><tr><th scope="row" colspan="5">Total</th><td>2-8</td></tr></tfoot></table></div></section>
+<section id="conclusion"><h2>Conclusion</h2>
+<p>To master pandas, a person needs to check the size of a file when they read it, filter and group with short steps, and compare the answer with one they already trust. Write notes in the notebook so the next person can follow it.</p>
+<p>If you reached at least a score of 6 from the rubric above, you are ready to move to the next stop. If not, work the practice problems again.</p>
+<p><a class="button" href="index.html" data-hunt>Back to the hunt map</a></p></section>
+<section id="credits" class="refs"><h2>Credits &amp; References</h2>
+<p style="padding:0;text-indent:0">The practice problems and the video are original material. The coffee cart in the video is made up. The mine data is from the U.S. Geological Survey and is public domain. The concepts can also be found in the following references:</p>
+<p>Google. (n.d.). <cite>Colaboratory: Frequently asked questions</cite>. Retrieved December 29, 2026, from <a href="https://research.google.com/colaboratory/faq.html">https://research.google.com/colaboratory/faq.html</a></p><p>McKinney, W. (2010). Data structures for statistical computing in Python. In S. van der Walt &amp; J. Millman (Eds.), <cite>Proceedings of the 9th Python in Science Conference</cite> (pp. 56-61). SciPy. <a href="https://doi.org/10.25080/Majora-92bf1922-00a">https://doi.org/10.25080/Majora-92bf1922-00a</a></p><p>Rule, A., Birmingham, A., Zuniga, C., Altintas, I., Huang, S.-C., Knight, R., Moshiri, N., Nguyen, M. H., Rosenthal, S. B., P&eacute;rez, F., &amp; Rose, P. W. (2019). Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks. <cite>PLOS Computational Biology, 15</cite>(7), Article e1007007. <a href="https://doi.org/10.1371/journal.pcbi.1007007">https://doi.org/10.1371/journal.pcbi.1007007</a></p></section>
+</div></div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2026 C4Hire. Newly Designed by Joseph A. Snider. This course is not affiliated with or endorsed by Google.</p>
+</footer>
+</body>
+</html>

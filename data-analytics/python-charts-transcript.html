@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Charts in Python Video Transcript | C4Hire</title>
+<meta name="description" content="Charts in Python: the narration and a description of what is shown on screen.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="hunt.css">
+<script src="hunt.js" defer></script>
+</head>
+<body class="plain hunt">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="../index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="../index.html">Courses</a></li><li><a href="index.html" data-hunt>Hunt map</a></li><li><a href="start.html" data-hunt>Start here</a></li><li><a href="../outside.html">Consultant for Hire</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="reading">
+<p class="label">Stop 17: Charts in Python</p>
+<h1>Charts in Python Video Transcript</h1>
+<p class="lead">This transcript has the full narration and describes what is shown on screen. The video is 1 minute and 30 seconds long.</p>
+<p><a href="stop-17.html#process" data-hunt>Back to Stop 17</a></p>
+<section><h2>Introduction</h2><p><strong>On screen:</strong> The title, &quot;Stop 17: Charts in Python.&quot;</p><p><strong>Narrator:</strong> Charts in Python. In this video, you will draw a chart with four lines of code, and then fix it.</p></section>
+<section><h2>Draw it</h2><p><strong>On screen:</strong> The code: import matplotlib.pyplot as plt fig, ax = plt.subplots() ax.bar(days, visitors) The chart is a bar chart with no title and no label on the side. Monday 40, Tuesday 35, Wednesday 52, Thursday 38, Friday 61, Saturday 96, Sunday 74.</p><p><strong>Narrator:</strong> Here is a week of visitors at a swimming pool. The numbers are made up. The first line gets Matplotlib. The next one makes an empty chart, and the last one draws the bars.</p><p><strong>On screen:</strong> The same chart next to three questions: What does it count? When was this? What should I see?</p><p><strong>Narrator:</strong> You know what this chart is, because you made it. Nobody else does. It does not say what it counts, or when, or what they should see. The first chart you get from any tool is only a draft.</p></section>
+<section><h2>Fix it</h2><p><strong>On screen:</strong> The code: fig, ax = plt.subplots() ax.bar(days, visitors) ax.set_ylabel('Visitors') ax.set_title( 'Visitors to the pool, July 6 to 12') The chart now has the label Visitors on the side and the title Visitors to the pool, July 6 to 12.</p><p><strong>Narrator:</strong> Add a label for the side, and a title. I also put the dates in the title. Now a person can read it without asking you. The days stay in order from Monday to Sunday, because that is how people think of a week.</p><p><strong>On screen:</strong> The code: weekday = ['lightgray'] * 5 weekend = ['tab:blue'] * 2 fig, ax = plt.subplots() ax.bar(days, visitors, color=weekday + weekend) ax.set_ylabel('Visitors') ax.set_title( '43% of visitors came on the weekend') Saturday and Sunday are blue and the other days are gray. The title is 43% of visitors came on the weekend.</p><p><strong>Narrator:</strong> What if the pool needs to plan for lifeguards? Then the weekend is the point. Make those two bars blue and the rest gray. The title can say it too. Out of 396 visitors, 170 came on the weekend. That is 43 percent.</p></section>
+<section><h2>Percents</h2><p><strong>On screen:</strong> A table. Adults: 2 passed of 2, 100 percent. Teens: 9 of 12, 75 percent. Children: 18 of 24, 75 percent. A note: 100 percent of 2 people is still only 2 people.</p><p><strong>Narrator:</strong> Be careful when you chart a percent. On this swimming test, adults have the longest bar, 100 percent. But only two adults took it. Decide on a smallest group before you draw the chart, and tell people what it was.</p></section>
+<section><h2>Summary</h2><p><strong>On screen:</strong> Four points. 1. Draw it. 2. Name what you are counting. 3. Write a title that says what it shows. 4. Watch for percents from small groups.</p><p><strong>Narrator:</strong> Draw it. Name what you are counting. Write a title that says what it shows. And watch for percents from small groups. Now try it yourself with the mine records.</p></section>
+<p><a class="button" href="stop-17.html#process" data-hunt>Back to Stop 17</a></p>
+</div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2026 C4Hire. Newly Designed by Joseph A. Snider. This course is not affiliated with or endorsed by Google.</p>
+</footer>
+</body>
+</html>

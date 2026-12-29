@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ggplot2 and R Markdown Video Transcript | C4Hire</title>
+<meta name="description" content="ggplot2 and R Markdown: the narration and a description of what is shown on screen.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="hunt.css">
+<script src="hunt.js" defer></script>
+</head>
+<body class="plain hunt">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="../index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="../index.html">Courses</a></li><li><a href="index.html" data-hunt>Hunt map</a></li><li><a href="start.html" data-hunt>Start here</a></li><li><a href="../outside.html">Consultant for Hire</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="reading">
+<p class="label">Stop 19: ggplot2 and R Markdown</p>
+<h1>ggplot2 and R Markdown Video Transcript</h1>
+<p class="lead">This transcript has the full narration and describes what is shown on screen. The video is 1 minute and 42 seconds long.</p>
+<p><a href="stop-19.html#process" data-hunt>Back to Stop 19</a></p>
+<section><h2>Introduction</h2><p><strong>On screen:</strong> The title, &quot;Stop 19: ggplot2 and R Markdown.&quot;</p><p><strong>Narrator:</strong> ggplot2 and R Markdown. In this video, you will build a chart in layers and put it in a report.</p></section>
+<section><h2>The parts of a chart</h2><p><strong>On screen:</strong> Four parts. The data: hikes. Which column goes where: aes(y = group). The shape to draw: geom_bar(). The labels: labs().</p><p><strong>Narrator:</strong> A chart has parts. There is the data. There is which column goes where, such as up the side or in the color. There is the shape, such as bars or points. And there are the labels. In ggplot2, you name each part.</p></section>
+<section><h2>Build it</h2><p><strong>On screen:</strong> The code: ggplot(hikes, aes(y = group)) + geom_bar() A bar chart of hikes: Adults 40, Seniors 15, Juniors 10.</p><p><strong>Narrator:</strong> This is a hiking club that is made up. Each row is one hike. Put the group up the side, add bars, and R counts the rows for you. The plus sign joins the parts. Keep it at the end of the line.</p><p><strong>On screen:</strong> The code: ggplot(hikes, aes(y = group, fill = trail)) + geom_bar() Each bar is now split by trail: easy, hard and moderate.</p><p><strong>Narrator:</strong> Add one more column, the kind of trail, and use it for the color. Now each bar has parts. But who likes the easy trails the most? It is hard to tell, because the bars are not the same length.</p><p><strong>On screen:</strong> The code: ggplot(hikes, aes(y = group, fill = trail)) + geom_bar(position = &quot;fill&quot;) + scale_fill_viridis_d() + labs(title = &quot;Juniors take the easy trails&quot;, x = &quot;Share of hikes&quot;, y = NULL) All three bars are the same length. The easy part is 60 percent for Juniors, 40 percent for Seniors and 25 percent for Adults. The title is Juniors take the easy trails.</p><p><strong>Narrator:</strong> Set the position to fill, and every bar goes from zero to 100 percent. Sixty percent of the hikes for juniors were easy, and 25 percent for adults. Remember what you gave up, though. This chart does not show that the juniors only had ten hikes.</p></section>
+<section><h2>The report</h2><p><strong>On screen:</strong> On the left, the R Markdown file: We went on `r nrow(hikes)` hikes. ```{r chart} ggplot(hikes, aes(y = group)) + geom_bar() ``` On the right, the finished report says We went on 65 hikes, with the bar chart under it.</p><p><strong>Narrator:</strong> R Markdown puts your words and your code in one file. Click Knit, and R runs the code and makes the report. Nobody typed the number 65. R counted it. If you add a hike and knit it again, the number and the chart both change.</p></section>
+<section><h2>Summary</h2><p><strong>On screen:</strong> Four points. 1. Name the data, the columns and the shape. 2. Add one part at a time. 3. Use fill to compare parts of a whole. 4. Let the code put the numbers in the report.</p><p><strong>Narrator:</strong> Name the data, the columns and the shape. Add one part at a time. Use fill to compare parts of a whole. And let the code put the numbers in the report. Now try it yourself with the mine records.</p></section>
+<p><a class="button" href="stop-19.html#process" data-hunt>Back to Stop 19</a></p>
+</div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2026 C4Hire. Newly Designed by Joseph A. Snider. This course is not affiliated with or endorsed by Google.</p>
+</footer>
+</body>
+</html>

@@ -110,7 +110,8 @@
 
   // The hunt map.
   const map = document.querySelector('.hunt-map');
-  if (map) {
+  const lightMap = () => {
+    if (!map) return;
     const p = load();
     const n = solvedThrough(p);
     const route = [];
@@ -133,6 +134,9 @@
     });
     const status = document.querySelector('.progress');
     if (status) status.textContent = n === 0 ? 'No stops solved yet. Start at the C4H office in Louisville.' : 'You have solved ' + n + ' of 20 stops.';
+  };
+  lightMap();
+  if (map) {
     const reset = document.querySelector('.reset');
     if (reset) {
       reset.hidden = false;
@@ -145,6 +149,57 @@
         location.href = location.pathname;
       });
     }
+  }
+
+  if (map && solvedThrough(load()) === 20) {
+    const status = document.querySelector('.progress');
+    if (status) status.textContent = 'You have solved all 20 stops.';
+    const done = document.querySelector('.finished');
+    if (done) done.hidden = false;
+  }
+
+  // The vault at Stop 20: evidence cards from the locks opened in this browser.
+  const vault = document.querySelector('.vault');
+  if (vault && subtle) {
+    const show = () => {
+      const p = load();
+      vault.querySelectorAll('details:not(.has)').forEach(async (d) => {
+        const n = d.dataset.stop;
+        if (!p[n] || p[n] === 'SOLVED') return;
+        const html = await open('stop-' + n, p[n], d.dataset.box);
+        if (!html) return;
+        d.querySelector('.held').innerHTML = html;
+        const key = document.createElement('p');
+        key.textContent = 'The key was ' + p[n] + '.';
+        d.querySelector('.card').append(key);
+        d.classList.add('has');
+      });
+    };
+    show();
+    const g = document.querySelector('.gate form');
+    if (g) g.addEventListener('submit', () => setTimeout(show, 300));
+  }
+
+  // The last page: a record of the hunt to print. The name stays on the page.
+  const record = document.querySelector('form.record');
+  if (record) {
+    const fill = () => {
+      const p = load();
+      let n = 0; let later = 0;
+      document.querySelectorAll('.won-table tr[data-stop]').forEach((tr) => {
+        const k = p[tr.dataset.stop];
+        if (k && k !== 'SOLVED') { n++; tr.querySelector('.won').textContent = k; }
+        else if (k) { later++; tr.querySelector('.won').textContent = 'Passed with a later key'; }
+      });
+      document.querySelector('.tally').textContent = n + ' of 20 locks were opened in this browser.' + (later ? ' The other ' + later + ' were passed with a later key.' : '');
+      document.querySelector('.when').textContent = new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+      document.querySelector('.who').textContent = record.querySelector('input').value;
+    };
+    fill();
+    record.querySelector('input').addEventListener('input', fill);
+    record.addEventListener('submit', (ev) => { ev.preventDefault(); fill(); window.print(); });
+    const g = document.querySelector('.gate form');
+    if (g) g.addEventListener('submit', () => setTimeout(() => { fill(); lightMap(); }, 300));
   }
 
   // The instructor's master key opens a list of every answer.

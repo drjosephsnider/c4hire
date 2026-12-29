@@ -74,6 +74,35 @@ code{font-family:ui-monospace,Consolas,monospace;font-size:.92em;background:#eef
 pre{background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:4px;padding:.8rem 1rem;margin:.75rem 0 1rem;overflow-x:auto;line-height:1.5}
 pre code{background:none;padding:0}
 
+/* The vault and the last page */
+.hunt-map .last .pin-n{font-size:19px}
+.vault{border-bottom:1px solid var(--line);margin:0 0 1.5rem}
+.vault details{border-top:1px solid var(--line)}
+.vault details:not(.has) summary{color:var(--muted)}
+.vault .held{padding:0 0 .5rem 1.6rem}
+.finish{max-width:64rem}
+.record{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:0 0 1.25rem}
+.record label{flex-basis:100%;font-weight:600}
+.record input{font:inherit;min-height:46px;padding:.4rem .75rem;border:1.5px solid var(--muted);border-radius:var(--radius);flex:1 1 14rem;max-width:22rem;background:#fff;color:var(--text)}
+.finish .hunt-map{margin:1.25rem 0 2rem}
+.won-wrap{overflow-x:auto;margin-bottom:.75rem}
+.won-table{font-size:var(--sm)}
+@media (max-width:480px){.won-table{font-size:.8125rem}.won-table th,.won-table td{padding:.35rem .3rem}}
+.finish .small{font-size:var(--sm);color:var(--muted)}
+@media print{
+  html,body{background:#fff}
+  .finish .small{font-size:8.5pt}
+  .won-wrap{margin:0;overflow:visible}
+  .noprint,.site-footer,.skip,.gate{display:none!important}
+  .finish h1{font-size:1.4rem;margin:0}
+  .finish h2{font-size:1.1rem;margin:.4rem 0}
+  .finish .hunt-map{max-width:4.5in;margin:0 auto .3rem;padding:.2rem}
+  .finish p{margin:.3rem 0}
+  .won-table{font-size:8.5pt}
+  .won-table th,.won-table td{padding:.12rem .4rem}
+  .hunt-map,.hunt-map *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+
 @media (max-width:48rem){
   .hunt-intro{grid-template-columns:1fr}
   .letter-old{float:none;width:100%;margin:0 0 1.25rem}
