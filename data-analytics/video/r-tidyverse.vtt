@@ -1,0 +1,122 @@
+WEBVTT
+
+00:00.600 --> 00:02.650
+R and the tidyverse.
+
+00:03.480 --> 00:07.960
+In this video, you will read a file
+in R and join small steps to answer
+
+00:07.960 --> 00:08.850
+a question.
+
+00:09.700 --> 00:12.230
+This is a farmers
+market that is made up.
+
+00:12.500 --> 00:14.110
+Each row is one stall.
+
+00:14.520 --> 00:16.610
+The first line loads the tidyverse.
+
+00:17.040 --> 00:19.810
+The next one reads the
+file and names it market.
+
+00:20.320 --> 00:23.670
+In R, you use an arrow to
+give something a name.
+
+00:24.340 --> 00:26.090
+This mark is called a pipe.
+
+00:26.440 --> 00:29.650
+It takes what is on the left
+and hands it to the next step.
+
+00:29.800 --> 00:34.380
+When you read it out loud, say
+"and then." Take the market table,
+
+00:34.380 --> 00:38.070
+and then keep the rows
+with sales over 150.
+
+00:39.380 --> 00:41.350
+Filter keeps the rows you ask for.
+
+00:41.620 --> 00:43.030
+Here you get three stalls.
+
+00:43.380 --> 00:45.160
+The other three are still in the file.
+
+00:45.160 --> 00:47.270
+They are just not in this answer.
+
+00:48.320 --> 00:50.990
+Count tells you how many rows
+there are for each type.
+
+00:51.320 --> 00:53.420
+The column is named n, for number.
+
+00:53.420 --> 00:57.040
+There are three produce
+stalls, two that sell eggs,
+
+00:57.040 --> 00:58.790
+and one that sells honey.
+
+00:59.680 --> 01:01.290
+Now put three steps together.
+
+01:01.820 --> 01:06.250
+Group the rows by type, and then
+add up the sales for each group,
+
+01:06.480 --> 01:08.850
+and then put the largest first.
+
+01:09.600 --> 01:12.000
+Produce sold 740 dollars.
+
+01:12.000 --> 01:15.720
+Each verb does one small thing,
+so you can check it one line at a
+
+01:15.720 --> 01:16.270
+time.
+
+01:16.900 --> 01:18.390
+Two mistakes happen a lot.
+
+01:18.660 --> 01:22.530
+In a filter, use two equal signs
+to ask if things are the same.
+
+01:22.840 --> 01:25.230
+And put the pipe at
+the end of the line.
+
+01:25.580 --> 01:29.030
+If it is at the start of the next
+line, R thinks you were done.
+
+01:29.780 --> 01:31.790
+Take the table and do one step.
+
+01:32.260 --> 01:33.170
+Check the result.
+
+01:33.700 --> 01:34.480
+Add the next step.
+
+01:34.480 --> 01:36.230
+And read it out loud.
+
+01:37.060 --> 01:39.010
+Now try it yourself
+with the mine records.
+

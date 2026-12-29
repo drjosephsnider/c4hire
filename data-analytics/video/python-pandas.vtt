@@ -1,0 +1,120 @@
+WEBVTT
+
+00:00.600 --> 00:02.750
+Python and pandas.
+
+00:03.420 --> 00:05.990
+In this video, you will
+read a file with code,
+
+00:06.160 --> 00:08.450
+pick out rows, and add up groups.
+
+00:09.220 --> 00:11.010
+You write Python in a notebook.
+
+00:11.440 --> 00:15.090
+Type your code in a cell,
+then press Shift and Enter.
+
+00:15.580 --> 00:17.390
+The result shows up under the cell.
+
+00:17.880 --> 00:21.250
+Put one step in each cell, so
+you can see what each one did.
+
+00:21.900 --> 00:24.670
+This example is a coffee
+cart that is made up.
+
+00:25.140 --> 00:27.980
+The first line gets pandas
+and gives it a short name,
+
+00:27.980 --> 00:29.340
+pd.
+
+00:29.340 --> 00:32.570
+The next one reads the file
+and names the table sales.
+
+00:33.380 --> 00:35.570
+Shape says there are seven
+rows and three columns.
+
+00:35.920 --> 00:37.850
+Check that every time you read a file.
+
+00:38.700 --> 00:40.930
+Put the name of a column
+in square brackets.
+
+00:41.360 --> 00:44.930
+Then value counts tells you
+how many rows have each value.
+
+00:45.620 --> 00:46.870
+Latte is in three rows.
+
+00:47.760 --> 00:51.130
+To keep some of the rows, ask a
+question inside the brackets.
+
+00:51.640 --> 00:53.990
+Two equal signs ask if
+things are the same.
+
+00:54.400 --> 00:56.650
+One equal sign gives something a name.
+
+00:56.900 --> 00:59.350
+If you get an error, look there first.
+
+01:00.240 --> 01:01.950
+Group by works like a pivot table.
+
+01:02.440 --> 01:05.730
+Put the rows into groups by
+drink, take the cups column,
+
+01:05.780 --> 01:06.730
+and add it up.
+
+01:07.060 --> 01:08.070
+Then sort it.
+
+01:08.360 --> 01:10.030
+The cart sold 31 lattes.
+
+01:10.700 --> 01:12.230
+Look at the two answers.
+
+01:12.600 --> 01:15.270
+One counts rows and
+the other adds cups.
+
+01:15.600 --> 01:17.590
+The computer will give you either one.
+
+01:17.840 --> 01:20.370
+You have to know which
+one answers the question.
+
+01:21.040 --> 01:22.990
+Check the size when you read a file.
+
+01:23.580 --> 01:25.120
+Count and filter with square brackets.
+
+01:25.120 --> 01:27.730
+Group, summarize and sort.
+
+01:28.140 --> 01:30.170
+And compare it with
+an answer you trust.
+
+01:30.780 --> 01:33.110
+Now try it yourself
+with the mine records.
+

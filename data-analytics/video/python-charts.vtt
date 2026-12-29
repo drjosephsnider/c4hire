@@ -1,0 +1,117 @@
+WEBVTT
+
+00:00.600 --> 00:02.050
+Charts in Python.
+
+00:02.660 --> 00:05.590
+In this video, you will draw a
+chart with four lines of code,
+
+00:05.740 --> 00:07.130
+and then fix it.
+
+00:08.220 --> 00:10.470
+Here is a week of visitors
+at a swimming pool.
+
+00:10.900 --> 00:12.110
+The numbers are made up.
+
+00:12.980 --> 00:14.890
+The first line gets Matplotlib.
+
+00:15.440 --> 00:19.850
+The next one makes an empty chart,
+and the last one draws the bars.
+
+00:21.280 --> 00:23.790
+You know what this chart
+is, because you made it.
+
+00:24.180 --> 00:25.070
+Nobody else does.
+
+00:25.520 --> 00:29.100
+It does not say what it counts,
+or when, or what they should see.
+
+00:29.100 --> 00:32.910
+The first chart you get from
+any tool is only a draft.
+
+00:33.680 --> 00:36.030
+Add a label for the side, and a title.
+
+00:36.580 --> 00:38.130
+I also put the dates in the title.
+
+00:39.080 --> 00:41.410
+Now a person can read
+it without asking you.
+
+00:41.820 --> 00:43.860
+The days stay in order
+from Monday to Sunday,
+
+00:43.860 --> 00:46.230
+because that is how
+people think of a week.
+
+00:47.400 --> 00:49.510
+What if the pool needs
+to plan for lifeguards?
+
+00:50.120 --> 00:51.610
+Then the weekend is the point.
+
+00:52.500 --> 00:55.270
+Make those two bars
+blue and the rest gray.
+
+00:55.840 --> 00:57.000
+The title can say it too.
+
+00:57.000 --> 01:01.690
+Out of 396 visitors, 170
+came on the weekend.
+
+01:02.000 --> 01:03.700
+That is 43 percent.
+
+01:03.700 --> 01:06.070
+Be careful when you chart a percent.
+
+01:06.680 --> 01:09.490
+On this swimming test,
+adults have the longest bar,
+
+01:09.660 --> 01:10.680
+100 percent.
+
+01:10.680 --> 01:13.190
+But only two adults took it.
+
+01:13.700 --> 01:16.290
+Decide on a smallest group
+before you draw the chart,
+
+01:16.360 --> 01:17.870
+and tell people what it was.
+
+01:18.780 --> 01:19.490
+Draw it.
+
+01:19.820 --> 01:21.010
+Name what you are counting.
+
+01:21.480 --> 01:23.530
+Write a title that says what it shows.
+
+01:23.920 --> 01:26.130
+And watch for percents
+from small groups.
+
+01:26.500 --> 01:28.830
+Now try it yourself
+with the mine records.
+
