@@ -1,0 +1,148 @@
+WEBVTT
+
+00:00.600 --> 00:02.610
+Questions data can answer.
+
+00:03.360 --> 00:07.190
+In this video, you will learn
+six types of questions,
+
+00:07.600 --> 00:10.770
+and how to tell which ones
+your data can answer.
+
+00:11.400 --> 00:12.530
+Here is an example.
+
+00:13.120 --> 00:15.330
+A library keeps a
+list of its programs.
+
+00:16.020 --> 00:18.370
+Look at the data before
+you ask it anything.
+
+00:18.740 --> 00:21.830
+Each row is one program,
+and there are eight rows.
+
+00:22.480 --> 00:23.970
+The first type is descriptive.
+
+00:24.520 --> 00:26.270
+It asks what is in the data.
+
+00:26.600 --> 00:28.490
+How many programs were for children?
+
+00:29.120 --> 00:31.530
+Exploratory questions
+look for a pattern.
+
+00:32.080 --> 00:34.430
+Do evening programs seem
+to draw more people?
+
+00:35.120 --> 00:38.730
+Inferential questions use a small
+group to learn about a larger one,
+
+00:39.120 --> 00:41.670
+such as a survey of two
+hundred card holders.
+
+00:42.480 --> 00:44.990
+Predictive questions ask
+what will happen next.
+
+00:45.800 --> 00:49.190
+Causal questions ask whether
+one thing made another happen.
+
+00:49.480 --> 00:50.570
+These are harder.
+
+00:50.920 --> 00:53.190
+More people may have come
+for some other reason.
+
+00:54.080 --> 00:57.130
+Mechanistic questions ask
+exactly how something works.
+
+00:57.740 --> 01:00.130
+Now check the question
+against the file.
+
+01:00.840 --> 01:02.750
+How many programs did
+each branch hold?
+
+01:03.400 --> 01:03.900
+Yes.
+
+01:04.020 --> 01:06.690
+There is a branch column,
+so you can count.
+
+01:07.380 --> 01:08.510
+How many children came?
+
+01:09.080 --> 01:09.670
+No.
+
+01:09.820 --> 01:13.170
+The people column counts
+everyone, and parents came too.
+
+01:13.860 --> 01:16.150
+Why did only nine people
+come to the teen program?
+
+01:16.560 --> 01:17.190
+No.
+
+01:17.340 --> 01:18.950
+The file does not say why.
+
+01:19.540 --> 01:21.910
+To answer a descriptive
+question, count.
+
+01:22.500 --> 01:23.950
+List each kind once.
+
+01:24.400 --> 01:25.750
+Then use COUNTIF.
+
+01:25.940 --> 01:29.380
+Give it the column to look in, and
+the cell with the name to look
+
+01:29.380 --> 01:29.890
+for.
+
+01:30.460 --> 01:31.890
+Four programs were for children.
+
+01:32.660 --> 01:33.170
+Check it.
+
+01:33.660 --> 01:37.330
+Four, three, and one add up to
+eight, and there are eight rows.
+
+01:38.000 --> 01:39.010
+Look at the data.
+
+01:39.240 --> 01:40.790
+Name the type of question.
+
+01:41.220 --> 01:44.330
+Check that the file has what
+you need, and then count.
+
+01:45.000 --> 01:47.090
+Now try it yourself on
+the practice problems.
+

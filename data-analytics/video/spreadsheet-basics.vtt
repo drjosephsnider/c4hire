@@ -1,0 +1,122 @@
+WEBVTT
+
+00:01.120 --> 00:02.290
+Spreadsheet basics.
+
+00:03.020 --> 00:05.350
+In this video, you will
+make a working copy,
+
+00:05.760 --> 00:07.750
+filter it, and count with a formula.
+
+00:08.260 --> 00:10.590
+It works in Google
+Sheets and in Excel.
+
+00:11.640 --> 00:12.770
+Here is an example.
+
+00:13.220 --> 00:15.090
+A music store keeps a
+list of its rentals.
+
+00:15.540 --> 00:19.090
+Each row is one rental, and each
+column is one fact about it.
+
+00:20.000 --> 00:22.290
+First, make a copy,
+and work in the copy.
+
+00:22.560 --> 00:23.890
+Leave the original alone.
+
+00:24.220 --> 00:26.290
+If you make a mistake,
+you can start over.
+
+00:26.880 --> 00:28.950
+Next, freeze the top row.
+
+00:29.160 --> 00:31.890
+The column names stay in
+view when you scroll down.
+
+00:32.640 --> 00:33.670
+Which rentals are late?
+
+00:34.160 --> 00:36.170
+Click in the data, and
+turn on the filter.
+
+00:36.420 --> 00:39.630
+Then use the arrow next to
+status, and keep only late.
+
+00:40.440 --> 00:41.530
+Three rentals are late.
+
+00:41.880 --> 00:42.910
+Look at the row numbers.
+
+00:43.080 --> 00:45.070
+The other rows are
+hidden, and not deleted.
+
+00:45.880 --> 00:49.220
+When you are done, clear the filter,
+and check that all eight rentals
+
+00:49.220 --> 00:49.970
+come back.
+
+00:50.700 --> 00:52.590
+To count, use COUNTIF.
+
+00:53.080 --> 00:55.460
+Give it the cells to look in,
+and the text to look for,
+
+00:55.460 --> 00:56.450
+in double quotes.
+
+00:56.880 --> 00:59.250
+Three cells have the
+word guitar by itself.
+
+01:00.200 --> 01:01.890
+Now put a star on each side.
+
+01:02.280 --> 01:03.830
+The star stands for any text.
+
+01:04.060 --> 01:07.200
+The answer is five, because it
+also finds the bass guitar,
+
+01:07.200 --> 01:09.730
+and the rental with a
+violin and a guitar.
+
+01:10.580 --> 01:11.690
+Both answers are right.
+
+01:11.840 --> 01:14.650
+They answer different questions,
+so say which one you counted.
+
+01:15.660 --> 01:16.750
+Work in a copy.
+
+01:17.320 --> 01:18.370
+Freeze the top row.
+
+01:18.800 --> 01:21.730
+Filter instead of deleting,
+and count with a formula.
+
+01:22.380 --> 01:24.310
+Now try it yourself
+with the mine records.
+

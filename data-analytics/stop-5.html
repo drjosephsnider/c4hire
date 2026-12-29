@@ -18,7 +18,7 @@
 <nav aria-label="Main"><ul><li><a href="../index.html">Courses</a></li><li><a href="index.html" data-hunt>Hunt map</a></li><li><a href="start.html" data-hunt>Start here</a></li><li><a href="../outside.html">Consultant for Hire</a></li></ul></nav>
 </header>
 <main id="main">
-<div class="gate" data-need="4" data-box="+JvBkgq6Wmo0z5t5.y2ozSngNVURTkEyc2HQEYGx6oQk=" hidden>
+<div class="gate" data-need="4" data-box="OUrJRWwXEHdJfFMn.jNdHJLoXX7JA+8G7w0O61OFCvzo=" hidden>
 <p class="label">Stop 5 is locked</p>
 <h1 tabindex="-1">Solve Stop 4 first</h1>
 <p>This stop opens with the key from <a href="stop-4.html" data-hunt>Stop 4</a>. If you solved it on another computer, type that key here.</p>
@@ -40,7 +40,8 @@
 <p>In this stop, you will be able to:</p>
 <ol><li>Test whether a field can be a primary key</li><li>Name the type of each field from the metadata</li><li>Use a foreign key to check one table against another</li></ol></section>
 <section id="process"><h2>The Process</h2>
-<p>Download a new copy of the <a href="data/kentucky-mineral-sites.xlsx">Kentucky mineral sites file</a> if yours does not have a counties sheet.</p><p>The training video for this stop is being made. For now, read the introduction, then work the practice problems with the file open.</p><div class="problem"><h3>Practice problem 1</h3>
+<p>Download a new copy of the <a href="data/kentucky-mineral-sites.xlsx">Kentucky mineral sites file</a> if yours does not have a counties sheet.</p><p>First run the video. Then work the practice problems with the file open. The video uses a school library that is made up, so you will do your own work on the practice problems and the lock.</p><div class="video"><video controls preload="metadata" playsinline poster="img/tables-keys-metadata-poster.jpg" aria-label="Tables, Keys and Metadata"><source src="video/tables-keys-metadata.mp4" type="video/mp4"><track kind="captions" src="video/tables-keys-metadata.vtt" srclang="en" label="English" default></video></div>
+<p><a href="tables-keys-metadata-transcript.html" data-hunt>Read the transcript</a>, which also describes what is shown on screen. The video is 1 minute and 47 seconds long and uses a computer-generated voice.</p><div class="problem"><h3>Practice problem 1</h3>
 <p>Which of these could be the primary key of the sites table: <code>dep_id</code>, <code>mrds_id</code> or <code>site_name</code>? For each one, count the filled cells and count the different values.</p>
 <details><summary>Check your results</summary><p>Use <code>=COUNTA(A2:A616)</code> for the filled cells. Use <code>=COUNTA(UNIQUE(A2:A616))</code> for the different values. UNIQUE works in Google Sheets and in Excel 2021 or newer. Change A to B or D for the other fields.</p><div class="scroll" tabindex="0" role="region" aria-label="Key test"><table class="fit"><thead><tr><th scope="col">Field</th><th scope="col">Filled cells</th><th scope="col">Different values</th></tr></thead><tbody><tr><th scope="row">dep_id</th><td>615</td><td>615</td></tr><tr><th scope="row">mrds_id</th><td>51</td><td>38</td></tr><tr><th scope="row">site_name</th><td>615</td><td>594</td></tr></tbody></table></div><p>Only <code>dep_id</code> works. It is never blank and never repeats. (For <code>mrds_id</code>, your formula may show 39, because it can count the blank as one more value.)</p></details></div><div class="problem"><h3>Practice problem 2</h3>
 <p>Use the dictionary sheet. Is each field text, a number, a category or an ID?</p><ul><li><code>dep_id</code></li><li><code>latitude</code></li><li><code>dev_stat</code></li><li><code>site_name</code></li><li><code>disc_yr</code></li></ul>
@@ -50,7 +51,7 @@
 <h3>The lock for Stop 5</h3>
 <p>One site name is in the file nine times. Those nine records are spread over three counties. Compare their latitudes and longitudes. Some of them are nearly the same spot, less than 20 feet apart, under two different ID numbers.</p>
 <p>All of those matching pairs are in one county. That county is the key.</p>
-<form class="lock" data-stop="5" data-box="4Vup0/AurGIBS2cs.B4CdqTMVSdvvOqn5KU8gNKMw1WRQv8v3uwve0ahkuHCovNAXwp+uxwqZsYyPs7BLAD39lGjlSnJA9Inh1jPa09300I6SWgc47S8FgAt59mP8xeNhZtQzt0LxUUnJhz6c0kd2co9dx9h4+PCbyIzTa6nEJkO6I0wCK2kLfE8i9alUrrTR9AdNgK81WZS8+e7Am+xp4BtKfymWi+hZPLMMubTEp8zhtNI78foWcvF76jx83NotwhBw3dMQdWOigFX+LQXTkKyV7E2J9B7e8hkVe7FEPdcINlwxWvMdIzKAHKszkprEv8V842EsrFdsM9araYuOBawpFGp3JWr5VNudHZCPessOXfYJslpcKOLjmH/gAwLjV6a8dGyt1cGj5v8yjbdBECb5pXVx4h7dba+mO0JbDftgL+jsZ83m2/7WYOwqVBuMX67/7wcEqBf7DA1Oabh8CC9P5VIYoHvPub+Ha5JDhGCWT831yaun02mRpB1GwpaEcEb1YupCuAQMA+PCI2dWFBAl6ljEYbR2iVO3ZA3wK/bar//IhdpTG6nsGTyTWpKxiD0gPtRGgFvJye/gYXoSJGLFASv9P5POM3oL0cQk5mzuBa2xpJ+QKWKuFNFz+fla1FDf3Kk7F8Sh9pWPVOcvPrdg5aPnKWCURek7kJW3WMOBiVLh3mSzbAKkp2ZKoFz0oUi8JjefNvCRiQPsCW+WAfhp85MBbYZtOo1re1aYiINCxGT8gZJJL9mLpfDfAzDBGrlJRimKbIKUhtqKbIUv" hidden>
+<form class="lock" data-stop="5" data-box="KFLGp7v7budz7W66.g2zDN25prqY8fj0ta3iQjz7D6Dwefag3bRAT01n4mR5WVJUwPk/O1yaSxiocmPfCLodi8qmlNZLf3WLsMiJgAqvK54/EZL+2vdLRoslJcYY7++IJQB00T3DCctNVL5MdAt+yct6OstzAHMudIaGxMSnSNBPdChqv+mtbfOaXMa6CBQsTnp2nrMaQ/+qsfTrXKUZxgNdztUnxvp4Z5x8XPE9IlcNdJEBNUEjv1VkJdQJqzSbZ/8SQ6lDueeGDNEm9Bfkl208yJx93b8LCMdRO6T31GKVUMlVZQ5lvsWjMq583W1UsFP4bUCyKkWLs0UbAHK2A3Dbe07dXcIRp8TPMK7vDQsR5dEnjIADO7h7TpMcMwmLV69XH7yvFp/jp6rEDCgZUnfAuYQCDTjydA064SLf5DBKHipWhz0li3BN4JfquaOjbK7MZ7eCqE20lCmgklYoe1sXQUcZXtzgZ/rm1fzzogxCWc42OjiRjJgSKxVmeRv178IetODOq+JTvCy5PGbbAyb3clOMAR329fxqT4X5jbyHj0oQtdCRtm/qAd0Aj3dokBbw+BghRIIyKph8fcK62MyWE1AvByGWnebE54eR/Iz+4uUDQzBVCKQK6sLnYLmc9O1IUBdtVMv54vI8K4GG4v0Bzh9z+aIJH2mnSUoobN6Acoehot9DwGnqTtCl3uEBcV6On6gq7W/RnNvCY+EvfL/a/JCRFroPZmKqjzGNwHuTSWAePyGfCD/xzJbDtLslYhgXyCitMg9e5pbRgCSm2" hidden>
 <label for="key5">Key (a Kentucky county)</label>
 <input id="key5" autocomplete="off" spellcheck="false" autocapitalize="characters">
 <button class="button" type="submit">Try the key</button>
@@ -67,7 +68,7 @@
 <p>If you reached at least a score of 6 from the rubric above, you are ready to move to the next stop. If not, work the practice problems again.</p>
 <p><a class="button" href="index.html" data-hunt>Back to the hunt map</a></p></section>
 <section id="credits" class="refs"><h2>Credits &amp; References</h2>
-<p style="padding:0;text-indent:0">The practice problems are original material. The mine data is from the U.S. Geological Survey, and the county names and codes are from the U.S. Census Bureau. Both are public domain. The concepts can also be found in the following references:</p>
+<p style="padding:0;text-indent:0">The practice problems and the video are original material. The library in the video is made up. The mine data is from the U.S. Geological Survey, and the county names and codes are from the U.S. Census Bureau. Both are public domain. The concepts can also be found in the following references:</p>
 <p>Codd, E. F. (1970). A relational model of data for large shared data banks. <cite>Communications of the ACM, 13</cite>(6), 377-387. <a href="https://doi.org/10.1145/362384.362685">https://doi.org/10.1145/362384.362685</a></p><p>Schweitzer, P. N. (2019). <cite>Record quality tables for the Mineral Resources Data System</cite> (Version 1.0) [Data set]. U.S. Geological Survey. <a href="https://doi.org/10.5066/P9DYLWMP">https://doi.org/10.5066/P9DYLWMP</a></p></section>
 </div></div>
 </main>

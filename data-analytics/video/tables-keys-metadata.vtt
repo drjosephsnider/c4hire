@@ -1,0 +1,128 @@
+WEBVTT
+
+00:00.600 --> 00:03.030
+Tables, keys and metadata.
+
+00:03.920 --> 00:06.220
+In this video, you will
+find the key of a table,
+
+00:06.220 --> 00:08.570
+and use it to connect to a second one.
+
+00:09.440 --> 00:10.550
+Here is an example.
+
+00:11.060 --> 00:13.490
+A school library keeps
+a table of its books.
+
+00:13.880 --> 00:15.870
+A table holds one kind of thing.
+
+00:16.140 --> 00:17.990
+Each row is one copy of a book.
+
+00:18.900 --> 00:21.230
+The book number is the primary key.
+
+00:21.520 --> 00:24.770
+It is different on every
+row, and it is never blank.
+
+00:25.680 --> 00:27.040
+The title will not work.
+
+00:27.040 --> 00:29.950
+The library has two
+copies of the same book.
+
+00:31.100 --> 00:34.630
+To test a key, count the
+filled cells with COUNTA.
+
+00:35.280 --> 00:37.990
+Then count the different
+values by adding UNIQUE.
+
+00:38.220 --> 00:40.310
+For the book number, both are five.
+
+00:40.560 --> 00:43.250
+For the title, there are
+only four different values,
+
+00:43.260 --> 00:44.630
+so it is not a key.
+
+00:45.780 --> 00:48.450
+The library keeps its
+loans in a second table.
+
+00:48.700 --> 00:50.420
+It has the book number too.
+
+00:50.420 --> 00:54.140
+There it is called a foreign key,
+because it matches the primary key
+
+00:54.140 --> 00:54.960
+in the books table.
+
+00:54.960 --> 00:58.750
+It can repeat, because a book
+can be borrowed more than once.
+
+01:00.000 --> 01:02.410
+Now use the key to count
+the loans for each book.
+
+01:03.140 --> 01:06.370
+COUNTIF looks in the loans
+sheet for each book number.
+
+01:06.700 --> 01:08.330
+The counts add up to five.
+
+01:09.140 --> 01:10.690
+But there are six loans.
+
+01:11.740 --> 01:15.530
+One loan has the book number
+thirty-one, and there is no such book.
+
+01:16.140 --> 01:18.350
+It may be thirteen, typed backward.
+
+01:18.800 --> 01:22.130
+When a total is off, find
+out why before you go on.
+
+01:23.260 --> 01:25.610
+Metadata is data about your data.
+
+01:25.940 --> 01:28.560
+A data dictionary lists
+each field, its type,
+
+01:28.560 --> 01:29.530
+and what it means.
+
+01:29.920 --> 01:33.610
+An ID may look like a number, but
+you would never add up ID numbers.
+
+01:34.820 --> 01:36.790
+Keep one kind of thing in each table.
+
+01:36.940 --> 01:40.570
+Test the key, and use it to
+check one table against another.
+
+01:41.200 --> 01:42.490
+Read the dictionary first.
+
+01:43.020 --> 01:45.210
+Now try it yourself
+with the mine records.
+
