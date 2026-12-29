@@ -67,6 +67,8 @@ button.button{border:0;cursor:pointer;font:inherit;font-weight:600}
 .teacher{border-top:1px solid var(--line);margin-top:2.5rem;padding-top:1rem}
 .answers table{font-size:var(--sm)}
 code{font-family:ui-monospace,Consolas,monospace;font-size:.92em;background:#eef0ea;padding:.05rem .3rem;border-radius:3px}
+pre{background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:4px;padding:.8rem 1rem;margin:.75rem 0 1rem;overflow-x:auto;line-height:1.5}
+pre code{background:none;padding:0}
 
 @media (max-width:48rem){
   .hunt-intro{grid-template-columns:1fr}

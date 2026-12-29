@@ -6,13 +6,15 @@ It is plain HTML, CSS and a small JavaScript file. There is nothing to install o
 
 ## Data Analytics: The Lost Silver Mine
 
-A second course in the `data-analytics` folder: a treasure hunt in 20 stops across Kentucky, using spreadsheets, SQL, Tableau, Python and R with the USGS mine records. Stops 1 to 3 are open. The other stops are in preparation.
+A second course in the `data-analytics` folder: a treasure hunt in 20 stops across Kentucky, using spreadsheets, SQL, Tableau, Python and R with the USGS mine records. Stops 1 to 6 are open. The other stops are in preparation.
 
 - `data-analytics/index.html`: hunt map and list of stops
 - `data-analytics/start.html`: the assignment, the legend, how the hunt works, and the tools
-- `data-analytics/stop-1.html` to `stop-3.html`: Area 1 WebQuests, each with a lock
+- `data-analytics/stop-1.html` to `stop-6.html`: WebQuests for Areas 1 and 2, each with a lock
+- `data-analytics/video`: training videos and their captions. The first one is for Stop 6
+- `data-analytics/first-sql-query-transcript.html`: transcript of the Stop 6 video
 - `data-analytics/hunt.css`, `data-analytics/hunt.js`: hunt styling, locks and saved progress
-- `data-analytics/data`: Kentucky mineral sites (Excel and CSV), public domain from USGS
+- `data-analytics/data`: Kentucky mineral sites (Excel and CSV), public domain from USGS, and a list of the 120 counties (CSV), public domain from the U.S. Census Bureau
 - `data-analytics/img`: John Filson's 1784 map, public domain
 
 The lock answers are stored only in encrypted form. The answer key and master key are kept off GitHub.

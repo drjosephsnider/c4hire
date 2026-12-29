@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your First SQL Query Video Transcript | C4Hire</title>
+<meta name="description" content="Your First SQL Query: the narration and a description of what is shown on screen.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="hunt.css">
+<script src="hunt.js" defer></script>
+</head>
+<body class="plain hunt">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="../index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="../index.html">Courses</a></li><li><a href="index.html" data-hunt>Hunt map</a></li><li><a href="start.html" data-hunt>Start here</a></li><li><a href="../outside.html">Consultant for Hire</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="reading">
+<p class="label">Stop 6: Your First SQL Query</p>
+<h1>Your First SQL Query Video Transcript</h1>
+<p class="lead">This transcript has the full narration and describes what is shown on screen. The video is 1 minute and 49 seconds long.</p>
+<p><a href="stop-6.html#process" data-hunt>Back to Stop 6</a></p>
+<section><h2>Introduction</h2><p><strong>On screen:</strong> The title, &quot;Stop 6: Your First SQL Query.&quot;</p><p><strong>Narrator:</strong> Your first SQL query. In this video, you will load a table into BigQuery and ask it a few questions.</p></section>
+<section><h2>The table</h2><p><strong>On screen:</strong> A table named shop.orders with the columns order_id, customer, city, item and amount. The rows are: 1, Reed Auto, Louisville, Rolls, 40; 2, Hill Dental, Lexington, Cake, 65; 3, Park School, Louisville, Rolls, 90; 4, Oak Cafe, Frankfort, Apple pie, 55; 5, Reed Auto, Louisville, Cake, 60; 6, Hill Dental, Lexington, Pecan pie, 50; 7, Oak Cafe, Frankfort, Rolls, 35; 8, Park School, Louisville, Apple pie, 75.</p><p><strong>Narrator:</strong> Here is an example. A bakery keeps a table of its orders. Each row is one order, and there are eight of them.</p><p><strong>On screen:</strong> The city column is highlighted.</p><p><strong>Narrator:</strong> Each column is one fact about the order, such as the customer, the city, or the item.</p></section>
+<section><h2>Load the table</h2><p><strong>On screen:</strong> Step 1 of 4: Create a dataset. Name it shop.</p><p><strong>Narrator:</strong> First, load the file. In BigQuery, create a dataset to hold your tables. This one is named shop.</p><p><strong>On screen:</strong> Steps 2 to 4: In the dataset, choose Create table, then Upload, and pick the CSV file. Name the table orders and check Auto detect. Click Create table.</p><p><strong>Narrator:</strong> Then create a table, choose upload, and pick your file. Name the table orders, and check auto detect, so BigQuery works out the columns for you.</p></section>
+<section><h2>Choose the columns</h2><p><strong>On screen:</strong> A query: SELECT customer, item FROM shop.orders. The SELECT line is highlighted.</p><p><strong>Narrator:</strong> Now write a query. Select names the columns you want to see. Put a comma between them.</p><p><strong>On screen:</strong> The FROM line is highlighted.</p><p><strong>Narrator:</strong> From names the table. Type the dataset, a period, and the table name.</p><p><strong>On screen:</strong> The query and its results: all eight rows, with only the customer and item columns.</p><p><strong>Narrator:</strong> Click run. You get all eight orders, but only the two columns you asked for.</p></section>
+<section><h2>Choose the rows</h2><p><strong>On screen:</strong> A third line is added: WHERE city = 'Louisville'. In the table, orders 1, 3, 5 and 8 are highlighted.</p><p><strong>Narrator:</strong> To keep only some of the rows, add a where line. This one keeps the orders from Louisville. Text goes inside single quotes.</p><p><strong>On screen:</strong> The results have four rows: Reed Auto, Rolls; Park School, Rolls; Reed Auto, Cake; Park School, Apple pie.</p><p><strong>Narrator:</strong> Run it again, and there are four rows. The table itself has not changed. A query only shows you what you asked for.</p></section>
+<section><h2>Count the rows</h2><p><strong>On screen:</strong> The query is now SELECT COUNT(*) FROM shop.orders WHERE city = 'Louisville'. The result is 4.</p><p><strong>Narrator:</strong> If you only need to know how many, select count, with a star in parentheses. The answer is four, the same as the rows we just counted.</p></section>
+<section><h2>Find part of a word</h2><p><strong>On screen:</strong> The query is SELECT customer, item FROM shop.orders WHERE item LIKE '%pie%'. The results have three rows: Oak Cafe, Apple pie; Hill Dental, Pecan pie; Park School, Apple pie.</p><p><strong>Narrator:</strong> What about pies? There are two kinds. Use the word like, and put a percent sign on each side. The percent sign stands for any text. Now you get all three pie orders.</p><p><strong>On screen:</strong> The query has a capital P: LIKE '%Pie%'. The result is 0 rows, because the table says pie with a small p.</p><p><strong>Narrator:</strong> Watch your capital letters. If you type Pie with a capital P, you get nothing, because the table has a small p.</p></section>
+<section><h2>Summary</h2><p><strong>On screen:</strong> Four steps. 1. SELECT the columns you want to see. 2. FROM the table they are in. 3. WHERE the rows match. 4. Check the answer against the table.</p><p><strong>Narrator:</strong> Select the columns, from the table, where the rows match. Then check your answer. Now try it yourself with the mine records.</p></section>
+<p><a class="button" href="stop-6.html#process" data-hunt>Back to Stop 6</a></p>
+</div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2026 C4Hire. Newly Designed by Joseph A. Snider. This course is not affiliated with or endorsed by Google.</p>
+</footer>
+</body>
+</html>

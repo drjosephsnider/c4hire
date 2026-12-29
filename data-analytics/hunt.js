@@ -160,5 +160,6 @@
       out.hidden = false;
     });
   }
+  load(); // Finds out whether this browser will save, on pages with no lock.
   carry();
 })();

@@ -1,0 +1,144 @@
+WEBVTT
+
+00:00.600 --> 00:02.510
+Your first SQL query.
+
+00:03.540 --> 00:06.800
+In this video, you will load a table
+into BigQuery and ask it a few
+
+00:06.800 --> 00:07.430
+questions.
+
+00:08.720 --> 00:09.870
+Here is an example.
+
+00:10.940 --> 00:12.670
+A bakery keeps a table of its orders.
+
+00:13.120 --> 00:15.470
+Each row is one order, and
+there are eight of them.
+
+00:16.140 --> 00:19.310
+Each column is one fact about
+the order, such as the customer,
+
+00:19.420 --> 00:20.670
+the city, or the item.
+
+00:21.560 --> 00:22.830
+First, load the file.
+
+00:23.440 --> 00:26.270
+In BigQuery, create a
+dataset to hold your tables.
+
+00:26.520 --> 00:27.870
+This one is named shop.
+
+00:28.940 --> 00:32.590
+Then create a table, choose
+upload, and pick your file.
+
+00:33.520 --> 00:36.140
+Name the table orders,
+and check auto detect,
+
+00:36.140 --> 00:39.010
+so BigQuery works out
+the columns for you.
+
+00:39.680 --> 00:40.890
+Now write a query.
+
+00:41.540 --> 00:43.690
+Select names the columns
+you want to see.
+
+00:43.840 --> 00:45.210
+Put a comma between them.
+
+00:45.900 --> 00:47.190
+From names the table.
+
+00:47.560 --> 00:50.410
+Type the dataset, a period,
+and the table name.
+
+00:50.920 --> 00:51.730
+Click run.
+
+00:52.440 --> 00:55.770
+You get all eight orders, but only
+the two columns you asked for.
+
+00:56.260 --> 00:59.210
+To keep only some of the
+rows, add a where line.
+
+00:59.660 --> 01:01.570
+This one keeps the
+orders from Louisville.
+
+01:02.340 --> 01:04.130
+Text goes inside single quotes.
+
+01:04.940 --> 01:06.970
+Run it again, and there are four rows.
+
+01:07.400 --> 01:09.170
+The table itself has not changed.
+
+01:09.340 --> 01:11.410
+A query only shows you
+what you asked for.
+
+01:12.080 --> 01:14.800
+If you only need to know
+how many, select count,
+
+01:14.800 --> 01:16.450
+with a star in parentheses.
+
+01:17.140 --> 01:19.870
+The answer is four, the same
+as the rows we just counted.
+
+01:20.380 --> 01:21.730
+What about pies?
+
+01:22.140 --> 01:23.230
+There are two kinds.
+
+01:23.620 --> 01:26.810
+Use the word like, and put a
+percent sign on each side.
+
+01:27.280 --> 01:29.250
+The percent sign stands for any text.
+
+01:30.040 --> 01:31.650
+Now you get all three pie orders.
+
+01:32.700 --> 01:34.070
+Watch your capital letters.
+
+01:34.340 --> 01:36.920
+If you type Pie with a
+capital P, you get nothing,
+
+01:36.920 --> 01:39.070
+because the table has a small p.
+
+01:40.300 --> 01:43.810
+Select the columns, from the
+table, where the rows match.
+
+01:43.960 --> 01:45.030
+Then check your answer.
+
+01:45.680 --> 01:47.650
+Now try it yourself
+with the mine records.
+
