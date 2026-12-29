@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cleaning with SQL Video Transcript | C4Hire</title>
+<meta name="description" content="Cleaning with SQL: the narration and a description of what is shown on screen.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="hunt.css">
+<script src="hunt.js" defer></script>
+</head>
+<body class="plain hunt">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="../index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="../index.html">Courses</a></li><li><a href="index.html" data-hunt>Hunt map</a></li><li><a href="start.html" data-hunt>Start here</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="reading">
+<p class="label">Stop 8: Cleaning with SQL</p>
+<h1>Cleaning with SQL Video Transcript</h1>
+<p class="lead">This transcript has the full narration and describes what is shown on screen. The video is 1 minute and 44 seconds long.</p>
+<p><a href="stop-8.html#process" data-hunt>Back to Stop 8</a></p>
+<section><h2>Introduction</h2><p><strong>On screen:</strong> The title, &quot;Stop 8: Cleaning with SQL.&quot;</p><p><strong>Narrator:</strong> Cleaning with SQL. In this video, you will find missing values, fill them in, and build a clean table from a raw one.</p></section>
+<section><h2>The table</h2><p><strong>On screen:</strong> A table named shop.plants with the columns id, name, kind, other_kind, price. The rows are: 1, Red Maple, Shade tree, null, 45; 2, Lilac, Shrub, null, 20; 3, Dogwood, null, Small tree, 30; 4, Daisy, Flower, null, 6; 5, Rose, null, Shrub, call; 6, White Oak, Tree, null, 60.</p><p><strong>Narrator:</strong> Here is an example. A plant nursery keeps a table of its plants. Each row is one plant.</p><p><strong>On screen:</strong> The rows for Dogwood and Rose are highlighted. The kind column is null in both.</p><p><strong>Narrator:</strong> Two plants have no kind. The word null means that the value is missing. It is not a zero, and it is not an empty word.</p></section>
+<section><h2>Find the missing values</h2><p><strong>On screen:</strong> The query is SELECT COUNT(*) FROM shop.plants WHERE kind = NULL. The result is 0.</p><p><strong>Narrator:</strong> How many are missing? If you write, where kind equals null, you get zero. Nothing is ever equal to null.</p><p><strong>On screen:</strong> The last line is now WHERE kind IS NULL. The result is 2.</p><p><strong>Narrator:</strong> Write, where kind is null, and you get two. That is the right answer.</p></section>
+<section><h2>Fill them in</h2><p><strong>On screen:</strong> The query is SELECT name, COALESCE(kind, other_kind) AS main_kind FROM shop.plants. The results have a kind for all six plants. Dogwood is Small tree and Rose is Shrub.</p><p><strong>Narrator:</strong> The nursery put some of the kinds in another column. COALESCE takes the first value that is not missing. Now every plant has a kind.</p></section>
+<section><h2>Change the type</h2><p><strong>On screen:</strong> The query is SELECT name, SAFE_CAST(price AS INT64) AS price FROM shop.plants. The prices are 45, 20, 30, 6, null and 60. The raw price for Rose was the word call.</p><p><strong>Narrator:</strong> The prices were loaded as text, because one of them says call. SAFE_CAST turns them into numbers. The one that is not a number becomes null, so check how many you lose.</p></section>
+<section><h2>Build a clean table</h2><p><strong>On screen:</strong> The query starts with CREATE TABLE shop.plants_clean AS, followed by a SELECT with both fixes. A note says the raw table has 6 rows and the clean table has 6 rows.</p><p><strong>Narrator:</strong> Put the fixes in one query, and add create table at the top. The raw table stays the way it was. Then count the rows. There were six before, and there are six now.</p></section>
+<section><h2>Put rows in groups</h2><p><strong>On screen:</strong> The query uses CASE. When LOWER(main_kind) is LIKE '%tree%', then Tree. When it is LIKE '%shrub%', then Shrub. Else Other. The results are: Red Maple, Tree; Lilac, Shrub; Dogwood, Tree; Daisy, Other; Rose, Shrub; White Oak, Tree.</p><p><strong>Narrator:</strong> Shade tree, small tree, and tree are all trees. Case gives each row a label. It goes down the list and stops at the first line that is true. Lower makes the letters small, so capitals do not matter.</p><p><strong>On screen:</strong> The ELSE line is highlighted, and so is the row for Daisy, which is in Other.</p><p><strong>Narrator:</strong> Anything that does not match goes into other. Look at those rows. They may need a line of their own.</p></section>
+<section><h2>Summary</h2><p><strong>On screen:</strong> Four steps. 1. Find missing values with IS NULL. 2. Fill them in with COALESCE. 3. Build a new table and count its rows. 4. Group the labels with CASE.</p><p><strong>Narrator:</strong> Find the missing values and fill them in. Build a new table and count its rows. Then put the labels in groups. Save your queries, because they show what you did. Now try it yourself with the mine records.</p></section>
+<p><a class="button" href="stop-8.html#process" data-hunt>Back to Stop 8</a></p>
+</div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2026 C4Hire. Newly Designed by Joseph A. Snider. This course is not affiliated with or endorsed by Google.</p>
+</footer>
+</body>
+</html>

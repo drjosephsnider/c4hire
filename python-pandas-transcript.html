@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Python and pandas Video Transcript | C4Hire</title>
+<meta name="description" content="Python and pandas: the narration and a description of what is shown on screen.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="hunt.css">
+<script src="hunt.js" defer></script>
+</head>
+<body class="plain hunt">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="../index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="../index.html">Courses</a></li><li><a href="index.html" data-hunt>Hunt map</a></li><li><a href="start.html" data-hunt>Start here</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="reading">
+<p class="label">Stop 16: Python and pandas</p>
+<h1>Python and pandas Video Transcript</h1>
+<p class="lead">This transcript has the full narration and describes what is shown on screen. The video is 1 minute and 35 seconds long.</p>
+<p><a href="stop-16.html#process" data-hunt>Back to Stop 16</a></p>
+<section><h2>Introduction</h2><p><strong>On screen:</strong> The title, &quot;Stop 16: Python and pandas.&quot;</p><p><strong>Narrator:</strong> Python and pandas. In this video, you will read a file with code, pick out rows, and add up groups.</p></section>
+<section><h2>A notebook</h2><p><strong>On screen:</strong> A cell with the code 2 + 3, and the result, 5. Notes: Type the code in a cell. Press Shift and Enter. The result shows up under it.</p><p><strong>Narrator:</strong> You write Python in a notebook. Type your code in a cell, then press Shift and Enter. The result shows up under the cell. Put one step in each cell, so you can see what each one did.</p></section>
+<section><h2>Read a file</h2><p><strong>On screen:</strong> The code: import pandas as pd sales = pd.read_csv('sales.csv') sales.shape The result: (7, 3). The columns are day, drink, cups. The rows are: Mon, Latte, 12; Mon, Tea, 5; Tue, Latte, 9; Tue, Mocha, 7; Wed, Tea, 8; Wed, Latte, 10; Thu, Mocha, 4.</p><p><strong>Narrator:</strong> This example is a coffee cart that is made up. The first line gets pandas and gives it a short name, pd. The next one reads the file and names the table sales. Shape says there are seven rows and three columns. Check that every time you read a file.</p></section>
+<section><h2>Count and filter</h2><p><strong>On screen:</strong> The code: sales['drink'].value_counts(). The results are Latte 3, Tea 2, Mocha 2. The drink column is highlighted.</p><p><strong>Narrator:</strong> Put the name of a column in square brackets. Then value counts tells you how many rows have each value. Latte is in three rows.</p><p><strong>On screen:</strong> The code: sales[sales['drink'] == 'Latte']. The three Latte rows are highlighted: Monday 12, Tuesday 9, Wednesday 10.</p><p><strong>Narrator:</strong> To keep some of the rows, ask a question inside the brackets. Two equal signs ask if things are the same. One equal sign gives something a name. If you get an error, look there first.</p></section>
+<section><h2>Groups</h2><p><strong>On screen:</strong> The code: (sales.groupby('drink')['cups'] .sum() .sort_values(ascending=False)). The results are Latte 31, Tea 13, Mocha 11. The cups column is highlighted.</p><p><strong>Narrator:</strong> Group by works like a pivot table. Put the rows into groups by drink, take the cups column, and add it up. Then sort it. The cart sold 31 lattes.</p><p><strong>On screen:</strong> Two results. Counting rows: Latte 3, Tea 2, Mocha 2. Adding cups: Latte 31, Tea 13, Mocha 11.</p><p><strong>Narrator:</strong> Look at the two answers. One counts rows and the other adds cups. The computer will give you either one. You have to know which one answers the question.</p></section>
+<section><h2>Summary</h2><p><strong>On screen:</strong> Four points. 1. Check the size when you read a file. 2. Count and filter with square brackets. 3. Group, summarize and sort. 4. Compare it with an answer you trust.</p><p><strong>Narrator:</strong> Check the size when you read a file. Count and filter with square brackets. Group, summarize and sort. And compare it with an answer you trust. Now try it yourself with the mine records.</p></section>
+<p><a class="button" href="stop-16.html#process" data-hunt>Back to Stop 16</a></p>
+</div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2026 C4Hire. Newly Designed by Joseph A. Snider. This course is not affiliated with or endorsed by Google.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cleaning in a Spreadsheet Video Transcript | C4Hire</title>
+<meta name="description" content="Cleaning in a Spreadsheet: the narration and a description of what is shown on screen.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="hunt.css">
+<script src="hunt.js" defer></script>
+</head>
+<body class="plain hunt">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="../index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="../index.html">Courses</a></li><li><a href="index.html" data-hunt>Hunt map</a></li><li><a href="start.html" data-hunt>Start here</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="reading">
+<p class="label">Stop 7: Cleaning in a Spreadsheet</p>
+<h1>Cleaning in a Spreadsheet Video Transcript</h1>
+<p class="lead">This transcript has the full narration and describes what is shown on screen. The video is 1 minute and 50 seconds long.</p>
+<p><a href="stop-7.html#process" data-hunt>Back to Stop 7</a></p>
+<section><h2>Introduction</h2><p><strong>On screen:</strong> The title, &quot;Stop 7: Cleaning in a Spreadsheet.&quot;</p><p><strong>Narrator:</strong> Cleaning in a spreadsheet. In this video, you will fix extra spaces, a blank cell, and cells that hold two things.</p></section>
+<section><h2>The list</h2><p><strong>On screen:</strong> A sheet named signup. The columns are camper, activity, backup. The rows are: Ana Ruiz, Swim, Crafts; Ben Cole, Canoe, Swim, blank; Cal Dean, blank, Canoe; Dee  Park, Crafts, Swim; Eli Moss, Swim, Crafts, blank; Fay Hill, Canoe, blank. The name Dee Park has two spaces in it.</p><p><strong>Narrator:</strong> Here is an example. A summer camp has a sign-up list. There is one row for each camper, with an activity and a backup choice.</p><p><strong>On screen:</strong> The same sheet. A note says to save a copy first and put each fix in a new column.</p><p><strong>Narrator:</strong> Before you fix anything, save a copy. Put each fix in a new column, so you can see the old value next to the new one.</p></section>
+<section><h2>Extra spaces</h2><p><strong>On screen:</strong> Cell A5 is highlighted. It has two spaces between Dee and Park. The formula =TRIM(A5) changes it to one space.</p><p><strong>Narrator:</strong> Look at Dee Park. There are two spaces in the name, and a search with one space will not find it. The TRIM function takes out the extra space.</p></section>
+<section><h2>Blank cells</h2><p><strong>On screen:</strong> A fourth column named main, with the formula =IF(B2&lt;>&quot;&quot;, B2, C2) copied down. For Cal Dean, activity is blank and backup is Canoe, so main is Canoe.</p><p><strong>Narrator:</strong> Cal Dean has no activity, but he has a backup choice. This formula says, if the activity is filled in, use it. If not, use the backup. Now Cal has canoe.</p><p><strong>On screen:</strong> Cell D4, Canoe, is highlighted.</p><p><strong>Narrator:</strong> That is your rule, not something Cal told you. So write it down.</p></section>
+<section><h2>Two things in one cell</h2><p><strong>On screen:</strong> Two cells are highlighted: Canoe, Swim for Ben Cole and Swim, Crafts for Eli Moss. A note says a count of Swim finds only Ana.</p><p><strong>Narrator:</strong> Now look at Ben and Eli. Each one has two activities in one cell. If you count the cells that say swim, you only find Ana.</p><p><strong>On screen:</strong> The activities are now in two columns. Ben Cole has Canoe and Swim. Eli Moss has Swim and Crafts. In the Data menu, the command is Split text to columns in Google Sheets and Text to Columns in Excel.</p><p><strong>Narrator:</strong> Split them. In Google Sheets, open the data menu and choose split text to columns. In Excel, it is called text to columns. Now each cell holds one thing.</p><p><strong>On screen:</strong> Two lines: Canoe, Swim with a space after the comma, and Canoe,Swim with no space. A note says to replace the comma and space with a comma before you split.</p><p><strong>Narrator:</strong> One thing to watch. There is a space after the comma. If it stays, it ends up in front of swim, and your count will miss it. Replace the comma and space with just a comma before you split.</p></section>
+<section><h2>Count before and after</h2><p><strong>On screen:</strong> A sheet of counts. Swim: 1 before, 3 after. Canoe: 1 before, 3 after. Crafts: 1 before, 2 after. The total is 3 before and 8 after. A note says 6 campers, 2 of them picked two activities, and 6 + 2 = 8.</p><p><strong>Narrator:</strong> Count before and after. Swim goes from one to three. The total is now eight, but there are only six campers. That is right, because two of them picked two activities.</p></section>
+<section><h2>Summary</h2><p><strong>On screen:</strong> Four steps. 1. Save a copy of the raw data. 2. Put each fix in a new column. 3. Put one thing in each cell. 4. Count before and after, and explain the change.</p><p><strong>Narrator:</strong> Save a copy. Put each fix in a new column. Keep one thing in each cell. Then count before and after, and be able to explain the change. Now try it yourself with the mine records.</p></section>
+<p><a class="button" href="stop-7.html#process" data-hunt>Back to Stop 7</a></p>
+</div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2026 C4Hire. Newly Designed by Joseph A. Snider. This course is not affiliated with or endorsed by Google.</p>
+</footer>
+</body>
+</html>

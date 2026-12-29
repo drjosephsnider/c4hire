@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stop 14: Tableau Public | C4Hire</title>
+<meta name="description" content="Stop 14 of the Lost Silver Mine hunt: map records in Tableau Public with color and filters.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="hunt.css">
+<script src="hunt.js" defer></script>
+</head>
+<body class="plain hunt">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="../index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="../index.html">Courses</a></li><li><a href="index.html" data-hunt>Hunt map</a></li><li><a href="start.html" data-hunt>Start here</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="gate" data-need="13" data-box="mQSUxhd3h2i6YGbb.Lj39Z+bl+qoFY0ciKCj8CeuKYVA=" hidden>
+<p class="label">Stop 14 is locked</p>
+<h1 tabindex="-1">Solve Stop 13 first</h1>
+<p>This stop opens with the key from <a href="stop-13.html" data-hunt>Stop 13</a>. If you solved it on another computer, type that key here.</p>
+<form><label for="gate14">Key from Stop 13</label><input id="gate14" autocomplete="off" spellcheck="false"><button class="button" type="submit">Open Stop 14</button><p class="lock-msg" role="status"></p></form>
+</div><div class="lesson stop-body">
+<nav class="toc" aria-label="On this page"><ul><li><a href="#introduction">Introduction</a></li><li><a href="#task">Task</a></li><li><a href="#process">Process</a></li><li><a href="#lock">The lock</a></li><li><a href="#evaluation">Evaluation</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#credits">Credits</a></li></ul></nav>
+<header><p class="label">Stop 14 of 20: Print Shop, Pike County</p>
+<h1 tabindex="-1">Tableau Public</h1>
+<p class="lead">A WebQuest on putting records on a map, and on seeing what a table does not show.</p></header>
+<div class="prose">
+<section id="introduction"><h2>Introduction</h2>
+<p>So far you have worked with county names. But every record also has a latitude and a longitude, so you can put all 615 of them on a map. A map can show you things that are hard to see in a table, such as a cluster of mines or a dot in the wrong place.</p>
+<p>You will use <strong>Tableau Public</strong>. It is free, and you can use it in your browser or as an app on your computer. Tableau calls a chart or map a viz.</p>
+<p><strong>Anything you publish on Tableau Public can be seen by anyone on the internet</strong> (Tableau, n.d.). The mine data is public domain, so that is fine here. Never put student records, patient records or anything private there.</p>
+<p>Tableau sorts your fields into two kinds. A <strong>dimension</strong> is something you group by, such as county. A <strong>measure</strong> is a number you can add up or average. Tableau has to guess which is which, and it guesses that some ID numbers are measures.</p>
+<p>Be careful with color. Red and green look alike to many people who are color blind, and color drops out if someone prints your map in black and white (Crameri et al., 2020). Use only a few colors, and pick ones that differ in how light or dark they are.</p></section>
+<section id="task"><h2>The Task</h2>
+<p>In this stop, you will be able to:</p>
+<ol><li>Load a file into Tableau Public and put it on a map</li><li>Color the dots by group and choose colors people can tell apart</li><li>Use a filter and the map to find a location that does not fit</li></ol></section>
+<section id="process"><h2>The Process</h2>
+<p>First run the video. Then set up your account and work the practice problems. The video uses a town with community gardens that is made up, so you will do your own work on the practice problems and the lock.</p><div class="video"><video controls preload="metadata" playsinline poster="img/tableau-map-poster.jpg" aria-label="A Map in Tableau Public"><source src="video/tableau-map.mp4" type="video/mp4"><track kind="captions" src="video/tableau-map.vtt" srclang="en" label="English" default></video></div>
+<p><a href="tableau-map-transcript.html" data-hunt>Read the transcript</a>, which also describes what is shown on screen. The video is 1 minute and 45 seconds long and uses a computer-generated voice.</p><h3>Set up Tableau Public</h3>
+<ol><li>Go to <a href="https://public.tableau.com/">public.tableau.com</a> and sign up for a free account. Your profile is public, so you do not have to use your full name. You have to confirm your email before you can sign in.</li>
+<li>Download the <a href="data/kentucky-sites-clean.csv">clean mineral sites CSV file</a>. It has the fixes from Stops 7 and 8 and the mineral groups from Stop 8. The locations have not been changed.</li>
+<li>In Tableau Public, choose <strong>Create</strong>, then <strong>Web Authoring</strong>. Choose <strong>Upload from computer</strong> and pick the file.</li>
+<li>Click <strong>Sheet 1</strong> at the bottom.</li></ol>
+<p>If you do not want to publish your work, use the free Tableau Desktop Public Edition. It can save the file on your computer, and you can turn in a picture of your screen.</p><p>Menu names can change. If yours look different, use the <a href="https://help.tableau.com/current/pro/desktop/en-us/maps_howto_simple.htm">Tableau instructions for a simple map</a>.</p><div class="problem"><h3>Practice problem 1</h3>
+<p>Make the map.</p><ol><li>In the list of fields on the left, find <code>dep_id</code>. If it is below the line, drag it above the line. That makes it a dimension.</li><li>Double-click <code>Longitude</code>, then double-click <code>Latitude</code>. You get a map with one dot.</li><li>Drag <code>dep_id</code> to <strong>Detail</strong> on the Marks card. If Tableau warns you about the number of items, add all of them.</li><li>Drag <code>site_name</code> and <code>county</code> to Detail too, so you see them when you point to a dot.</li></ol><p>How many marks does the bar at the bottom of the window show? Why was there only one dot at first? Which dot is farthest north?</p>
+<details><summary>Check your results</summary><p>It should show 615 marks. You will not see that many dots, because some of them are on top of each other. At Stop 5 you found records at almost the same place.</p><p>At first, Tableau averaged all of the latitudes and all of the longitudes, and put one dot at the average. When you added <code>dep_id</code>, you told it to make one dot for each record.</p><p>The dot farthest north is Belleview Plant Pit. Its county is Boone, but the dot is in Indiana. You found it at Stop 9 by sorting. On the map you can see it.</p></details></div><div class="problem"><h3>Practice problem 2</h3>
+<p>Drag <code>mineral_group</code> to <strong>Color</strong>. To change the colors, open the menu on the color legend and choose <strong>Edit Colors</strong>. Pick a palette that works for people who are color blind.</p><p>Which group makes a tight cluster in western Kentucky? Which group is spread across the state?</p>
+<details><summary>Check your results</summary><p>Fluorspar makes the cluster in the west, in and around Crittenden, Livingston and Caldwell counties. Stone is spread across the state.</p><p>With five colors on the map, it is hard to follow any one of them. In the lock, you will use a filter to look at one group at a time.</p></details></div><div class="problem"><h3>Practice problem 3</h3>
+<p>Add a second sheet and make a bar chart of the groups.</p><ol><li>Drag <code>mineral_group</code> to <strong>Rows</strong>.</li><li>Drag the field that ends in <strong>(Count)</strong> to <strong>Columns</strong>. It is at the bottom of the list.</li><li>Click the sort button in the toolbar to put the largest first.</li></ol><p>Do the numbers match your query at Stop 8?</p>
+<details><summary>Check your results</summary><div class="scroll" tabindex="0" role="region" aria-label="Records by mineral group"><table class="fit"><thead><tr><th scope="col">Group</th><th scope="col">Records</th></tr></thead><tbody><tr><th scope="row">Clay</th><td>173</td></tr><tr><th scope="row">Fluorspar</th><td>166</td></tr><tr><th scope="row">Stone</th><td>134</td></tr><tr><th scope="row">Other</th><td>93</td></tr><tr><th scope="row">Sand and gravel</th><td>49</td></tr></tbody></table></div><p>They match, and they add up to 615. Click the label button in the toolbar to see the numbers on the bars.</p></details></div><div class="lockbox" id="lock">
+<h3>The lock for Stop 14</h3>
+<p>Go back to your map. Drag <code>mineral_group</code> to <strong>Filters</strong> and check only Fluorspar.</p>
+<p>Most of the 166 dots are in the cluster in the west. Four more are close together in central Kentucky. One dot is by itself, between the two.</p>
+<p>Point to that dot and read the county. The county in the record does not fit the place on the map. The county in the record is the key.</p>
+<form class="lock" data-stop="14" data-box="VmO/L2d9O2++bpEl.5j2fxDleMFoFxo196ASLaMHfon3NU2tQb1GjPLN0v8v4z9IWay6IIaF5OZwBRqGsylV2SoOACZzxKzwk96Zrn32MLjzxht73qfwA9mKyOmKjwLp1WQaFmZP5HYpOncXAX9HMKppLbL/4y6RZpcPo8QF/nP3sqqIPcohYO3lOm4WO7H7g/FxIKjklH/m2953dnYBZfIHoXOHurQHMQ1Tq8FVJqPW2yZIZPcCAvLRQHxJcgfHfdYoLjRZNKeN2UZnUnhdnWa3KQFFX5NNWxz5iYgxaXKTAScyA/qjFfOmrAn4BLkVzLRSM1fUw0k0dgPGkk5hGWIZMaUzJB9Ja7tDnhbp+4nfYWJ9yGII8fAU+GipqfJIxPh2lBNINOyXGXeebTmS8GTLzHeq7m/t63hU+vcgr5qumj04Cj4b6V/3EpaDFC8l+vPh4MaF3uGXcSB4Xdw5BFzBou7fdb1R4wJKNi0U5wbJ+vY4WbhzN6QxIc/RejyZSK0tkuRaYHPF74G4zf3OKUmsDMQ7JFlG8hSFkMrZrOKt0qt42uLQGYikplc39PZpfVtc53zX6eOJQQX/q9WwvNN5qLG3icTGPmI7F9keiZsLjdGRn0/IXLEZ+RrWWqVsKvaEcGBTXzvUof5TDRkCaisgYIwBB0juN0fKsMElnF1Arakx7Ua6n/B48PZWW155+lUBL5/VE1YssA00hLc/j1ouLJV35Y3fzWjfqS1ADyHGvjz9IvwkkDyUi+0yw9U2XsF97ZUn4ZrU6j1G/vXAaGENqSkUYG0XDv//6inFNxqnkA3KVBSzhBEjP7LdyxedqMz9rN41XUs84BNIbu1LZKrMlRII1BMPUSfcSStq93a+AwpEqwM5l7Oo99pj7JGHadkAeHdK/19oeYH0ml8L52w0mJbozk/V1AH3o9xUCW1wVRwXW1QpAqrlmQhDy2w8AhESfiei6eDlq8hbQ19NhGvEyQkZsH9aTuu6qzWTCOZU=" hidden>
+<label for="key14">Key (a Kentucky county)</label>
+<input id="key14" autocomplete="off" spellcheck="false" autocapitalize="characters">
+<button class="button" type="submit">Try the key</button>
+<p class="lock-msg" role="status"></p>
+</form>
+<noscript><p class="note">Turn on JavaScript to use the lock. You can still do the work and turn in your evidence note.</p></noscript>
+<div class="reveal" tabindex="-1" hidden></div>
+<div class="hints"><details><summary>Hint 1</summary><div><p>If the box does not show the county, drag <code>county</code> to Detail on the Marks card.</p></div></details><details><summary>Hint 2</summary><div><p>Zoom out until you can see the whole state. Start at the cluster in the west and move to the right.</p></div></details><details><summary>Hint 3</summary><div><p>The dot is south of Owensboro, at about 37.5 north and 87.2 west. The site is named H M Mine. The county you want is the one written in the record, not the one under the dot.</p></div></details><details><summary>Worked steps</summary><div><ol><li>Drag <code>mineral_group</code> to Filters. Check Fluorspar and click OK. The bar at the bottom should show 166 marks.</li><li>Find the cluster on the left side of the map and the four dots near the middle of the state.</li><li>Point to the one dot between them. The site name is H M Mine, and the longitude is -87.1897.</li><li>Read <code>county</code> in the box. That is the key.</li></ol></div></details></div>
+</div><h3>Save your work</h3>
+<p>Choose <strong>File</strong>, then <strong>Publish As</strong> (some versions say <strong>Save</strong>). Give it a name. You will use the same workbook at Stop 15. Put the link to your map in your evidence note. If you saved it on your computer, use a picture of the map instead.</p><p>Write your evidence note for this stop and turn it in to Brightspace. Use three sentences:</p><ol><li>The claim: what the legend, or the question, says.</li><li>What the data show.</li><li>The limits: what the data cannot tell you.</li></ol></section>
+<section id="evaluation"><h2>Evaluation</h2>
+<p>There is a maximum of 8 points for this stop. Turn in your evidence note to Brightspace.</p><div class="scroll" tabindex="0" role="region" aria-label="Scoring rubric"><table><thead><tr><th scope="col">Objective</th><th scope="col">Beginning<br>1</th><th scope="col">Developing<br>2</th><th scope="col">Accomplished<br>3</th><th scope="col">Exemplary<br>4</th><th scope="col">Score</th></tr></thead><tbody><tr><th scope="row">Build the map</th><td>For 0 or 1 of the practice problems, the student can accurately map every record and color the dots by group.</td><td>For 2 of the practice problems, the student can accurately map every record and color the dots by group.</td><td>For 3 of the practice problems, the student can accurately map every record and color the dots by group.</td><td>For 3 practice problems and the evidence note, the student can accurately map every record and color the dots by group.</td><td>1-4</td></tr><tr><th scope="row">Read the map</th><td>For 0 or 1 of the practice problems, the student can accurately use the map to find a pattern and a location that does not fit.</td><td>For 2 of the practice problems, the student can accurately use the map to find a pattern and a location that does not fit.</td><td>For 3 of the practice problems, the student can accurately use the map to find a pattern and a location that does not fit.</td><td>For 3 practice problems and the evidence note, the student can accurately use the map to find a pattern and a location that does not fit.</td><td>1-4</td></tr></tbody><tfoot><tr><th scope="row" colspan="5">Total</th><td>2-8</td></tr></tfoot></table></div></section>
+<section id="conclusion"><h2>Conclusion</h2>
+<p>To master a map, a person needs to make sure there is one mark for each record, use a few colors that everyone can tell apart, and question any dot that does not fit. Check what you are publishing before you publish it.</p>
+<p>If you reached at least a score of 6 from the rubric above, you are ready to move to the next stop. If not, work the practice problems again.</p>
+<p><a class="button" href="index.html" data-hunt>Back to the hunt map</a></p></section>
+<section id="credits" class="refs"><h2>Credits &amp; References</h2>
+<p style="padding:0;text-indent:0">The practice problems and the video are original material. The town and the community gardens in the video are made up. The mine data is from the U.S. Geological Survey and is public domain. The concepts can also be found in the following references:</p>
+<p>Crameri, F., Shephard, G. E., &amp; Heron, P. J. (2020). The misuse of colour in science communication. <cite>Nature Communications, 11</cite>, Article 5444. <a href="https://doi.org/10.1038/s41467-020-19160-7">https://doi.org/10.1038/s41467-020-19160-7</a></p><p>Tableau. (n.d.). <cite>Tableau Public FAQ</cite>. Retrieved December 29, 2026, from <a href="https://help.tableau.com/current/public/desktop/en-us/public_faq.htm">https://help.tableau.com/current/public/desktop/en-us/public_faq.htm</a></p></section>
+</div></div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2026 C4Hire. Newly Designed by Joseph A. Snider. This course is not affiliated with or endorsed by Google.</p>
+</footer>
+</body>
+</html>

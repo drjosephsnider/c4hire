@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stop 6: Your First SQL Query | C4Hire</title>
+<meta name="description" content="Stop 6 of the Lost Silver Mine hunt: load a CSV file into BigQuery and write queries with SELECT, FROM and WHERE.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="hunt.css">
+<script src="hunt.js" defer></script>
+</head>
+<body class="plain hunt">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="../index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="../index.html">Courses</a></li><li><a href="index.html" data-hunt>Hunt map</a></li><li><a href="start.html" data-hunt>Start here</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="gate" data-need="5" data-box="pVs9jhyo0V2dPuqG.z6fhZ5CMl/ePDJ6q0x6bwvK5cL0=" hidden>
+<p class="label">Stop 6 is locked</p>
+<h1 tabindex="-1">Solve Stop 5 first</h1>
+<p>This stop opens with the key from <a href="stop-5.html" data-hunt>Stop 5</a>. If you solved it on another computer, type that key here.</p>
+<form><label for="gate6">Key from Stop 5</label><input id="gate6" autocomplete="off" spellcheck="false"><button class="button" type="submit">Open Stop 6</button><p class="lock-msg" role="status"></p></form>
+</div><div class="lesson stop-body">
+<nav class="toc" aria-label="On this page"><ul><li><a href="#introduction">Introduction</a></li><li><a href="#task">Task</a></li><li><a href="#process">Process</a></li><li><a href="#lock">The lock</a></li><li><a href="#evaluation">Evaluation</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#credits">Credits</a></li></ul></nav>
+<header><p class="label">Stop 6 of 20: Courthouse, Monroe County</p>
+<h1 tabindex="-1">Your First SQL Query</h1>
+<p class="lead">A WebQuest on loading a table into BigQuery and asking it questions with SELECT, FROM and WHERE.</p></header>
+<div class="prose">
+<section id="introduction"><h2>Introduction</h2>
+<p><strong>SQL</strong> is the language most databases use to answer questions. A question written in SQL is called a <strong>query</strong>. Don Chamberlin and Ray Boyce designed it at IBM in the 1970s for people without training in mathematics or programming (Chamberlin, 2012).</p>
+<p>You tell the database what you want, and it works out how to find it. Most of your queries will have three parts:</p>
+<pre><code>SELECT site_name, county
+FROM hunt.sites
+WHERE dev_stat = 'Plant'</code></pre>
+<ul><li><strong>SELECT</strong> names the columns you want to see.</li><li><strong>FROM</strong> names the table.</li><li><strong>WHERE</strong> keeps only the rows that match. Text goes inside single quotes.</li></ul>
+<p>To count rows instead of listing them, use <code>SELECT COUNT(*)</code>.</p>
+<p>A query does not change the table. If you get it wrong, fix it and run it again.</p>
+<p>You will use BigQuery, which is Google's online database. Its sandbox is free and does not ask for a credit card. Tables in the sandbox are deleted after 60 days (Google Cloud, n.d.), so keep a copy of your queries in a document.</p></section>
+<section id="task"><h2>The Task</h2>
+<p>In this stop, you will be able to:</p>
+<ol><li>Load a CSV file into BigQuery</li><li>Write a query with SELECT, FROM and WHERE</li><li>Count matching rows with COUNT(*) and find text with LIKE</li></ol></section>
+<section id="process"><h2>The Process</h2>
+<p>First run the video. Then set up BigQuery and work the practice problems. The video uses a made-up bakery, so you will write your own queries for the mine records.</p><div class="video"><video controls preload="metadata" playsinline poster="img/first-sql-query-poster.jpg" aria-label="Your First SQL Query"><source src="video/first-sql-query.mp4" type="video/mp4"><track kind="captions" src="video/first-sql-query.vtt" srclang="en" label="English" default></video></div>
+<p><a href="first-sql-query-transcript.html" data-hunt>Read the transcript</a>, which also describes what is shown on screen. The video is 1 minute and 49 seconds long and uses a computer-generated voice.</p><h3>Set up BigQuery</h3>
+<ol><li>Download the <a href="data/kentucky-mineral-sites.csv">Kentucky mineral sites CSV file</a>.</li>
+<li>Go to <a href="https://console.cloud.google.com/bigquery">console.cloud.google.com/bigquery</a>, sign in with a Google account, and create a project. If your school account does not allow it, use a personal Google account.</li>
+<li>Next to your project name, open the menu, choose <strong>Create dataset</strong>, and name it <code>hunt</code>.</li>
+<li>Open the dataset and choose <strong>Create table</strong>. For <strong>Create table from</strong>, pick <strong>Upload</strong> and choose the CSV file.</li>
+<li>Name the table <code>sites</code>. Under Schema, check <strong>Auto detect</strong>. Then click <strong>Create table</strong>.</li>
+<li>Click <strong>SQL query</strong> to open a blank query, type it in, and click <strong>Run</strong>.</li></ol>
+<p>The names on the screen change from time to time. If something is not where these steps say, use <a href="https://cloud.google.com/bigquery/docs/loading-data-local">Google's instructions for loading a file</a>.</p><div class="problem"><h3>Practice problem 1</h3>
+<p>Check that the whole file loaded. Write a query that counts all the rows in the table.</p>
+<details><summary>Check your results</summary><pre><code>SELECT COUNT(*)
+FROM hunt.sites</code></pre><p>The answer is 615. If you get a different number, delete the table and load the file again.</p></details></div><div class="problem"><h3>Practice problem 2</h3>
+<p>At Stop 3 you used a filter to find 172 prospects. Get the same answer with a query. Then change the query so it lists the name and county of each one.</p>
+<details><summary>Check your results</summary><pre><code>SELECT COUNT(*)
+FROM hunt.sites
+WHERE dev_stat = 'Prospect'</code></pre><p>The answer is 172. To list them, change only the first line:</p><pre><code>SELECT site_name, county
+FROM hunt.sites
+WHERE dev_stat = 'Prospect'</code></pre><p>Getting the same answer two ways is a good check on your work.</p></details></div><div class="problem"><h3>Practice problem 3</h3>
+<p>In SQL, the percent sign stands for any text, the way the star does in COUNTIF. Count the records where <code>commod1</code> is exactly Clay. Then count the ones with Clay anywhere, using <code>LIKE '%Clay%'</code>. Then try <code>LIKE '%clay%'</code> with a small c.</p>
+<details><summary>Check your results</summary><pre><code>SELECT COUNT(*)
+FROM hunt.sites
+WHERE commod1 LIKE '%Clay%'</code></pre><p>The exact count is 160. With LIKE and a capital C it is 173, because that also finds Ball Clay and Fire Clay. With a small c it is 0.</p><p>COUNTIF does not care about capital letters, but BigQuery does. If a query gives you 0, check your capital letters first.</p></details></div><div class="lockbox" id="lock">
+<h3>The lock for Stop 6</h3>
+<p>Silver is never the primary commodity in this file. What about iron? Write a query that lists the <code>site_name</code> and <code>county</code> of every record where <code>commod1</code> is exactly Iron. You should get 9 rows.</p>
+<p>Six of the nine are in the same county. That county is the key, and it opens Area 3.</p>
+<form class="lock" data-stop="6" data-box="u9xum8nEdTv3WUPq.raVd87/ddE0Kt9rCnimxgw9hb+GQiMzbbftXu3X+PsTQzy4G0wUg/SiZPc3hV6WgpnX+1lGnWY2uUP1vFqYZ4wYsVYFb/izpdjF6rPBKpDznEGa2ln/W/baNqnzU6wXFMMs1vWDDMCUyT89hXI+J0631hecjn1qH0nJbjelgJH9wQi9KlYagyWlBDWpLPlwOMwhFSDsbMj47phZRK4O95WTcYsp9Wy0hZUQFFvFBpITryJRsgpyPcbQIxO6qJMm9JUKOWkUJ6j7DiZBLEiP0Q2p5h1jjuFJOvCxkw/zJOJUzzsIbZJAfd4XiE8XtBwsKhdjUcNHEZcOL+jfe07lb3bHNdaqXeXcJthLG6nmeFKnFpMyhIizfgf0lyubb/zf8LWlYiyEgfHKruV4SFlTECJLD9lWgbAMcyyW4Hpf642OsBQTFv6SWVnJxdmldjDi6i5RgifdYYcN/XrxMLgjK9CoMfrpjTld18F2uW/djWzdM+IWnh1h5xeeMUgzGryZVsDfo5ucFGAMsgMEavzHtBOVmeCtjjT/Va3/swkw9CM7GY2bZS5CfPyZmq3gFCO1Flsw0o0vfRHRHTAtms397jFCx3lJLTQUE8nOgPFT2M1iGC+8tg5N6VucFyNrq2Q3dFArZoIHCoRassSxRWk5Dz+irH8VmaUkFP9GHXeWPMmvejsrJpq9PcjV+bRiNg6tSFXZhxlkRRjq/MRFMpJUkGG3c3S8CawNlBDStIFQhH/JZ1BBE6nfWcSQ8vd7YdkT3//MaxTWw7VwbvaOY5tBQCIBtid7200dbEIV8RA8=" hidden>
+<label for="key6">Key (a Kentucky county)</label>
+<input id="key6" autocomplete="off" spellcheck="false" autocapitalize="characters">
+<button class="button" type="submit">Try the key</button>
+<p class="lock-msg" role="status"></p>
+</form>
+<noscript><p class="note">Turn on JavaScript to use the lock. You can still do the work and turn in your evidence note.</p></noscript>
+<div class="reveal" tabindex="-1" hidden></div>
+<div class="hints"><details><summary>Hint 1</summary><div><p>You need all three parts: SELECT for the two columns, FROM for the table, and WHERE for the condition.</p></div></details><details><summary>Hint 2</summary><div><p>The last line is <code>WHERE commod1 = 'Iron'</code>. Use single quotes and a capital I.</p></div></details><details><summary>Hint 3</summary><div><p>Add <code>ORDER BY county</code> as the last line. It puts the rows in order so the same counties are together.</p></div></details><details><summary>Worked steps</summary><div><ol><li>Open a blank query and type this:<pre><code>SELECT site_name, county
+FROM hunt.sites
+WHERE commod1 = 'Iron'
+ORDER BY county</code></pre></li><li>Click Run. You should see 9 rows.</li><li>Look down the county column. One name is there six times, one is there twice, and one is there once.</li><li>The name that is there six times is the key.</li></ol></div></details></div>
+</div><p>Write your evidence note for this stop and turn it in to Brightspace. Use three sentences:</p><ol><li>The claim: what the legend, or the question, says.</li><li>What the data show.</li><li>The limits: what the data cannot tell you.</li></ol></section>
+<section id="evaluation"><h2>Evaluation</h2>
+<p>There is a maximum of 8 points for this stop. Turn in your evidence note to Brightspace.</p><div class="scroll" tabindex="0" role="region" aria-label="Scoring rubric"><table><thead><tr><th scope="col">Objective</th><th scope="col">Beginning<br>1</th><th scope="col">Developing<br>2</th><th scope="col">Accomplished<br>3</th><th scope="col">Exemplary<br>4</th><th scope="col">Score</th></tr></thead><tbody><tr><th scope="row">Write the query</th><td>For 0 or 1 of the practice problems, the student can accurately write a query that runs and returns the right rows.</td><td>For 2 of the practice problems, the student can accurately write a query that runs and returns the right rows.</td><td>For 3 of the practice problems, the student can accurately write a query that runs and returns the right rows.</td><td>For 3 practice problems and the evidence note, the student can accurately write a query that runs and returns the right rows.</td><td>1-4</td></tr><tr><th scope="row">Check the answer</th><td>For 0 or 1 of the practice problems, the student can accurately check the result and explain what it means.</td><td>For 2 of the practice problems, the student can accurately check the result and explain what it means.</td><td>For 3 of the practice problems, the student can accurately check the result and explain what it means.</td><td>For 3 practice problems and the evidence note, the student can accurately check the result and explain what it means.</td><td>1-4</td></tr></tbody><tfoot><tr><th scope="row" colspan="5">Total</th><td>2-8</td></tr></tfoot></table></div></section>
+<section id="conclusion"><h2>Conclusion</h2>
+<p>To master a first query, a person needs to name the columns, name the table, and say which rows to keep. Then check the answer against something you already know, the way you checked the count of prospects.</p>
+<p>If you reached at least a score of 6 from the rubric above, you are ready to move to the next stop. If not, work the practice problems again.</p>
+<p><a class="button" href="index.html" data-hunt>Back to the hunt map</a></p></section>
+<section id="credits" class="refs"><h2>Credits &amp; References</h2>
+<p style="padding:0;text-indent:0">The practice problems and the video are original material. The bakery in the video is made up. The mine data is from the U.S. Geological Survey and is public domain. The concepts can also be found in the following references:</p>
+<p>Chamberlin, D. D. (2012). Early history of SQL. <cite>IEEE Annals of the History of Computing, 34</cite>(4), 78-82. <a href="https://doi.org/10.1109/MAHC.2012.61">https://doi.org/10.1109/MAHC.2012.61</a></p><p>Google Cloud. (n.d.). <cite>Try BigQuery using the sandbox</cite>. Retrieved December 29, 2026, from <a href="https://cloud.google.com/bigquery/docs/sandbox">https://cloud.google.com/bigquery/docs/sandbox</a></p></section>
+</div></div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2026 C4Hire. Newly Designed by Joseph A. Snider. This course is not affiliated with or endorsed by Google.</p>
+</footer>
+</body>
+</html>

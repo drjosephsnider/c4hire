@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stop 4: Sources, Bias and Privacy | C4Hire</title>
+<meta name="description" content="Stop 4 of the Lost Silver Mine hunt: data sources, record quality, bias and privacy.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="hunt.css">
+<script src="hunt.js" defer></script>
+</head>
+<body class="plain hunt">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="../index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="../index.html">Courses</a></li><li><a href="index.html" data-hunt>Hunt map</a></li><li><a href="start.html" data-hunt>Start here</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="gate" data-need="3" data-box="6qpzcWW3t8mjm8W/.b1DcwhV9O89JIgH/IfwemgerE8M=" hidden>
+<p class="label">Stop 4 is locked</p>
+<h1 tabindex="-1">Solve Stop 3 first</h1>
+<p>This stop opens with the key from <a href="stop-3.html" data-hunt>Stop 3</a>. If you solved it on another computer, type that key here.</p>
+<form><label for="gate4">Key from Stop 3</label><input id="gate4" autocomplete="off" spellcheck="false"><button class="button" type="submit">Open Stop 4</button><p class="lock-msg" role="status"></p></form>
+</div><div class="lesson stop-body">
+<nav class="toc" aria-label="On this page"><ul><li><a href="#introduction">Introduction</a></li><li><a href="#task">Task</a></li><li><a href="#process">Process</a></li><li><a href="#lock">The lock</a></li><li><a href="#evaluation">Evaluation</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#credits">Credits</a></li></ul></nav>
+<header><p class="label">Stop 4 of 20: Courthouse, Laurel County</p>
+<h1 tabindex="-1">Sources, Bias and Privacy</h1>
+<p class="lead">A WebQuest on where data comes from, how good it is, and what to watch for when it is about people.</p></header>
+<div class="prose">
+<section id="introduction"><h2>Introduction</h2>
+<p>Before you use a data set, find out where it came from and whether it fits the job. Wang and Strong (1996) asked people who use data what makes it good. Being accurate was only part of it. The data also has to suit the task, be clear to read, and be easy to get.</p>
+<p>Data can reach you in three ways:</p>
+<ul><li><strong>First-party data</strong> is data you collect yourself, such as a survey you hand out.</li>
+<li><strong>Second-party data</strong> comes straight from the group that collected it.</li>
+<li><strong>Third-party data</strong> comes from someone who gathered it from other places.</li></ul>
+<p>Gebru et al. (2021) say every data set should come with a written record of why it was made, what is in it, how it was collected and what it should be used for. When you find a data set, look for that record. Ask these five questions:</p>
+<ol><li>Who made it, and why?</li><li>How was it collected?</li><li>When was it last updated?</li><li>What is missing?</li><li>Are you allowed to use it?</li></ol>
+<p><strong>Bias</strong> means the data leans one way because of how it was collected. A list of mines has more records where more people looked. A county with no records may have no minerals, or it may be a place nobody wrote up.</p>
+<p><strong>Privacy</strong> matters when the data is about people. Taking out the names is not enough. Sweeney (2002) reported that ZIP code, gender and full date of birth together were likely to be unique for 87% of people in the United States. A later study put it at 63% (Golle, 2006). Either way, it is most of the country.</p></section>
+<section id="task"><h2>The Task</h2>
+<p>In this stop, you will be able to:</p>
+<ol><li>Ask five questions about the source of a data set</li><li>Use a quality grade to judge the records</li><li>Find the bias and privacy problems in a data set</li></ol></section>
+<section id="process"><h2>The Process</h2>
+<p>First run the video. Then work the practice problems with your copy of the data file open. The video uses a bike shop that is made up, so you will do your own work on the practice problems and the lock.</p><div class="video"><video controls preload="metadata" playsinline poster="img/sources-bias-privacy-poster.jpg" aria-label="Sources, Bias and Privacy"><source src="video/sources-bias-privacy.mp4" type="video/mp4"><track kind="captions" src="video/sources-bias-privacy.vtt" srclang="en" label="English" default></video></div>
+<p><a href="sources-bias-privacy-transcript.html" data-hunt>Read the transcript</a>, which also describes what is shown on screen. The video is 1 minute and 35 seconds long and uses a computer-generated voice.</p><div class="problem"><h3>Practice problem 1</h3>
+<p>Open the <strong>about</strong> sheet in your copy of the <a href="data/kentucky-mineral-sites.xlsx">Kentucky file</a>, and the <a href="https://mrdata.usgs.gov/mrds/">USGS page for the data</a>. Answer the five questions.</p>
+<details><summary>Check your results</summary><ol><li>Who: the U.S. Geological Survey, to keep reports on mineral resources around the world.</li><li>How: it is a collection of reports on single sites, written by many people over many years. It is not a survey of every acre.</li><li>When: USGS says there have been no regular updates since 2011.</li><li>Missing: a lot. For example, 568 of the 615 records have no discovery year.</li><li>Allowed: yes. It is work of the U.S. government and is in the public domain.</li></ol><p>For the museum, this is third-party data. USGS put it together from many reports, and you got it from a copy.</p></details></div><div class="problem"><h3>Practice problem 2</h3>
+<p>Column U, <code>score</code>, is a grade USGS gave each record. Grade A records have the most information. Grade D records are thin. A record gets an E only when it has no coordinates, no commodity or no references (Schweitzer, 2019).</p><p>Count each grade with <code>=COUNTIF(U:U, "A")</code> and so on. Then look up the grade of the three silver records you found at Stop 3.</p>
+<details><summary>Check your results</summary><div class="scroll" tabindex="0" role="region" aria-label="Records by grade"><table class="fit"><thead><tr><th scope="col">Grade</th><th scope="col">Records</th></tr></thead><tbody><tr><th scope="row">A</th><td>0</td></tr><tr><th scope="row">B</th><td>22</td></tr><tr><th scope="row">C</th><td>9</td></tr><tr><th scope="row">D</th><td>581</td></tr><tr><th scope="row">E</th><td>3</td></tr></tbody></table></div><p>The five counts add up to 615. About 94% of the records are grade D, and all three silver records are grade D. A low grade does not mean a record is wrong. It means there is not much in it to check.</p></details></div><div class="problem"><h3>Practice problem 3</h3>
+<p>The museum also wants to survey its visitors. (This survey is made up.) The draft form asks for name, email, date of birth, 5-digit ZIP code, gender, and favorite exhibit. The museum will hand it out at the front desk on weekday mornings and share the answers with other museums.</p><ul><li>What should be changed before the answers are shared?</li><li>What is the bias?</li></ul>
+<details><summary>Check your results</summary><p>Privacy: take out the name and email. Date of birth, ZIP code and gender together can still point to one person, so ask for an age group instead of a birth date, and the first three digits of the ZIP code. Better still, do not ask for what you do not need.</p><p>Bias: on weekday mornings most visitors who work or go to school are not there. Hand out the survey on different days and at different times.</p></details></div><div class="lockbox" id="lock">
+<h3>The lock for Stop 4</h3>
+<p>Three records in the file have the lowest grade, E. Find them. Two of the three name a primary commodity in <code>commod1</code>, and one leaves it blank. The county of the record that leaves it blank is the key.</p>
+<form class="lock" data-stop="4" data-box="nhn6ZxRW7SBZTLlU.WD4pgzdWQh5c1Mz9+rzG7mnKIc/gkXvPSFri1M80VwJUgcfhMkNhBK/zZnBaGRmxejzW7CkoQHnWvvJZX4v0FKy4Q73OHTDaSeFwrASu+UukQlmxT3YtnfPWQXdZllWGzCYfE3kCqaLgbRyc42AEMbTl7WKNwAVGqOHfw9mLp8PJQ70KOXNpnqLrpNdzoI9lvf79PddDECCjL4HDHqfuqaVWTHFyg3ygc6kh9jLugSTnoOlQd0IhVopZekOzo+UWbkRcpd7Zn8/8MfiG5ZCh/hQQfaHFWc4P7B/t4aMp6OXKyi4NedB6WZu0g2IFY94bV4t5/7TDYr+9bgX6mSpuTj5N5lxvX2nEUfs9TYp9A+r70ZVmK7pPvrsz4/YALSHKfvLtTJjqBWKseIg3FinrEmew0r2N8hPbngOeRqV+sC8QdEu4OHsJVjTiEfU6Ym/QxIMT4NBq3IFpX6tzSJRPL1IhOBywvaIaC0dD8HTWcJFI1yi+WGN6sacxGeNb5206g63+3tjcjdagHU/dmThBvikmCI5OVhf5r+J2Wy9GYDdph+EutgmsBkb7uwiytgQI+1SA0ooGjE1bu2a4VfQOf7rO3TXorOej+raPn+vOcA8nAzzZ3s/Gqhj7n33mv9iOfCAMzgLIDw0ciPhv5ZYtMNzsJ98XK34oGW0SzuAGclu9c0KVeyvyE5aDnA==" hidden>
+<label for="key4">Key (a Kentucky county)</label>
+<input id="key4" autocomplete="off" spellcheck="false" autocapitalize="characters">
+<button class="button" type="submit">Try the key</button>
+<p class="lock-msg" role="status"></p>
+</form>
+<noscript><p class="note">Turn on JavaScript to use the lock. You can still do the work and turn in your evidence note.</p></noscript>
+<div class="reveal" tabindex="-1" hidden></div>
+<div class="hints"><details><summary>Hint 1</summary><div><p>The grade is in column U, <code>score</code>. The primary commodity is in column L, <code>commod1</code>.</p></div></details><details><summary>Hint 2</summary><div><p>Turn on the filter and show only E in column U. Three rows are left.</p></div></details><details><summary>Hint 3</summary><div><p>Look across those three rows at column L. One cell is empty. That record has only a secondary commodity, sulfur.</p></div></details><details><summary>Worked steps</summary><div><ol><li>Click in the data and turn on the filter.</li><li>Open the filter on column U and keep only E. You will see three rows.</li><li>Read column L for each one. The first says Bloating Material and the second says Calcium.</li><li>The third is blank. Read its county in column J. That is the key.</li><li>Clear the filter so all 615 records come back.</li></ol></div></details></div>
+</div><p>Write your evidence note for this stop and turn it in to Brightspace. Use three sentences:</p><ol><li>The claim: what the legend, or the question, says.</li><li>What the data show.</li><li>The limits: what the data cannot tell you.</li></ol></section>
+<section id="evaluation"><h2>Evaluation</h2>
+<p>There is a maximum of 8 points for this stop. Turn in your evidence note to Brightspace.</p><div class="scroll" tabindex="0" role="region" aria-label="Scoring rubric"><table><thead><tr><th scope="col">Objective</th><th scope="col">Beginning<br>1</th><th scope="col">Developing<br>2</th><th scope="col">Accomplished<br>3</th><th scope="col">Exemplary<br>4</th><th scope="col">Score</th></tr></thead><tbody><tr><th scope="row">Judge the source</th><td>For 0 or 1 of the practice problems, the student can accurately tell where the data came from and how good the records are.</td><td>For 2 of the practice problems, the student can accurately tell where the data came from and how good the records are.</td><td>For 3 of the practice problems, the student can accurately tell where the data came from and how good the records are.</td><td>For 3 practice problems and the evidence note, the student can accurately tell where the data came from and how good the records are.</td><td>1-4</td></tr><tr><th scope="row">Find the risks</th><td>For 0 or 1 of the practice problems, the student can accurately name the bias and privacy problems and tell how to reduce them.</td><td>For 2 of the practice problems, the student can accurately name the bias and privacy problems and tell how to reduce them.</td><td>For 3 of the practice problems, the student can accurately name the bias and privacy problems and tell how to reduce them.</td><td>For 3 practice problems and the evidence note, the student can accurately name the bias and privacy problems and tell how to reduce them.</td><td>1-4</td></tr></tbody><tfoot><tr><th scope="row" colspan="5">Total</th><td>2-8</td></tr></tfoot></table></div></section>
+<section id="conclusion"><h2>Conclusion</h2>
+<p>To master choosing data, a person needs to know who made it, how, and when, what is missing, and whether it may be used. A trusted source can still have thin records, so check the records and not just the name on the front.</p>
+<p>If you reached at least a score of 6 from the rubric above, you are ready to move to the next stop. If not, work the practice problems again.</p>
+<p><a class="button" href="index.html" data-hunt>Back to the hunt map</a></p></section>
+<section id="credits" class="refs"><h2>Credits &amp; References</h2>
+<p style="padding:0;text-indent:0">The practice problems and the video are original material. The visitor survey and the examples in the video are made up. The mine data is from the U.S. Geological Survey and is public domain. The concepts can also be found in the following references:</p>
+<p>Gebru, T., Morgenstern, J., Vecchione, B., Vaughan, J. W., Wallach, H., Daum&eacute;, H., III, &amp; Crawford, K. (2021). Datasheets for datasets. <cite>Communications of the ACM, 64</cite>(12), 86-92. <a href="https://doi.org/10.1145/3458723">https://doi.org/10.1145/3458723</a></p><p>Golle, P. (2006). Revisiting the uniqueness of simple demographics in the US population. In <cite>Proceedings of the 5th ACM Workshop on Privacy in Electronic Society</cite> (pp. 77-80). ACM. <a href="https://doi.org/10.1145/1179601.1179615">https://doi.org/10.1145/1179601.1179615</a></p><p>Schweitzer, P. N. (2019). <cite>Record quality tables for the Mineral Resources Data System</cite> (Version 1.0) [Data set]. U.S. Geological Survey. <a href="https://doi.org/10.5066/P9DYLWMP">https://doi.org/10.5066/P9DYLWMP</a></p><p>Sweeney, L. (2002). k-anonymity: A model for protecting privacy. <cite>International Journal of Uncertainty, Fuzziness and Knowledge-Based Systems, 10</cite>(5), 557-570. <a href="https://doi.org/10.1142/S0218488502001648">https://doi.org/10.1142/S0218488502001648</a></p><p>Wang, R. Y., &amp; Strong, D. M. (1996). Beyond accuracy: What data quality means to data consumers. <cite>Journal of Management Information Systems, 12</cite>(4), 5-33. <a href="https://doi.org/10.1080/07421222.1996.11518099">https://doi.org/10.1080/07421222.1996.11518099</a></p></section>
+</div></div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2026 C4Hire. Newly Designed by Joseph A. Snider. This course is not affiliated with or endorsed by Google.</p>
+</footer>
+</body>
+</html>

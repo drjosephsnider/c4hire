@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stop 18: R and the Tidyverse | C4Hire</title>
+<meta name="description" content="Stop 18 of the Lost Silver Mine hunt: filter, count and summarize data in R with the tidyverse.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="hunt.css">
+<script src="hunt.js" defer></script>
+</head>
+<body class="plain hunt">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="../index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="../index.html">Courses</a></li><li><a href="index.html" data-hunt>Hunt map</a></li><li><a href="start.html" data-hunt>Start here</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="gate" data-need="17" data-box="I+gxoXnxH+AAVYzv.e5uI3OfLTq8Yep0wcGDPRYRH1Co=" hidden>
+<p class="label">Stop 18 is locked</p>
+<h1 tabindex="-1">Solve Stop 17 first</h1>
+<p>This stop opens with the key from <a href="stop-17.html" data-hunt>Stop 17</a>. If you solved it on another computer, type that key here.</p>
+<form><label for="gate18">Key from Stop 17</label><input id="gate18" autocomplete="off" spellcheck="false"><button class="button" type="submit">Open Stop 18</button><p class="lock-msg" role="status"></p></form>
+</div><div class="lesson stop-body">
+<nav class="toc" aria-label="On this page"><ul><li><a href="#introduction">Introduction</a></li><li><a href="#task">Task</a></li><li><a href="#process">Process</a></li><li><a href="#lock">The lock</a></li><li><a href="#evaluation">Evaluation</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#credits">Credits</a></li></ul></nav>
+<header><p class="label">Stop 18 of 20: Machine Shop, Greenup County</p>
+<h1 tabindex="-1">R and the Tidyverse</h1>
+<p class="lead">A WebQuest on asking questions in R, one step at a time.</p></header>
+<div class="prose">
+<section id="introduction"><h2>Introduction</h2>
+<p><strong>R</strong> is a free programming language made for statistics and charts. If you go on in research or statistics, you will see a lot of it. The <strong>tidyverse</strong> is a set of free packages for R that are made to work together. They share the same design, so when you learn one, the next one is easier (Wickham et al., 2019).</p>
+<p>They work best with data that is tidy: each column is a variable and each row is one record (Wickham, 2014). Your clean file is set up that way.</p>
+<p>The tidyverse uses verbs. You join them with a <strong>pipe</strong>, which looks like <code>|&gt;</code>. Read it as "and then." You will also see an older pipe, <code>%&gt;%</code>. It does the same job here.</p><div class="scroll" tabindex="0" role="region" aria-label="Tidyverse verbs"><table><thead><tr><th scope="col">Verb</th><th scope="col">What it does</th><th scope="col">In pandas</th></tr></thead><tbody><tr><th scope=row><code>filter()</code></th><td>Keeps the rows you want</td><td><code>sites[...]</code></td></tr><tr><th scope=row><code>count()</code></th><td>Counts the rows for each value</td><td><code>value_counts()</code></td></tr><tr><th scope=row><code>group_by()</code></th><td>Puts rows into groups</td><td><code>groupby()</code></td></tr><tr><th scope=row><code>summarize()</code></th><td>Makes one row for each group</td><td><code>agg()</code></td></tr><tr><th scope=row><code>mutate()</code></th><td>Adds a column</td><td><code>sites['new'] = ...</code></td></tr><tr><th scope=row><code>arrange()</code></th><td>Puts rows in order</td><td><code>sort_values()</code></td></tr></tbody></table></div></section>
+<section id="task"><h2>The Task</h2>
+<p>In this stop, you will be able to:</p>
+<ol><li>Read a CSV file into R</li><li>Join steps with the pipe</li><li>Filter, group and summarize records</li></ol></section>
+<section id="process"><h2>The Process</h2>
+<p>First run the video. Then set up R and work the practice problems. The video uses a farmers market that is made up, so you will do your own work on the practice problems and the lock.</p><div class="video"><video controls preload="metadata" playsinline poster="img/r-tidyverse-poster.jpg" aria-label="R and the Tidyverse"><source src="video/r-tidyverse.mp4" type="video/mp4"><track kind="captions" src="video/r-tidyverse.vtt" srclang="en" label="English" default></video></div>
+<p><a href="r-tidyverse-transcript.html" data-hunt>Read the transcript</a>, which also describes what is shown on screen. The video is 1 minute and 41 seconds long and uses a computer-generated voice.</p><h3>Set up R</h3>
+<p>Posit Cloud runs R in your browser. The <a href="https://posit.cloud/plans/free">free plan</a> gives you 25 hours of use a month (Posit, n.d.).</p>
+<ol><li>Sign up at <a href="https://posit.cloud/">posit.cloud</a> with the free plan.</li><li>Click <strong>New Project</strong>, then <strong>New RStudio Project</strong>.</li><li>In the Console, type this and press Enter. It takes a few minutes, and you only do it once for each project:<pre tabindex="0"><code>install.packages("tidyverse")</code></pre></li><li>Download the <a href="data/kentucky-sites-clean.csv">clean mineral sites CSV file</a>. In the <strong>Files</strong> tab, click <strong>Upload</strong> and choose it.</li><li>Choose <strong>File</strong>, <strong>New File</strong>, <strong>R Script</strong>. Type your code there. Put the cursor on a line and press <strong>Ctrl</strong> and <strong>Enter</strong> to run it. On a Mac, use Command and Return.</li></ol>
+<p>Close the project when you are done, so you do not use up your hours. If you have R and RStudio on your own computer, you can use those.</p><p>If the install stops because the project ran out of memory, install only what you need: <code>install.packages(c("dplyr", "readr", "ggplot2"))</code>. Then load each one with <code>library()</code> in place of the tidyverse.</p><div class="problem"><h3>Practice problem 1</h3>
+<p>Run these three lines:</p><pre tabindex="0"><code>library(tidyverse)
+sites &lt;- read_csv("kentucky-sites-clean.csv")
+glimpse(sites)</code></pre><p>How many rows and columns are there? Which columns are numbers?</p>
+<details><summary>Check your results</summary><p>There are 615 rows and 10 columns. The columns <code>dep_id</code>, <code>latitude</code> and <code>longitude</code> are numbers. They are marked <code>&lt;dbl&gt;</code>. The rest are text and are marked <code>&lt;chr&gt;</code>.</p><p>The arrow <code>&lt;-</code> gives something a name, like <code>=</code> in Python. The message about conflicts when you load the tidyverse is normal.</p></details></div><div class="problem"><h3>Practice problem 2</h3>
+<p>Count the groups:</p><pre tabindex="0"><code>sites |&gt;
+  count(mineral_group, sort = TRUE)</code></pre><p>Say it out loud with "and then" for the pipe. Do the numbers match Stop 16?</p>
+<details><summary>Check your results</summary><p>"Take sites, and then count the mineral groups, with the largest first." Clay has 173, Fluorspar 166, Stone 134, Other 93, and Sand and gravel 49. You now have the same answer from SQL, Python and R.</p></details></div><div class="problem"><h3>Practice problem 3</h3>
+<p>At Stop 10 you learned that a prospect is a place someone looked into. Which kind of mineral has the largest percent of prospects?</p><pre tabindex="0"><code>sites |&gt;
+  group_by(mineral_group) |&gt;
+  summarize(records = n(),
+            prospects = sum(dev_stat == "Prospect")) |&gt;
+  mutate(percent = prospects / records * 100) |&gt;
+  arrange(desc(percent))</code></pre><p>Say what each line does.</p>
+<details><summary>Check your results</summary><p>Clay is first. 100 of its 173 records are prospects, or 57.8 percent. Other is next with 36.6, then Fluorspar with 22.3. Only 1 of the 134 stone records is a prospect, and none of the sand and gravel records are.</p><ol><li>Take the sites.</li><li>Put them in groups by mineral.</li><li>For each group, count the records and count the prospects.</li><li>Add a column for the percent.</li><li>Put the largest first.</li></ol></details></div><div class="lockbox" id="lock">
+<h3>The lock for Stop 18</h3>
+<p>All three records that list silver also list lead. So look at where lead is the main mineral.</p>
+<p>Keep the records where <code>main_mineral</code> is Lead, and count them by county. One county has more than one. That county is the key.</p>
+<form class="lock" data-stop="18" data-box="jQ7C66vZsGc9jo4G.vDYUuGTfidxxBmso3uU9JV7axxS6OVB6jC4U59eMc1PUYlqcp2HxP2nsK0ayzTrDKGeaiEsmv66zCFU0bQmxLtQAtGdGgLpLUgtqZB2Nbun8Q2nWYMK8hqn1tcw1W5OUfn8Lhw+EtgycGx/W5lbFTiFugdgaAMAdHe1c2oablk64e+PxJK1fPkE0RP9suJN58mtesFJp2GavJ0ccuUYBxb9j/66tyLcP6kY0nwxqVuGlHt8XXyshD7WtD3ylZUdzOCAzQK8LYTdJiBd1L1QODalXRBuwlPeSAaMGwEfjNWE2jB0HugXOR72krTbgoo2SVVTcrMMOIDugkFpVeqRzmhw7kyyldDC2c1VvZiCB6vn2F87ZaGYd8lCvjxqhtL3aOHUWjP0fNjBUjU1+9FEm9118rGVANpUUgbVfAYTjzXjZC14/W/UbMnJCZ2AYntTus5bSVqGnW5xNRYJHipeGLGkBwlJL93mt9iie/yybBg/cWsiud7rLhOUFHe3LD6lK4KjlvHAZtWa1PNFHEna3ygeMDPpJ5HPO132kfAwJS+mfEllxgc6Qmi2boN/szE0pQgCdEO00PjbNDl9pxJZNgA1K7NPd9uqv4b248DlXKpMHXrs2zoqvLtwJqhvhHGO9i0BJ17o2R468sMZyipRMjWMWgPMSJw4kmRxYFUJylnGSz9CGkxjJCJO1jSbV8rcj5gnKs0l0FSuIH+AQsMTB70CHqpVcHxsuhMSy8sRWWcCAb4Y/PLkJzz/+fDfg13im9VNVTQv7DPKHlfKxIKX0D4FeXs5hZI6hsurqTqsPkinJGQm8+huUSkTUcg==" hidden>
+<label for="key18">Key (a Kentucky county)</label>
+<input id="key18" autocomplete="off" spellcheck="false" autocapitalize="characters">
+<button class="button" type="submit">Try the key</button>
+<p class="lock-msg" role="status"></p>
+</form>
+<noscript><p class="note">Turn on JavaScript to use the lock. You can still do the work and turn in your evidence note.</p></noscript>
+<div class="reveal" tabindex="-1" hidden></div>
+<div class="hints"><details><summary>Hint 1</summary><div><p>You need two verbs: one that keeps rows and one that counts them.</p></div></details><details><summary>Hint 2</summary><div><p>Use <code>filter(main_mineral == "Lead")</code>. R needs two equal signs and a capital L.</p></div></details><details><summary>Hint 3</summary><div><p>You should have six records in five counties. The key has two of them. It is in central Kentucky, and so is the state capital.</p></div></details><details><summary>Worked steps</summary><div><ol><li>Run this:<pre tabindex="0"><code>sites |&gt;
+  filter(main_mineral == "Lead") |&gt;
+  count(county, sort = TRUE)</code></pre></li><li>There are five rows. The first one has a 2 and the rest have a 1.</li><li>Read the county in the first row. That is the key.</li></ol></div></details></div>
+</div><p>Save your script. Add a comment above each step. In R, a comment starts with <code>#</code>. Turn in the script with your evidence note.</p><p>Write your evidence note for this stop and turn it in to Brightspace. Use three sentences:</p><ol><li>The claim: what the legend, or the question, says.</li><li>What the data show.</li><li>The limits: what the data cannot tell you.</li></ol></section>
+<section id="evaluation"><h2>Evaluation</h2>
+<p>There is a maximum of 8 points for this stop. Turn in your evidence note to Brightspace.</p><div class="scroll" tabindex="0" role="region" aria-label="Scoring rubric"><table><thead><tr><th scope="col">Objective</th><th scope="col">Beginning<br>1</th><th scope="col">Developing<br>2</th><th scope="col">Accomplished<br>3</th><th scope="col">Exemplary<br>4</th><th scope="col">Score</th></tr></thead><tbody><tr><th scope="row">Write the steps</th><td>For 0 or 1 of the practice problems, the student can accurately filter, count and summarize records with the tidyverse.</td><td>For 2 of the practice problems, the student can accurately filter, count and summarize records with the tidyverse.</td><td>For 3 of the practice problems, the student can accurately filter, count and summarize records with the tidyverse.</td><td>For 3 practice problems and the evidence note, the student can accurately filter, count and summarize records with the tidyverse.</td><td>1-4</td></tr><tr><th scope="row">Read the steps</th><td>For 0 or 1 of the practice problems, the student can accurately say in plain words what each line does.</td><td>For 2 of the practice problems, the student can accurately say in plain words what each line does.</td><td>For 3 of the practice problems, the student can accurately say in plain words what each line does.</td><td>For 3 practice problems and the evidence note, the student can accurately say in plain words what each line does.</td><td>1-4</td></tr></tbody><tfoot><tr><th scope="row" colspan="5">Total</th><td>2-8</td></tr></tfoot></table></div></section>
+<section id="conclusion"><h2>Conclusion</h2>
+<p>To master the tidyverse, a person needs to break a question into small steps, join them with the pipe, and be able to read the code out loud. If you cannot say what a line does, do not use it yet.</p>
+<p>If you reached at least a score of 6 from the rubric above, you are ready to move to the next stop. If not, work the practice problems again.</p>
+<p><a class="button" href="index.html" data-hunt>Back to the hunt map</a></p></section>
+<section id="credits" class="refs"><h2>Credits &amp; References</h2>
+<p style="padding:0;text-indent:0">The practice problems and the video are original material. The farmers market in the video is made up. The mine data is from the U.S. Geological Survey and is public domain. The concepts can also be found in the following references:</p>
+<p>Posit. (n.d.). <cite>Posit Cloud: Cloud free</cite>. Retrieved December 29, 2026, from <a href="https://posit.cloud/plans/free">https://posit.cloud/plans/free</a></p><p>Wickham, H. (2014). Tidy data. <cite>Journal of Statistical Software, 59</cite>(10), 1-23. <a href="https://doi.org/10.18637/jss.v059.i10">https://doi.org/10.18637/jss.v059.i10</a></p><p>Wickham, H., Averick, M., Bryan, J., Chang, W., McGowan, L. D., Fran&ccedil;ois, R., Grolemund, G., Hayes, A., Henry, L., Hester, J., Kuhn, M., Pedersen, T. L., Miller, E., Bache, S. M., M&uuml;ller, K., Ooms, J., Robinson, D., Seidel, D. P., Spinu, V., . . . Yutani, H. (2019). Welcome to the tidyverse. <cite>Journal of Open Source Software, 4</cite>(43), Article 1686. <a href="https://doi.org/10.21105/joss.01686">https://doi.org/10.21105/joss.01686</a></p></section>
+</div></div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2026 C4Hire. Newly Designed by Joseph A. Snider. This course is not affiliated with or endorsed by Google.</p>
+</footer>
+</body>
+</html>

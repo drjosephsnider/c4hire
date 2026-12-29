@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stop 15: Dashboards and Presenting | C4Hire</title>
+<meta name="description" content="Stop 15 of the Lost Silver Mine hunt: build a Tableau dashboard with filters and present it to a client.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="hunt.css">
+<script src="hunt.js" defer></script>
+</head>
+<body class="plain hunt">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="../index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="../index.html">Courses</a></li><li><a href="index.html" data-hunt>Hunt map</a></li><li><a href="start.html" data-hunt>Start here</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="gate" data-need="14" data-box="I8vqAaX7T6o3UX5j.9ALNt7bSRmRLxXZDFyQoM5ub4lo=" hidden>
+<p class="label">Stop 15 is locked</p>
+<h1 tabindex="-1">Solve Stop 14 first</h1>
+<p>This stop opens with the key from <a href="stop-14.html" data-hunt>Stop 14</a>. If you solved it on another computer, type that key here.</p>
+<form><label for="gate15">Key from Stop 14</label><input id="gate15" autocomplete="off" spellcheck="false"><button class="button" type="submit">Open Stop 15</button><p class="lock-msg" role="status"></p></form>
+</div><div class="lesson stop-body">
+<nav class="toc" aria-label="On this page"><ul><li><a href="#introduction">Introduction</a></li><li><a href="#task">Task</a></li><li><a href="#process">Process</a></li><li><a href="#lock">The lock</a></li><li><a href="#evaluation">Evaluation</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#credits">Credits</a></li></ul></nav>
+<header><p class="label">Stop 15 of 20: Print Shop, Jessamine County</p>
+<h1 tabindex="-1">Dashboards and Presenting</h1>
+<p class="lead">A WebQuest on putting charts together on one page and telling a client what they mean.</p></header>
+<div class="prose">
+<section id="introduction"><h2>Introduction</h2>
+<p>A <strong>dashboard</strong> puts two or more charts on one page. Dashboards are not all alike. They differ in their goals and in how much the reader can change (Sarikaya et al., 2019). So before you build one, decide who it is for and what they need to find out.</p>
+<p>Yours is for the museum. They want to know if the records support the legend. They need a map, a chart, and a way to look at one kind of record at a time.</p>
+<p>A <strong>filter</strong> gives them that. When a filter works on every chart on the page, they always show the same records. If it works on only one of them, the page can mislead people.</p>
+<p>Titles matter more than you may think. In one study, people saw the same chart with different titles, and they came away with opposite messages (Kong et al., 2018). So a title should say what the data show and no more.</p>
+<p>When you present it, do not read the page out loud. Say four things:</p>
+<ol><li>The question</li><li>The answer</li><li>The evidence, with one or two numbers</li><li>The limit</li></ol>
+<p>Point to the part of the chart you are talking about. It is hard for people to find it and listen to you at the same time. Good charts guide attention and do not ask people to remember too much at once (Franconeri et al., 2021).</p></section>
+<section id="task"><h2>The Task</h2>
+<p>In this stop, you will be able to:</p>
+<ol><li>Put a map and a chart on one dashboard</li><li>Add filters that change both of them</li><li>Write a title and four talking points that the data support</li></ol></section>
+<section id="process"><h2>The Process</h2>
+<p>Use your Tableau workbook from Stop 14. If you do not have it, download the <a href="data/kentucky-sites-clean.csv">clean mineral sites CSV file</a> and make the map again from the steps at <a href="stop-14.html" data-hunt>Stop 14</a>.</p><p>First run the video. Then work the practice problems with your workbook open. The video uses a bike repair shop that is made up, so you will do your own work on the practice problems and the lock.</p><div class="video"><video controls preload="metadata" playsinline poster="img/dashboards-poster.jpg" aria-label="Dashboards and Presenting"><source src="video/dashboards.mp4" type="video/mp4"><track kind="captions" src="video/dashboards.vtt" srclang="en" label="English" default></video></div>
+<p><a href="dashboards-transcript.html" data-hunt>Read the transcript</a>, which also describes what is shown on screen. The video is 1 minute and 38 seconds long and uses a computer-generated voice.</p><p>Menu names can change. If yours look different, use the Tableau instructions for <a href="https://help.tableau.com/current/pro/desktop/en-us/dashboards_create.htm">dashboards</a> and <a href="https://help.tableau.com/current/pro/desktop/en-us/filtering_global.htm">filters</a>.</p><div class="problem"><h3>Practice problem 1</h3>
+<p>Open the workbook you made at Stop 14. Take the Fluorspar filter off the map, so you are back to 615 records.</p><ol><li>Add a sheet named Counties. Drag <code>county</code> to Rows and the <strong>(Count)</strong> field to Columns. Sort it with the largest first.</li><li>Click the <strong>New Dashboard</strong> button at the bottom.</li><li>Drag the map to the dashboard. Drag Counties next to it.</li></ol><p>What are the first three counties? Do they match Stop 10?</p>
+<details><summary>Check your results</summary><p>Crittenden has 105, Livingston has 51 and Carter has 30. They match your pivot table.</p><p>The chart has a row for each of the 117 values in the county column, so you have to scroll. That is all right here, because the longest bars are at the top.</p></details></div><div class="problem"><h3>Practice problem 2</h3>
+<p>Add two filters. On the Counties sheet, drag <code>dev_stat</code> to Filters, check all of the values, and click OK. Do the same with <code>mineral_group</code>.</p><p>On each filter, open the menu and choose <strong>Apply to Worksheets</strong>, then <strong>All Using This Data Source</strong>. Open the menu again and choose <strong>Show Filter</strong>. If the filters are not on your dashboard, click the Counties chart there, open its menu, choose <strong>Filters</strong>, and pick each one.</p><p>Now show only Past Producer. How many dots are on the map? Which county is first, and how many does it have?</p>
+<details><summary>Check your results</summary><p>There are 187 past producers. Crittenden is first with 49, then Livingston with 24 and Carter with 17.</p><p>If the bars changed and the map did not, the filter is only working on one sheet. Go back to Apply to Worksheets.</p><p>Set the filter back to all of the values before you go on.</p></details></div><div class="problem"><h3>Practice problem 3</h3>
+<p>Which of these titles would you put on the dashboard?</p><ol><li>Kentucky's Lost Silver Is Still Out There</li><li>There Was Never a Silver Mine in Kentucky</li><li>3 of 615 USGS Records List Silver, and Never as the Main Mineral</li></ol><p>What is wrong with the other two? Then write your four talking points for the museum.</p>
+<details><summary>Check your results</summary><p>Use the third one. You found those three records at Stop 3, and silver is never the first mineral listed.</p><p>The first title says something the data do not show. The second one does too. At Stop 11 you learned that no record does not mean no mine.</p><p>Here is one way to say it:</p><ol><li>You asked if the USGS records support the legend.</li><li>They do not give it much support.</li><li>Out of 615 records, 3 list silver. In all three it is listed after other minerals.</li><li>The file was made from earlier reports, so a mine that nobody reported would not be in it.</li></ol><p>Put your title on the dashboard. Check <strong>Show dashboard title</strong>, then double-click the title to change it.</p></details></div><div class="lockbox" id="lock">
+<h3>The lock for Stop 15</h3>
+<p>At Stop 10 you learned that a prospect is a place someone looked into, not a working mine. Where did people look for clay?</p>
+<p>On your dashboard, set <code>mineral_group</code> to Clay and <code>dev_stat</code> to Prospect. The county with the longest bar is the key, and it opens Area 6.</p>
+<form class="lock" data-stop="15" data-box="dnndcnRnrCo+w3Fk.XmORAbiP/SAHqEN4aDgvgAl3SaQDdQZedl8trOfF2OgDlB91hOE5+36nTOubIBx4LKKxvrQs7gLY/XOXCT4mVgcDpgE/Z+P+Ytm/ZT2AG1BDinYW2fLNz01FqS0M0VZhT1G1ND/2jgj63VV+q2PETIHN8sYkFAwKob9hzXTKt+mwhhb0f6oquRaDWiHpWxiNy+Ylg32TTwdjC3OvkJ2Gt0HJIAIVBzTU5lcBb70M98r95AZZG1y+jGLDCGVhgI5MCSiiuHM9KG8S0x0p5QSBtqq+VgsHMYhw1uG747WYIuvHem9Unl1CKNNaCXCaHIEp/oflwfK7Uam/lDZiwKa8VeUkae6tOw8839snLJMNhqjmHXvUNt/CA0DnbBH5gp8C8MfrcXdPhaJBZnEVKkplnicp5jmkTXqiCayh3zBNncXL3ujPyiAwy7o7BrncR4UJjG7hyBpMHeri3W4EjRCn9OZ92pKDg/2v25VsIfekcrZ3FiXK/irq+VdJFEPm++fd0ucE8FCBb5RygXlqnC839AbUv5z/byABBMD0pFPQRrlWAIXamddVkCNmOtOxE+0vPemgD0HzzsxOYcnw4yHCAvHrSNQvo9CBhhSdclwar2sN2YSDtJgjk8fVK8ixBL3+AtZ/2KWc1Ty9pjpjZ6BXqy9KCPT/Jw9X4hxck5LOfAglN7VMgZehAMS9F5k14PhhzYZBPCVUsGHv8uJWqcqO7wksRz2nvjX3bfdhCT5SyOmicxcx5zMptSzZldBTSi02lKpe/Qg9RJ5BpyYXtkOgE4u7X8whD5AHjAbeiB/BYx3nClI74MxQvemHGuw943Fpgj9QWRZmyOuDv8ixeUcLFJXHfETeJnOW33coUk1bR9yemlwyXdOPgwMW+4/mYPo94B3J7ruU8MA=" hidden>
+<label for="key15">Key (a Kentucky county)</label>
+<input id="key15" autocomplete="off" spellcheck="false" autocapitalize="characters">
+<button class="button" type="submit">Try the key</button>
+<p class="lock-msg" role="status"></p>
+</form>
+<noscript><p class="note">Turn on JavaScript to use the lock. You can still do the work and turn in your evidence note.</p></noscript>
+<div class="reveal" tabindex="-1" hidden></div>
+<div class="hints"><details><summary>Hint 1</summary><div><p>Both filters have to be on at the same time. You should have 100 dots on the map.</p></div></details><details><summary>Hint 2</summary><div><p>If Carter is first, the <code>dev_stat</code> filter is not on. Carter has the most clay records, but most of them were mines.</p></div></details><details><summary>Hint 3</summary><div><p>The first county has 6 and the second one, Calloway, has 5. The key is in eastern Kentucky.</p></div></details><details><summary>Worked steps</summary><div><ol><li>In the <code>mineral_group</code> filter, check only Clay. You should have 173 records.</li><li>In the <code>dev_stat</code> filter, check only Prospect. Now you should have 100.</li><li>Look at the Counties chart. If it is not sorted, click the sort button.</li><li>The longest bar is 6. Read the county. That is the key.</li></ol></div></details></div>
+</div><p>Publish the dashboard and put the link in your evidence note, with your title and your four talking points. If you saved it on your computer, use a picture of the dashboard instead.</p><p>Write your evidence note for this stop and turn it in to Brightspace. Use three sentences:</p><ol><li>The claim: what the legend, or the question, says.</li><li>What the data show.</li><li>The limits: what the data cannot tell you.</li></ol></section>
+<section id="evaluation"><h2>Evaluation</h2>
+<p>There is a maximum of 8 points for this stop. Turn in your evidence note to Brightspace.</p><div class="scroll" tabindex="0" role="region" aria-label="Scoring rubric"><table><thead><tr><th scope="col">Objective</th><th scope="col">Beginning<br>1</th><th scope="col">Developing<br>2</th><th scope="col">Accomplished<br>3</th><th scope="col">Exemplary<br>4</th><th scope="col">Score</th></tr></thead><tbody><tr><th scope="row">Build the dashboard</th><td>For 0 or 1 of the practice problems, the student can accurately build a dashboard where the filters change every chart.</td><td>For 2 of the practice problems, the student can accurately build a dashboard where the filters change every chart.</td><td>For 3 of the practice problems, the student can accurately build a dashboard where the filters change every chart.</td><td>For 3 practice problems and the evidence note, the student can accurately build a dashboard where the filters change every chart.</td><td>1-4</td></tr><tr><th scope="row">Present the finding</th><td>For 0 or 1 of the practice problems, the student can accurately write a title and talking points that the data support, with a limit.</td><td>For 2 of the practice problems, the student can accurately write a title and talking points that the data support, with a limit.</td><td>For 3 of the practice problems, the student can accurately write a title and talking points that the data support, with a limit.</td><td>For 3 practice problems and the evidence note, the student can accurately write a title and talking points that the data support, with a limit.</td><td>1-4</td></tr></tbody><tfoot><tr><th scope="row" colspan="5">Total</th><td>2-8</td></tr></tfoot></table></div></section>
+<section id="conclusion"><h2>Conclusion</h2>
+<p>To master a dashboard, a person needs to know who it is for and what they are asking. Make the filters work on every chart, write a title the data support, and tell people the limit before they ask.</p>
+<p>If you reached at least a score of 6 from the rubric above, you are ready to move to the next stop. If not, work the practice problems again.</p>
+<p><a class="button" href="index.html" data-hunt>Back to the hunt map</a></p></section>
+<section id="credits" class="refs"><h2>Credits &amp; References</h2>
+<p style="padding:0;text-indent:0">The practice problems and the video are original material. The bike repair shop in the video is made up. The mine data is from the U.S. Geological Survey and is public domain. The concepts can also be found in the following references:</p>
+<p>Franconeri, S. L., Padilla, L. M., Shah, P., Zacks, J. M., &amp; Hullman, J. (2021). The science of visual data communication: What works. <cite>Psychological Science in the Public Interest, 22</cite>(3), 110-161. <a href="https://doi.org/10.1177/15291006211051956">https://doi.org/10.1177/15291006211051956</a></p><p>Kong, H.-K., Liu, Z., &amp; Karahalios, K. (2018). Frames and slants in titles of visualizations on controversial topics. In <cite>Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems</cite> (Paper 438). Association for Computing Machinery. <a href="https://doi.org/10.1145/3173574.3174012">https://doi.org/10.1145/3173574.3174012</a></p><p>Sarikaya, A., Correll, M., Bartram, L., Tory, M., &amp; Fisher, D. (2019). What do we talk about when we talk about dashboards? <cite>IEEE Transactions on Visualization and Computer Graphics, 25</cite>(1), 682-692. <a href="https://doi.org/10.1109/TVCG.2018.2864903">https://doi.org/10.1109/TVCG.2018.2864903</a></p></section>
+</div></div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2026 C4Hire. Newly Designed by Joseph A. Snider. This course is not affiliated with or endorsed by Google.</p>
+</footer>
+</body>
+</html>

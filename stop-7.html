@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stop 7: Cleaning in a Spreadsheet | C4Hire</title>
+<meta name="description" content="Stop 7 of the Lost Silver Mine hunt: clean extra spaces, blanks and cells with several values in a spreadsheet.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="hunt.css">
+<script src="hunt.js" defer></script>
+</head>
+<body class="plain hunt">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="../index.html">C4Hire</a>
+<nav aria-label="Main"><ul><li><a href="../index.html">Courses</a></li><li><a href="index.html" data-hunt>Hunt map</a></li><li><a href="start.html" data-hunt>Start here</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="gate" data-need="6" data-box="ge2UDLF6S7J4ib09.cuNSLdzqrG1gIUuE/YQ9aOL4QIU=" hidden>
+<p class="label">Stop 7 is locked</p>
+<h1 tabindex="-1">Solve Stop 6 first</h1>
+<p>This stop opens with the key from <a href="stop-6.html" data-hunt>Stop 6</a>. If you solved it on another computer, type that key here.</p>
+<form><label for="gate7">Key from Stop 6</label><input id="gate7" autocomplete="off" spellcheck="false"><button class="button" type="submit">Open Stop 7</button><p class="lock-msg" role="status"></p></form>
+</div><div class="lesson stop-body">
+<nav class="toc" aria-label="On this page"><ul><li><a href="#introduction">Introduction</a></li><li><a href="#task">Task</a></li><li><a href="#process">Process</a></li><li><a href="#lock">The lock</a></li><li><a href="#evaluation">Evaluation</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#credits">Credits</a></li></ul></nav>
+<header><p class="label">Stop 7 of 20: Assay Office, Bath County</p>
+<h1 tabindex="-1">Cleaning in a Spreadsheet</h1>
+<p class="lead">A WebQuest on fixing extra spaces, blank cells and cells that hold more than one value.</p></header>
+<div class="prose">
+<section id="introduction"><h2>Introduction</h2>
+<p><strong>Data cleaning</strong> means finding, checking and fixing faulty data (Van den Broeck et al., 2005). Most files need some. At Stops 4 and 5 you saw blanks, and cells that hold several counties.</p>
+<p>Four rules keep you out of trouble:</p>
+<ul><li><strong>Never change the raw data.</strong> Keep the original file as you received it and do your work in a copy (Broman &amp; Woo, 2018; Wilson et al., 2017). In a sheet, put each cleaned version in a new column, so the old and new values are side by side.</li>
+<li><strong>Put one thing in a cell</strong> (Broman &amp; Woo, 2018). A cell that holds two counties cannot be counted for either one.</li>
+<li><strong>Count before and after.</strong> If a number changes, you should be able to say why.</li>
+<li><strong>Watch what the spreadsheet does by itself.</strong> Excel can turn some text into dates or numbers. A check of journal articles that came with Excel lists of genes found this kind of error in about one-fifth of them (Ziemann et al., 2016).</li></ul>
+<p>Three tools do most of the work:</p>
+<ul><li><code>TRIM</code> takes out extra spaces, before, after and between words.</li>
+<li><code>IF</code> fills a blank from another column.</li>
+<li><strong>Split text to columns</strong> puts each value in its own cell.</li></ul></section>
+<section id="task"><h2>The Task</h2>
+<p>In this stop, you will be able to:</p>
+<ol><li>Find and remove extra spaces with TRIM</li><li>Fill in blank cells from another column with a rule</li><li>Split cells that hold several values and count again</li></ol></section>
+<section id="process"><h2>The Process</h2>
+<p>Use the <a href="data/kentucky-mineral-sites.xlsx">Kentucky mineral sites file</a> with the counties sheet, the same one you used at Stop 5.</p><p>First run the video. Then work the practice problems with the file open. The video uses a summer camp that is made up, so you will do your own work on the practice problems and the lock.</p><div class="video"><video controls preload="metadata" playsinline poster="img/spreadsheet-cleaning-poster.jpg" aria-label="Cleaning in a Spreadsheet"><source src="video/spreadsheet-cleaning.mp4" type="video/mp4"><track kind="captions" src="video/spreadsheet-cleaning.vtt" srclang="en" label="English" default></video></div>
+<p><a href="spreadsheet-cleaning-transcript.html" data-hunt>Read the transcript</a>, which also describes what is shown on screen. The video is 1 minute and 50 seconds long and uses a computer-generated voice.</p><p>Menu names can change. If yours look different, use the instructions for <a href="https://support.google.com/docs/answer/6325535">Google Sheets</a> or <a href="https://support.microsoft.com/en-us/office/split-text-into-different-columns-with-the-convert-text-to-columns-wizard-30b14928-5550-41f5-97ca-7a3e9c363ed7">Excel</a>.</p><div class="problem"><h3>Practice problem 1</h3>
+<p>Save a copy of the file first. On the sites sheet, column V is empty. In V1, type <code>site_name_clean</code>. In V2, type <code>=TRIM(D2)</code> and copy it down to row 616.</p><p>How many names did TRIM change? Which one is it?</p>
+<details><summary>Check your results</summary><p>Use <code>=SUMPRODUCT(--(D2:D616&lt;&gt;V2:V616))</code>. It counts the rows where the two columns do not match. The answer is 1.</p><p>To find it, type <code>=D2&lt;&gt;V2</code> in an empty column, copy it down, and filter for TRUE. It is Soldier Fork-Macabee Creek Mine 1. The raw name has two spaces after Soldier. You would not notice by looking, but a search for the name with one space would miss it.</p></details></div><div class="problem"><h3>Practice problem 2</h3>
+<p>Column L, <code>commod1</code>, is the primary commodity. How many of its cells are blank? For those rows, the minerals are in M or N.</p><p>In W1, type <code>main_mineral</code>. In W2, write a formula that uses L if it is filled, then M, then N. Copy it down. Then count the records with Fluor anywhere in the cell, in column L and again in column W.</p>
+<details><summary>Check your results</summary><p><code>=COUNTBLANK(L2:L616)</code> gives 51 blanks. The formula for W2 is:</p><pre><code>=IF(L2&lt;&gt;"", L2, IF(M2&lt;&gt;"", M2, N2))</code></pre><p>Column W has no blanks. <code>=COUNTIF(L:L, "*Fluor*")</code> gives 128, and <code>=COUNTIF(W:W, "*Fluor*")</code> gives 166. That is 38 fluorspar records you would have missed.</p><p>This is a rule you made up, so say so when you use it. USGS did not say that the mineral in N is the main one.</p></details></div><div class="problem"><h3>Practice problem 3</h3>
+<p>Seven records have more than one county in column J. Copy column J into column X. Leave the columns to the right of X empty.</p><ol><li>Select column X. Use Find and replace to change every comma and space (<code style="white-space:pre">, </code>) to a comma alone (<code>,</code>). In Google Sheets, set it to search only the selected range.</li><li>Split column X. In Google Sheets, choose <strong>Data</strong>, then <strong>Split text to columns</strong>. In Excel, choose <strong>Data</strong>, then <strong>Text to Columns</strong>, then <strong>Delimited</strong>, and check <strong>Comma</strong>.</li><li>On the counties sheet, type <code>=COUNTIF(sites!$X$2:$AC$616, B2)</code> in D2 and copy it down to row 121.</li></ol><p>What do the counts add up to now? How many records does Crittenden have, before and after?</p>
+<details><summary>Check your results</summary><p>Before, the counts added up to 608. Now they add up to 627. Crittenden goes from 105 to 110.</p><p>There are only 615 records, so why 627? A record with two counties is now counted once for each of them. The seven records have 19 counties in all, and 608 plus 19 is 627. So you can say that 110 records touch Crittenden County, but you cannot add up the counties to get the number of records.</p><p>Why not use <code>"*Green*"</code> with stars instead of splitting? Green County has 1 record. With stars you get 16, because the 15 for Greenup are counted too.</p><p>If your counts did not change, look for a space in front of the second county name.</p></details></div><div class="lockbox" id="lock">
+<h3>The lock for Stop 7</h3>
+<p>Compare the two counts for every county: column C from Stop 5, before the split, and column D, after it. If you do not have column C, type <code>=COUNTIF(sites!J:J, B2)</code> in C2 and copy it down.</p>
+<p>Eleven counties went up. One of them doubled. That county is the key.</p>
+<form class="lock" data-stop="7" data-box="o7hke1OdQPQ3mL5O.QavQOa9RWwAztQnEWaOeAQkB9S9xywP1tQ8sYe5MM/baaAz66R3MpUILBwl1SwNTKbjwMxae5kYMD7rPGJ8KJUFASLAUYFm19ToTNd1vZibC9zMp4RLbFbw+5KcPdqrDsgheSR7ognxPTKwDcyxvY5g2403IZJJFdKcVh4Bb1sAQ75UbD9awgQlgDfnpPEIzQeDzo7shEGfS9VL8i/xc0tO3zCD0rc7Uwg/yRGQlOY2owdEapU+iMNU6RXHhZ4Xfq9eAOsTQwgUHy3nDRl2JCm5Uo9FaVmpzywvf9iwmk5dO+B64FAjDMHPD294K2ilVS7PoL7n01GsuIW5vkmmzUWmeLxw29Ydx71OoMOMe/qPNFar72bo5I6Q3waduMddztXFfuRgTw7Mp1Wlm+SmRhM0LeNmgpjk8AZ154AedYYaZhgU3tVL4DYs66NqcXo8F3JN30+JnDeptuPIlpq+E8WnHHw2RWxFsZhMiGB5PE+XmDt7DUNlxrW8hwfq/J1sV6PX4EPqLiMgTLmg9PlEQLIquGZ5eXLEYFxd3Wi1c6a3xZPVv2qz3nZnskT0vWF4yT8HmplQC6H5NCzrG9vLOIT3jRC4e5+SoR4KXxbsfOGSzmO/9Wr9lFJuvcazCU8QFs+dbw31gEa6CGjTI9W7QRzsmW4Sag/Ndlcf9eywEW8i0H8GoyS9Ms9CsMDXQyGgnUuDNTZqqieytALBWldfuDwpgKpqDDbMlcUAdLFQyb4O8fkY2m7keM2PCMhK3OWPuc475uOlTFvOfgK8bVMqspF8cQDnWyb72Rw==" hidden>
+<label for="key7">Key (a Kentucky county)</label>
+<input id="key7" autocomplete="off" spellcheck="false" autocapitalize="characters">
+<button class="button" type="submit">Try the key</button>
+<p class="lock-msg" role="status"></p>
+</form>
+<noscript><p class="note">Turn on JavaScript to use the lock. You can still do the work and turn in your evidence note.</p></noscript>
+<div class="reveal" tabindex="-1" hidden></div>
+<div class="hints"><details><summary>Hint 1</summary><div><p>In E2 on the counties sheet, type <code>=D2-C2</code> and copy it down. Filter out the zeros and you will have 11 counties.</p></div></details><details><summary>Hint 2</summary><div><p>Doubled means the count after is exactly two times the count before. A county that starts at 0 has not doubled.</p></div></details><details><summary>Hint 3</summary><div><p>Its count goes from 1 to 2. The new record is the one that has six counties in its cell.</p></div></details><details><summary>Worked steps</summary><div><ol><li>On the counties sheet, column C has the count before the split and column D has the count after.</li><li>In E2, type <code>=AND(C2&gt;0, D2=2*C2)</code> and copy it down to row 121.</li><li>Filter column E for TRUE. One row is left.</li><li>Read the county name in column B. That is the key.</li></ol></div></details></div>
+</div><p>Write your evidence note for this stop and turn it in to Brightspace. Use three sentences:</p><ol><li>The claim: what the legend, or the question, says.</li><li>What the data show.</li><li>The limits: what the data cannot tell you.</li></ol></section>
+<section id="evaluation"><h2>Evaluation</h2>
+<p>There is a maximum of 8 points for this stop. Turn in your evidence note to Brightspace.</p><div class="scroll" tabindex="0" role="region" aria-label="Scoring rubric"><table><thead><tr><th scope="col">Objective</th><th scope="col">Beginning<br>1</th><th scope="col">Developing<br>2</th><th scope="col">Accomplished<br>3</th><th scope="col">Exemplary<br>4</th><th scope="col">Score</th></tr></thead><tbody><tr><th scope="row">Clean the cells</th><td>For 0 or 1 of the practice problems, the student can accurately trim, fill and split the cells in new columns.</td><td>For 2 of the practice problems, the student can accurately trim, fill and split the cells in new columns.</td><td>For 3 of the practice problems, the student can accurately trim, fill and split the cells in new columns.</td><td>For 3 practice problems and the evidence note, the student can accurately trim, fill and split the cells in new columns.</td><td>1-4</td></tr><tr><th scope="row">Check the change</th><td>For 0 or 1 of the practice problems, the student can accurately give the counts before and after and explain why they changed.</td><td>For 2 of the practice problems, the student can accurately give the counts before and after and explain why they changed.</td><td>For 3 of the practice problems, the student can accurately give the counts before and after and explain why they changed.</td><td>For 3 practice problems and the evidence note, the student can accurately give the counts before and after and explain why they changed.</td><td>1-4</td></tr></tbody><tfoot><tr><th scope="row" colspan="5">Total</th><td>2-8</td></tr></tfoot></table></div></section>
+<section id="conclusion"><h2>Conclusion</h2>
+<p>To master cleaning in a spreadsheet, a person needs to leave the raw data alone, put one thing in each cell, and count before and after. If you cannot explain why a number changed, go back and look.</p>
+<p>If you reached at least a score of 6 from the rubric above, you are ready to move to the next stop. If not, work the practice problems again.</p>
+<p><a class="button" href="index.html" data-hunt>Back to the hunt map</a></p></section>
+<section id="credits" class="refs"><h2>Credits &amp; References</h2>
+<p style="padding:0;text-indent:0">The practice problems and the video are original material. The summer camp in the video is made up. The mine data is from the U.S. Geological Survey and is public domain. The concepts can also be found in the following references:</p>
+<p>Broman, K. W., &amp; Woo, K. H. (2018). Data organization in spreadsheets. <cite>The American Statistician, 72</cite>(1), 2-10. <a href="https://doi.org/10.1080/00031305.2017.1375989">https://doi.org/10.1080/00031305.2017.1375989</a></p><p>Van den Broeck, J., Argeseanu Cunningham, S., Eeckels, R., &amp; Herbst, K. (2005). Data cleaning: Detecting, diagnosing, and editing data abnormalities. <cite>PLoS Medicine, 2</cite>(10), Article e267. <a href="https://doi.org/10.1371/journal.pmed.0020267">https://doi.org/10.1371/journal.pmed.0020267</a></p><p>Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., &amp; Teal, T. K. (2017). Good enough practices in scientific computing. <cite>PLOS Computational Biology, 13</cite>(6), Article e1005510. <a href="https://doi.org/10.1371/journal.pcbi.1005510">https://doi.org/10.1371/journal.pcbi.1005510</a></p><p>Ziemann, M., Eren, Y., &amp; El-Osta, A. (2016). Gene name errors are widespread in the scientific literature. <cite>Genome Biology, 17</cite>, Article 177. <a href="https://doi.org/10.1186/s13059-016-1044-7">https://doi.org/10.1186/s13059-016-1044-7</a></p></section>
+</div></div>
+</main>
+<footer class="site-footer">
+<p>&copy; 2026 C4Hire. Newly Designed by Joseph A. Snider. This course is not affiliated with or endorsed by Google.</p>
+</footer>
+</body>
+</html>
