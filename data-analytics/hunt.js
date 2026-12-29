@@ -110,6 +110,12 @@
 
   // The hunt map.
   const map = document.querySelector('.hunt-map');
+  // A county has two parts: its shape under the route, and its pin and name above it.
+  const light = (g, on) => {
+    g.classList.toggle('lit', on);
+    const shape = map.querySelector('[data-under="' + g.dataset.stop + '"]');
+    if (shape) { shape.classList.toggle('lit', on); if (on) shape.parentNode.insertBefore(shape, map.querySelector('.outline')); }
+  };
   const lightMap = () => {
     if (!map) return;
     const p = load();
@@ -118,7 +124,7 @@
     map.querySelectorAll('[data-key]').forEach((g) => {
       const stop = +g.dataset.stop;
       const lit = stop === 0 || (p[stop] && p[stop] !== 'SOLVED') || stop <= n;
-      g.classList.toggle('lit', !!lit);
+      light(g, !!lit);
       if (lit) route.push([stop, g.dataset.cx, g.dataset.cy]);
     });
     route.sort((a, b) => a[0] - b[0]);
@@ -145,7 +151,7 @@
         box.hidden = false; box.querySelector('button').focus();
       });
       document.querySelector('.reset-confirm button').addEventListener('click', () => {
-        memory = {}; try { localStorage.removeItem(STORE); } catch (e) {}
+        memory = {}; try { localStorage.removeItem(STORE); localStorage.removeItem('c4hire-da-replay-v1'); } catch (e) {}
         location.href = location.pathname;
       });
     }
@@ -180,6 +186,110 @@
     if (g) g.addEventListener('submit', () => setTimeout(show, 300));
   }
 
+  // The replay on the last page: the 1784 map, then the route in the order of the stops.
+  // It plays by itself once. It does not play by itself if the device is set to reduce motion.
+  const PLAYED = 'c4hire-da-replay-v1';
+  const bar = document.querySelector('.replay');
+  let stopReplay = null;
+  const playReplay = async () => {
+    const page = document.querySelector('.finish');
+    const old = map.querySelector('.old-map');
+    const button = bar.querySelector('button');
+    const big = bar.querySelector('strong');
+    const small = bar.querySelector('.now span');
+    const said = document.querySelector('.replay-said');
+    const line = map.querySelector('.route');
+    const at = [];
+    map.querySelectorAll('[data-key]').forEach((g) => { at[+g.dataset.stop] = { g, x: +g.dataset.cx, y: +g.dataset.cy }; });
+    const text = [];
+    document.querySelectorAll('.won-table tr[data-stop]').forEach((tr) => {
+      const c = tr.querySelectorAll('td');
+      text[+tr.dataset.stop] = [c[1].textContent, 'Stop ' + tr.dataset.stop + ': ' + c[0].textContent];
+    });
+    const tell = (a, b) => { big.textContent = a; small.textContent = b; };
+    const last = at.length - 1;
+    const OLD = 3000; const FADE = 1100; const STEP = 500; const GLOW = 1300;
+    let frame = 0; let over = false; let shown = -1;
+    const ring = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+    ring.setAttribute('class', 'glow'); ring.setAttribute('cx', at[last].x); ring.setAttribute('cy', at[last].y); ring.setAttribute('r', 0);
+    const end = () => {
+      if (over) return;
+      over = true; stopReplay = null; cancelAnimationFrame(frame);
+      ring.remove(); legs.remove(); line.style.display = ''; old.hidden = true; old.removeAttribute('style');
+      lightMap();
+      page.classList.remove('playing');
+      tell('The vault is open.', '20 stops across Kentucky');
+      button.textContent = 'Replay the hunt';
+      said.textContent = 'The map is finished. The vault is open.';
+    };
+    try { localStorage.setItem(PLAYED, '1'); } catch (e) {}
+    page.classList.add('playing');
+    said.textContent = 'The map is showing your route. Press Skip to go to the end.';
+    button.textContent = 'Skip';
+    at.forEach((a) => light(a.g, false));
+    // Each leg of the route is its own line while the replay runs.
+    line.style.display = 'none';
+    const legs = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+    line.after(legs);
+    let leg = null;
+    const drawTo = (x, y) => { leg.setAttribute('points', leg.dataset.from + ' ' + x.toFixed(1) + ',' + y.toFixed(1)); };
+    stopReplay = end;
+    old.hidden = false; old.style.opacity = 1;
+    tell('1784', 'Kentucky, drawn by John Filson');
+    await Promise.race([old.decode().catch(() => {}), new Promise((done) => setTimeout(done, 2000))]);
+    if (over) return;
+    legs.after(ring);
+    let from = null;
+    const tick = (now) => {
+      if (over) return;
+      if (from === null) from = now;
+      const t = now - from;
+      old.style.objectPosition = '50% ' + (2 + 30 * Math.min(1, t / (OLD + FADE))) + '%';
+      old.style.opacity = Math.max(0, Math.min(1, 1 - (t - OLD) / FADE));
+      const walk = (t - OLD - FADE) / STEP;
+      if (walk >= 0) {
+        const done = Math.min(last, Math.floor(walk));
+        if (done !== shown) {
+          for (let i = shown + 1; i <= done; i++) {
+            light(at[i].g, true);
+            if (leg) drawTo(at[i].x, at[i].y);
+            leg = null;
+            if (i < last) {
+              leg = document.createElementNS('http://www.w3.org/2000/svg', 'polyline');
+              leg.setAttribute('class', 'route');
+              leg.dataset.from = at[i].x + ',' + at[i].y;
+              legs.append(leg);
+            }
+          }
+          shown = done;
+          if (done < last) tell(text[done + 1][0], text[done + 1][1]);
+          else tell('The vault is open.', '20 stops across Kentucky');
+        }
+        if (done < last) {
+          const part = walk - done; const a = at[done]; const b = at[done + 1];
+          drawTo(a.x + (b.x - a.x) * part, a.y + (b.y - a.y) * part);
+        } else {
+          const g = Math.min(1, (walk - last) * STEP / GLOW);
+          ring.setAttribute('r', 15 + 60 * g); ring.style.opacity = 1 - g;
+          if (g === 1) { end(); return; }
+        }
+      }
+      frame = requestAnimationFrame(tick);
+    };
+    frame = requestAnimationFrame(tick);
+  };
+  const replayOnce = () => {
+    if (!map || !bar || !load()[20] || !bar.hidden) return;
+    bar.hidden = false;
+    bar.querySelector('strong').textContent = 'The vault is open.';
+    bar.querySelector('.now span').textContent = '20 stops across Kentucky';
+    bar.querySelector('button').addEventListener('click', () => { if (stopReplay) stopReplay(); else playReplay(); });
+    window.addEventListener('beforeprint', () => { if (stopReplay) stopReplay(); });
+    let seen = false;
+    try { seen = !!localStorage.getItem(PLAYED); } catch (e) {}
+    if (!seen && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) playReplay();
+  };
+
   // The last page: a record of the hunt to print. The name stays on the page.
   const record = document.querySelector('form.record');
   if (record) {
@@ -193,13 +303,14 @@
       });
       document.querySelector('.tally').textContent = n + ' of 20 locks were opened in this browser.' + (later ? ' The other ' + later + ' were passed with a later key.' : '');
       document.querySelector('.when').textContent = new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
-      document.querySelector('.who').textContent = record.querySelector('input').value;
+      document.querySelector('.who').textContent = record.querySelector('input').value.trim() || '____________________';
     };
     fill();
     record.querySelector('input').addEventListener('input', fill);
     record.addEventListener('submit', (ev) => { ev.preventDefault(); fill(); window.print(); });
     const g = document.querySelector('.gate form');
-    if (g) g.addEventListener('submit', () => setTimeout(() => { fill(); lightMap(); }, 300));
+    if (g) g.addEventListener('submit', () => setTimeout(() => { fill(); lightMap(); replayOnce(); }, 300));
+    replayOnce();
   }
 
   // The instructor's master key opens a list of every answer.
